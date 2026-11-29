@@ -160,5 +160,167 @@
       "action_realtor": "Structure offers for wage-earning buyers that leverage seller concessions rather than competing on purchase price alone.",
       "cta_question": "What percentage of your closed purchase volume this quarter involved stock liquidation down payments?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "ai-stocks-mortgage-rate-spreads",
+      "title": "Por qué la volatilidad de las acciones de IA frena las tasas hipotecarias",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
+      "cover_text": "Por qué las acciones de IA frenan las tasas",
+      "caption": "Los altibajos en la bolsa por las acciones de IA están afectando las tasas hipotecarias. Aunque los titulares solo hablan del rendimiento del Bono del Tesoro a 10 años, la verdadera historia está en el diferencial de tasas (mortgage spread), es decir, la brecha entre esos bonos y las tasas de las hipotecas. Cuando la bolsa sube y baja sin control, los mercados secundarios exigen un mayor margen por riesgo. ¿Qué cambia esto cuando tu caso llega al asesor de préstamos? Los prestamistas agregan un margen de protección al congelar la tasa, elevando lo que paga tu comprador sin importar la calma en los bonos. Hasta que la volatilidad se reduzca, las bajadas de tasas no llegarán del todo al comprador. Como oficial de préstamos, explica esto a tiempo para que tus clientes no pierdan poder de compra.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates射",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates射"
+      ],
+      "hook_tag": "Volatilidad de tasas",
+      "hook": "La volatilidad del sector tecnológico de IA mantiene altas las tasas hipotecarias.",
+      "what_happened_heading": "La volatilidad bursátil altera el costo real de las hipotecas",
+      "what_happened": "La reciente volatilidad bursátil impulsada por empresas de IA amplió el diferencial de tasas (mortgage spread) frente a los bonos del Tesoro a 10 años. Esta distorsión mantiene elevadas las tasas para compradores aunque el mercado de bonos muestre calma.",
+      "breakdown": [
+        {
+          "heading": "Cómo funciona el diferencial de tasas",
+          "body": "Las tasas hipotecarias suelen seguir a los bonos a 10 años. Si la bolsa se vuelve inestable, los inversores exigen más rentabilidad, ampliando la brecha entre ambos."
+        },
+        {
+          "heading": "Por qué los recortes no llegan al comprador",
+          "body": "Aunque los rendimientos base bajen, los prestamistas no pueden pasar todo el ahorro al comprador. El diferencial ampliado absorbe la bajada y mantiene las tasas infladas de forma artificial."
+        },
+        {
+          "heading": "Lo que ocurre en la evaluación del préstamo",
+          "body": "Al llegar el expediente al asesor, la mesa secundaria aumenta el margen al congelar la tasa. Esto protege al prestamista del riesgo, pero reduce de inmediato el presupuesto del comprador."
+        },
+        {
+          "heading": "Presión continua en el mercado secundario",
+          "body": "Las mesas de precios deben cubrir los costos de protegerse ante giros bursátiles. Esto se traduce en mayores cargos de originación para los compradores en cualquier tipo de préstamo."
+        }
+      ],
+      "my_take_heading": "El diferencial es quien manda en la tasa",
+      "my_take": "Deja de mirar solo el bono a 10 años para predecir rebajas. Mientras la bolsa siga volátil y el diferencial no regrese a sus promedios históricos, las caídas en las tasas base no mejorarán la accesibilidad a la vivienda.",
+      "action_lo": "Explica a tus clientes cómo funciona el margen de protección para que bloqueen su tasa temprano en lugar de flotar con un mercado volátil.",
+      "action_realtor": "Prepara a los compradores para los costos de bloqueo y explica por qué la tasa diaria cambia aunque las noticias de bonos parezcan estables.",
+      "cta_question": "¿Tus mesas secundarias están aumentando los márgenes de bloqueo para gestionar la volatilidad actual?"
+    },
+    {
+      "slug": "mortgage-rates-outlook-2027-ai-capital",
+      "title": "La batalla entre el capital de IA y las tasas hipotecarias hacia 2027",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
+      "cover_text": "El gasto en IA amenazaría las tasas hipotecarias",
+      "caption": "El futuro de las tasas hipotecarias ya no depende únicamente de la inflación. La enorme cantidad de dinero que las corporaciones piden prestado para desarrollar inteligencia artificial compite directamente con los títulos respaldados por hipotecas (MBS) por conseguir inversionistas. Cuando las empresas tecnológicas ofrecen deuda con rendimientos altos, los bonos hipotecarios se ven obligados a pagar más para seguir siendo atractivos. ¿Qué cambia esto cuando tu expediente llega al asesor (underwriter)? El equipo de evaluación aplicará límites más estrictos a la relación deuda-ingreso (DTI) porque las tasas base seguirán elevadas hasta 2027. Esperar un regreso a los mínimos históricos ignora este cambio gigantesco en el mercado de capitales. Los originadores inteligentes deben adaptar su estrategia de prospección desde ahora.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates射",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates射"
+      ],
+      "hook_tag": "Perspectiva de mercado 2027",
+      "hook": "Inversiones gigantescas en IA podrían mantener las tasas altas hasta 2027.",
+      "what_happened_heading": "La competencia de capital tecnológico presiona los rendimientos a largo plazo",
+      "what_happened": "Trillones de dólares destinados a infraestructura de IA compiten directamente con la deuda pública e hipotecaria por el capital de los inversionistas. Este cambio estructural amenaza con empujar al alza los costos de endeudamiento durante los próximos tres años.",
+      "breakdown": [
+        {
+          "heading": "La competencia por el capital resta dinero a las hipotecas",
+          "body": "La deuda emitida para financiar tecnología atrae el capital global y lo aleja de los títulos respaldados por hipotecas (MBS), los paquetes de préstamos residenciales vendidos a inversionistas."
+        },
+        {
+          "heading": "Se exigen mayores rendimientos para atraer inversionistas",
+          "body": "Para competir con el alto rendimiento de los bonos tecnológicos, los bonos hipotecarios deben ofrecer mayores ganancias. Eso empuja directamente al alza las tasas de interés para los compradores."
+        },
+        {
+          "heading": "La evaluación del crédito enfrenta mayores restricciones de deuda",
+          "body": "Cuando el caso llega al asesor, las tasas base más altas reducen el monto máximo del préstamo. Esto obliga a revisar con más rigor la relación deuda-ingreso (DTI) del cliente."
+        },
+        {
+          "heading": "Cambios estructurales fijan un nuevo piso para las tasas",
+          "body": "Quienes esperan volver a tasas ultrabajas están calculando mal los flujos de capital. El punto de partida histórico para las tasas hipotecarias ha subido de forma permanente."
+        }
+      ],
+      "my_take_heading": "La competencia por el capital supera las decisiones de la Fed",
+      "my_take": "El sector vivienda ya no solo lucha contra la inflación; ahora compite contra la tecnología de IA por capital global. Esa competencia fija un piso más alto para las tasas hipotecarias de aquí al año 2027.",
+      "action_lo": "Diseña la estrategia de tus clientes en función de tasas estructuralmente más altas, en vez de prometer caídas temporales.",
+      "action_realtor": "Enfoca a los compradores en la plusvalía a largo plazo y sus necesidades de vida, no en intentar adivinar el ciclo de las tasas.",
+      "cta_question": "¿Cómo está ajustando tu equipo directivo las proyecciones a 3 años frente a mayores costos de capital?"
+    },
+    {
+      "slug": "underwriting-risk-market-volatility-rates",
+      "title": "Cómo la volatilidad del mercado reduce los límites de aprobación hipotecaria",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
+      "cover_text": "La volatilidad reduce los límites de tu aprobación",
+      "caption": "La volatilidad del mercado bursátil no solo impacta a las acciones, también afecta las hipotecas. Cuando la inestabilidad en la bolsa amplía el diferencial de tasas, los prestamistas se protegen aumentando sus márgenes de ganancia. ¿Qué cambia esto cuando tu expediente llega al asesor (underwriter)? Ese margen extra de un cuarto de punto, añadido para amortiguar el riesgo del mercado, deja fuera de aprobación a compradores con una relación deuda-ingreso (DTI) ajustada. Una preaprobación emitida hace dos semanas puede no funcionar hoy si las tasas variaron mientras el préstamo continuaba flotando. Los oficiales de préstamos deben revisar activamente las solicitudes sin tasa congelada, mientras que los agentes de bienes raíces necesitan incluir más tiempo de margen en las contingencias de financiamiento.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer射",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer射"
+      ],
+      "hook_tag": "Estrategia de evaluación",
+      "hook": "La volatilidad del mercado está frenando aprobaciones antes de llegar al asesor.",
+      "what_happened_heading": "La volatilidad obliga a los prestamistas a ampliar sus márgenes",
+      "what_happened": "Los altibajos impredecibles en la bolsa han aumentado el riesgo para los prestamistas que mantienen préstamos pendientes de congelar. Para proteger sus márgenes de ganancia, las entidades aplican precios más altos y reglas más estrictas a los expedientes en flotación.",
+      "breakdown": [
+        {
+          "heading": "Aumenta el riesgo en los préstamos no congelados",
+          "body": "Cuando los diferenciales aumentan sin aviso, las solicitudes sin tasa bloqueada pierden valor antes de venderse en el mercado secundario. Los prestamistas absorben esas pérdidas si no aplican márgenes protectores."
+        },
+        {
+          "heading": "Márgenes más altos reducen la capacidad de compra",
+          "body": "Para cubrirse de los giros del mercado, las entidades elevan levemente las cotizaciones. Este ajuste aumenta el pago mensual y reduce el monto máximo que puede solicitar el comprador."
+        },
+        {
+          "heading": "Los asesores revisan las deudas con mayor rigor",
+          "body": "Al llegar el expediente al asesor, los compradores al límite del crédito quedan descalificados porque el margen de tasa eleva su relación deuda-ingreso (DTI) por encima del máximo legal."
+        },
+        {
+          "heading": "Las preaprobaciones requieren recalcularse constantemente",
+          "body": "Las cartas de preaprobación emitidas en momentos de calma pierden validez cuando se dispara la volatilidad. Los originadores deben reevaluar la capacidad de los compradores de manera continua."
+        }
+      ],
+      "my_take_heading": "La protección de márgenes endurece el crédito sin aviso",
+      "my_take": "El mercado no necesita cambiar sus normas oficiales para endurecer el crédito. La volatilidad del diferencial actúa como un freno invisible que reduce la capacidad del comprador antes de que el asesor abra el expediente.",
+      "action_lo": "Revisa semanalmente la relación deuda-ingreso de los clientes con tasa flotante para evitar rechazos inesperados al congelar.",
+      "action_realtor": "Agrega extensiones en las contingencias de financiamiento dentro de las ofertas para manejar plazos de congelación volátiles.",
+      "cta_question": "¿Tu equipo está viendo más casos rechazados por DTI debido a ajustes en la tasa flotante?"
+    },
+    {
+      "slug": "stock-wealth-vs-housing-market-affordability",
+      "title": "Por qué las ganancias bursátiles no solucionan la accesibilidad a la vivienda",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
+      "cover_text": "Las ganancias bursátiles no solucionan comprar vivienda",
+      "caption": "El auge de la bolsa está creando una profunda división en el mercado inmobiliario. Mientras las ganancias de las grandes empresas tecnológicas generan enorme liquidez para compradores en efectivo, la volatilidad resultante mantiene amplios los diferenciales hipotecarios y elevados los costos de financiamiento. ¿Qué cambia esto cuando tu expediente llega al asesor (underwriter)? Quienes liquidan acciones enfrentan reglas estrictas sobre la antigüedad de los fondos (comprobar 60 días en cuenta) y obligaciones por impuestos a las ganancias de capital. Mientras tanto, los compradores tradicionales que dependen solo de su sueldo quedan atrapados entre tasas altas y precios firmes. Ganar en el mercado actual exige diseñar estrategias a la medida para ambos tipos de cliente.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket射",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket射"
+      ],
+      "hook_tag": "Accesibilidad a la vivienda",
+      "hook": "Las ganancias récord en la bolsa profundizan la brecha para comprar vivienda.",
+      "what_happened_heading": "La riqueza tecnológica impulsa la demanda mientras las tasas siguen altas",
+      "what_happened": "El auge de las acciones tecnológicas ha concentrado gran patrimonio en pocos inversionistas, pero la volatilidad del mercado mantiene elevadas las tasas hipotecarias. Esta división frena a los compradores de primer ingreso mientras los compradores con capital dominan el mercado.",
+      "breakdown": [
+        {
+          "heading": "La riqueza bursátil favorece a los compradores en efectivo",
+          "body": "Los inversionistas que retiran sus ganancias en bolsa aportan grandes enganches o pagan en efectivo, evitando por completo las altas tasas hipotecarias en mercados donde hay mucha competencia."
+        },
+        {
+          "heading": "Los compradores financed sufren una doble presión",
+          "body": "Quienes requieren una hipoteca enfrentan precios altos impulsados por ofertas en efectivo y tasas de interés elevadas causadas por la volatilidad en los diferenciales del mercado."
+        },
+        {
+          "heading": "Los asesores analizan la verificación de activos no tradicionales",
+          "body": "Al revisar el expediente, el asesor exige verificación rigurosa de fondos e ingresos bursátiles, incluyendo la comprobación de que el dinero permaneció al menos 60 días en la cuenta."
+        },
+        {
+          "heading": "Un mercado dividido altera la dinámica inmobiliaria regional",
+          "body": "La demanda se divide marcadamente entre mercados tecnológicos con abundantes compras en efectivo y zonas tradicionales que sufren por el impacto de las altas tasas de interés."
+        }
+      ],
+      "my_take_heading": "Las acciones acentúan la desigualdad en la vivienda",
+      "my_take": "El mercado actual premia a quienes poseen activos líquidos y castiga a los asalariados que dependen de una hipoteca. Las elevadas valoraciones bursátiles sostienen los precios de las casas aunque las altas tasas frenen el acceso del comprador común.",
+      "action_lo": "Especialízate en documentación de ingresos por activos y venta de acciones para atender a compradores con alto patrimonio.",
+      "action_realtor": "Diseña ofertas para compradores asalariados que aprovechen las concesiones del vendedor en lugar de competir únicamente en el precio de compra.",
+      "cta_question": "¿Qué porcentaje de tus cierres este trimestre incluyó enganches provenientes de la liquidación de acciones?"
+    }
   ]
 }
