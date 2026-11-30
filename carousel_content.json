@@ -1,326 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "ai-stocks-mortgage-rate-spreads",
-      "title": "Why AI stock swings are trapping mortgage rates",
+      "slug": "builder-demand-pool",
+      "title": "Builders face a smaller pool of ready buyers",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "Why AI stocks are keeping mortgage rates stuck",
-      "caption": "Stock market swings driven by AI tech trading are creating real friction for mortgage pricing. While most headlines focus on 10-year Treasury yields, the real story is in spreads (the gap between 10-year Treasury yields and mortgage rates). Elevated stock volatility forces secondary market desks to demand higher risk premiums. Here's what this actually changes when a file hits underwriting: Lenders are forced to add pricing buffers to lock periods, effectively raising the rate your buyer pays regardless of bond market calm. Until market volatility stabilizes and mortgage spreads compress back toward historical averages, benchmark rate declines won't fully reach everyday buyers. Loan officers need to set expectations early so clients do not lose purchasing power while waiting for non-existent rate drops.\n\nSource : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates射",
+      "source_url": "https://www.housingwire.com/articles/who-buys-new-homes/",
+      "cover_text": "The new home buyer pool is shrinking.",
+      "caption": "Everyone is talking about housing demand like it is one giant bucket of buyers. It is not. New construction builders are now facing a much smaller, highly specific pool of qualified consumers who can actually handle today's costs. As a former underwriter, I look past the glossy builder sales offices and check the actual debt profiles walking through the door. If you are structuring files for new construction right now, you need to know who is left standing and how their income profile differs from the peak years. Check out the breakdown to see the real underwriting shift happening on site.\n\nSource : https://tinyurl.com/22qawdhn\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates射"
+        "#housingmarket",
+        "#realestateinvesting",
+        "#homebuying"
       ],
-      "hook_tag": "Rate Volatility",
-      "hook": "AI tech volatility is secretly holding mortgage rates higher right now.",
-      "what_happened_heading": "Market swings disrupt primary mortgage rate pricing",
-      "what_happened": "Recent stock market volatility driven by AI trading has widened mortgage spreads (the gap between 10-year Treasury yields and mortgage rates). This structural distortion has kept consumer mortgage rates elevated even while benchmark bond yields remained calm.",
+      "hook_tag": "Builder Markets",
+      "hook": "The buyer pool for new construction is shrinking to a specific demographic.",
+      "what_happened_heading": "Targeting the remaining active buyers",
+      "what_happened": "Homebuilders are adjusting their sales strategies as the pool of ready buyers contracts. They must now focus closely on who can still qualify and close in this rate environment.",
       "breakdown": [
         {
-          "heading": "Understanding the mortgage spread dynamic",
-          "body": "Mortgage rates usually track 10-year Treasury yields closely. When equity markets experience high volatility, investors demand higher risk premiums, which stretches the spread wider."
+          "heading": "The illusion of aggregate demand",
+          "body": "People look at total housing demand as one number. In reality, entry-level buyers are getting priced out by stubborn construction costs and rates."
         },
         {
-          "heading": "Why rate cuts are not transferring to borrowers",
-          "body": "Even when benchmark yields drop, lenders cannot pass full savings to buyers. Widened spreads absorb the yield drops, keeping consumer interest rates artificially sticky."
+          "heading": "Underwriting the cash-heavy buyer",
+          "body": "When a file hits my desk from a builder community now, the borrower often brings significant equity from a previous sale or outside wealth."
         },
         {
-          "heading": "The view inside underwriting operations",
-          "body": "Here's what this actually changes when a file hits underwriting: Secondary desks pad rate-lock buffers to offset daily spread risk, directly shrinking borrower pre-approval limits."
+          "heading": "Shifting incentives",
+          "body": "Builders are relying less on raw volume and more on targeted rate buydowns to keep those specific qualified buyers moving through the pipeline."
         },
         {
-          "heading": "Long term pressure on secondary marketing",
-          "body": "Secondary market pricing desks must price in hedging costs against stock-driven rate shifts. That means higher origination charges for borrowers across all loan channels."
+          "heading": "Pipeline reality check",
+          "body": "If your pre-approvals rely on average income metrics from two years ago, your fallout rate on new construction loans is going to skyrocket."
         }
       ],
-      "my_take_heading": "The spread is the real rate driver",
-      "my_take": "Stop watching 10-year yields to predict mortgage rate relief. Until stock market volatility cools and spreads shrink back to historical norms, lower benchmark yields will not unlock housing affordability.",
-      "action_lo": "Educate borrowers on spread buffers so they lock early rather than float during high market volatility.",
-      "action_realtor": "Prepare buyers for rate lock fees and explain why daily rate quotes shift unexpectedly despite steady Treasury headlines.",
-      "cta_question": "Are your secondary desks widening rate-lock buffers to manage current spread volatility?"
+      "my_take_heading": "Stop treating all buyers the same",
+      "my_take": "Builders who survive this cycle will stop chasing phantom demand and start designing products exclusively for cash-heavy move-up buyers.",
+      "action_lo": "Audit your builder relationships and ensure your pre-approval criteria match the higher down payment profile of today's active new construction buyer.",
+      "action_realtor": "Stop showing entry-level clients inventory they cannot sustainably finance, and pivot your focus to buyers with existing equity.",
+      "cta_question": "Are your builder partners shifting their floor plans or just complaining about traffic?"
     },
     {
-      "slug": "mortgage-rates-outlook-2027-ai-capital",
-      "title": "The 2027 battle between AI capital and mortgage rates",
+      "slug": "builder-capital-structure",
+      "title": "Why capital structure drives better homebuilder decisions",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "How AI spending threatens 2027 mortgage rates",
-      "caption": "The long-term path of mortgage rates isn't just about inflation anymore. Massive corporate borrowing for AI development is competing directly with mortgage-backed securities (bundles of residential mortgages sold to investors) for global capital. As tech companies issue high-yielding debt, mortgage bonds must offer higher yields to stay attractive. Here's what this actually changes when a file hits underwriting: Underwriters will face tighter DTI (how much of your income goes to debt) limits as baseline rates stay elevated through 2027. Expecting a return to historical rate lows ignores this massive capital market shift. Smart originators must adapt their pipeline strategy now.\n\nSource : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates射",
+      "source_url": "https://www.housingwire.com/articles/builder-capital-structure-part-6/",
+      "cover_text": "Capital flexibility beats the lowest cost.",
+      "caption": "In development and construction, everybody chases the lowest cost of capital. But as any veteran who has watched projects stall will tell you, flexibility and unused capacity matter way more when the market gets choppy. When liquidity tightens, the builder with the smartest capital stack wins, not the one who saved a few basis points on paper. Let us look at why corporate finance choices dictate your local market inventory.\n\nSource : https://tinyurl.com/2dkx9863\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates射"
+        "#housingmarket",
+        "#realestateagent",
+        "#mortgagebroker"
       ],
-      "hook_tag": "2027 Market Outlook",
-      "hook": "Massive AI tech investments could lock mortgage rates higher through 2027.",
-      "what_happened_heading": "Tech capital competition impacts long term bond yields",
-      "what_happened": "Trillions in capital pouring into AI infrastructure projects are competing directly with government and mortgage debt for investor capital. This structural shift threatens to push benchmark borrowing costs higher over the next three years.",
+      "hook_tag": "Builder Finance",
+      "hook": "Unused financial capacity matters more than finding the lowest interest rate.",
+      "what_happened_heading": "The true cost of capital",
+      "what_happened": "Analysis of homebuilder capital structures reveals that financial flexibility outperforms a low cost of capital during market shifts. Builders must prioritize liquidity over squeezing every last percentage point of savings.",
       "breakdown": [
         {
-          "heading": "Capital competition pulls money from bonds",
-          "body": "Corporate debt issued to finance massive technology infrastructure draws global capital away from mortgage-backed securities (bundles of residential mortgages sold to investors)."
+          "heading": "The trap of cheap debt",
+          "body": "Chasing the absolute lowest borrowing cost often locks a builder into rigid covenants that destroy operational flexibility when conditions shift."
         },
         {
-          "heading": "Higher yields required to attract investors",
-          "body": "To compete with high-yielding tech corporate bonds, residential mortgage bonds must offer higher returns. That directly pushes consumer mortgage rates up."
+          "heading": "Underwriting corporate balance sheets",
+          "body": "When lenders look at builder lines of credit, we care less about the stated rate and more about their cash reserves and undrawn capacity."
         },
         {
-          "heading": "Underwriting capacity faces tighter debt constraints",
-          "body": "Here's what this actually changes when a file hits underwriting: Sustained higher base rates lower maximum qualifying loan amounts, forcing stricter evaluation of DTI (how much of your income goes to debt)."
+          "heading": "Inventory pacing power",
+          "body": "Builders with flexible capital can slow down starts without panicking, protecting land values instead of fire-selling finished homes to service debt."
         },
         {
-          "heading": "Structural shifts redefine normal rate floors",
-          "body": "Industry executives waiting for a return to ultra-low rates are misjudging macro capital flows. The historical baseline for mortgage rates is permanently shifting higher."
+          "heading": "The supply chain connection",
+          "body": "Financial liquidity lets builders lock in trade partners early, avoiding the costly delays that kill project margins and push closing dates back."
         }
       ],
-      "my_take_heading": "Capital competition replaces Fed policy as rate driver",
-      "my_take": "Housing is no longer just fighting inflation; it is competing with AI infrastructure for global capital. That competition sets a higher floor for mortgage rates through 2027.",
-      "action_lo": "Structure long-term client strategy around structural higher rates rather than promising temporary rate drops.",
-      "action_realtor": "Focus buyers on housing equity growth and lifestyle needs rather than timing market rate cycles.",
-      "cta_question": "How is your leadership team adjusting 3-year origination forecasts for higher baseline capital costs?"
+      "my_take_heading": "Liquidity is your best insurance policy",
+      "my_take": "A slightly higher cost of capital is a cheap price to pay for the freedom to pivot when the market sneezes.",
+      "action_lo": "Check the balance sheet strength of your local builder clients before you commit to funding their buyer pipelines.",
+      "action_realtor": "Partner with builders who have strong balance sheets so your clients do not get caught in mid-construction bankruptcy delays.",
+      "cta_question": "How often do you evaluate a builder's financial health before selling their homes?"
     },
     {
-      "slug": "underwriting-risk-market-volatility-rates",
-      "title": "How market volatility changes underwriting approval limits",
+      "slug": "mortgage-lock-in-whole-move",
+      "title": "Mortgage lock-in: Price the whole move, not one loan",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "How market volatility shrinks borrower approval limits",
-      "caption": "Market volatility isn't just an equities problem—it directly impacts mortgage underwriting. When stock market swings widen mortgage spreads, lenders must cushion their risk with wider pricing buffers. Here's what this actually changes when a file hits underwriting: That extra quarter-point buffer added to hedge market risk pushes buyers with tight DTI (how much of your income goes to debt) ratios straight into declination territory. A pre-approval issued two weeks ago might not work today if rates shift while floating. Loan officers need to actively monitor un-locked pipelines, while realtors should build buffer time into financing contingencies.\n\nSource : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer射",
+      "source_url": "https://www.housingwire.com/articles/mortgage-lock-in-whole-move/",
+      "cover_text": "Keep the 3 percent rate? Maybe.",
+      "caption": "Everyone is terrified of giving up their 3 percent mortgage rate. But holding onto that low payment while turning your old property into a rental can wreck your next purchase if you do not price the whole move. As an underwriter, I see borrowers try to protect an old rate while blowing up their DTI (how much of your income goes to debt) on the new loan. Let us break down how to look at the entire financial picture instead of clinging to one legacy note.\n\nSource : https://tinyurl.com/2ypy7bgu\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #firsttimehomebuyer #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#loanofficer射"
+        "#mortgagerates",
+        "#firsttimehomebuyer",
+        "#homebuying"
       ],
-      "hook_tag": "Underwriting Strategy",
-      "hook": "Market volatility is quietly tightening loan approvals before files reach underwriting.",
-      "what_happened_heading": "Volatility forces lenders to widen margin buffers",
-      "what_happened": "Unpredictable swings in stock markets have increased risk for mortgage lenders holding pipeline commitments. To protect profit margins, lenders are enforcing stricter pricing and tighter guidelines on un-locked files.",
+      "hook_tag": "Rate Lock Dilemma",
+      "hook": "Keeping your 3% mortgage might destroy your chances at your next home.",
+      "what_happened_heading": "Evaluating the whole financial move",
+      "what_happened": "Homeowners clinging to a low mortgage rate by renting out their old home must analyze the impact on their next purchase. The decision involves weighing cash reserves and subsequent loan qualifications, not just the old payment.",
       "breakdown": [
         {
-          "heading": "Pipeline risk increases for mortgage lenders",
-          "body": "When market spreads widen unexpectedly, un-locked loan applications lose value before secondary market sale. Lenders absorb these losses unless they build protective margins."
+          "heading": "The rate obsession trap",
+          "body": "Borrowers hyper-focus on protecting a sub-4% note, forgetting that adding a second primary mortgage or complex rental debt changes their entire risk profile."
         },
         {
-          "heading": "Higher pricing buffers lower purchasing power",
-          "body": "To hedge against wild market swings, lenders increase rate quotes slightly. This extra buffer increases monthly payments and reduces maximum purchasing power for buyers."
+          "heading": "Underwriting the departure residence",
+          "body": "If you rent out the old house, underwriters do not just trust your word. We need signed leases and often offset losses depending on your tax returns."
         },
         {
-          "heading": "Underwriters examine debt ratios more strictly",
-          "body": "Here's what this actually changes when a file hits underwriting: Marginally qualified borrowers get pushed over legal DTI (how much of your income goes to debt) caps due to rate-buffer pricing."
+          "heading": "Cash out the door",
+          "body": "Keeping the old home ties up substantial equity. You might find yourself short on the cash needed for down payment and reserves on the new property."
         },
         {
-          "heading": "Pre-approvals require constant recalculation",
-          "body": "Pre-approval letters issued during quiet market periods become invalid when spread volatility spikes. Originators must re-qualify buyers continuously."
+          "heading": "DTI calculation friction",
+          "body": "Your new DTI (how much of your income goes to debt) can spike dangerously high when carrying two mortgages, even if the old one is technically a rental."
         }
       ],
-      "my_take_heading": "Margin protection creates invisible credit tightening",
-      "my_take": "The market doesn't need formal guideline changes to tighten credit. Spread volatility acts as an invisible tightening mechanism that cuts borrower capacity before underwriters even open the file.",
-      "action_lo": "Re-evaluate buyer debt ratios weekly on floating files to avoid unexpected underwriting rejections at lock.",
-      "action_realtor": "Insert finance contingency extensions into purchase offers to accommodate volatile rate-lock windows.",
-      "cta_question": "Is your pipeline seeing more files fail DTI checks due to floating rate adjustments?"
+      "my_take_heading": "Look at the net cash, not the rate",
+      "my_take": "Sentimentality toward a 3 percent rate will cost you more in lost buying power than ripping off the band-aid and selling.",
+      "action_lo": "Run a dual-scenario analysis for clients wanting to keep their old home, showing them exact DTI impacts before they make an offer.",
+      "action_realtor": "Help clients look past their current interest rate and calculate the actual net proceeds and cash required for their next lifestyle move.",
+      "cta_question": "Are your clients willing to sell their low-rate homes, or are they stubbornly holding on?"
     },
     {
-      "slug": "stock-wealth-vs-housing-market-affordability",
-      "title": "Why stock market gains aren't easing housing affordability",
+      "slug": "builder-capital-structure-redux",
+      "title": "Why capital structure drives better homebuilder decisions part two",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "Why stock riches aren't fixing housing affordability",
-      "caption": "The stock market boom is creating a sharp divide in the housing market. While tech gains generate massive liquidity for cash buyers, the resulting market volatility keeps mortgage spreads wide and borrowing costs high for financed buyers. Here's what this actually changes when a file hits underwriting: Buyers liquidating stocks face strict rules around asset seasoning (proving funds were held for 60 days) and capital gains tax liabilities. Meanwhile, standard buyers relying solely on wages are squeezed by high rates and firm home prices. Winning in today's market requires tailored strategies for both client segments.\n\nSource : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket射",
+      "source_url": "https://www.housingwire.com/articles/builder-capital-structure-part-6/",
+      "cover_text": "Structure dictates builder survival.",
+      "caption": "We talk endlessly about market demand and interest rates, but the real engine behind housing supply is how builders fund their operations. Part six of the ongoing builder capital analysis proves that financial structure dictates market behavior far more than consumer sentiment. When you understand how revolving debt and equity lines work behind the scenes, you can predict which developers will discount and which ones will hold firm. Here is the operational breakdown.\n\nSource : https://tinyurl.com/2dkx9863\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#housingmarket射"
+        "#housingmarket",
+        "#realestateinvesting",
+        "#mortgagebroker"
       ],
-      "hook_tag": "Housing Affordability",
-      "hook": "Record stock gains are creating a wider divide in housing affordability.",
-      "what_happened_heading": "Tech wealth pushes housing demand while rates stay high",
-      "what_happened": "Booming tech stocks have created concentrated equity wealth, but market volatility keeps mortgage rates elevated. This split leaves entry-level buyers stuck while equity-rich buyers dominate purchase activity.",
+      "hook_tag": "Builder Strategy",
+      "hook": "How a builder structures their capital dictates whether they slash prices or hold.",
+      "what_happened_heading": "Connecting finance to inventory",
+      "what_happened": "Advanced analysis of builder capital structures shows that financial design directly dictates pricing strategy and inventory release pacing. Understanding these mechanics explains why some builders drop prices while others stand pat.",
       "breakdown": [
         {
-          "heading": "Stock wealth boosts cash buyers",
-          "body": "Investors cashing out stock gains can make large down payments or cash offers, bypassing high mortgage interest rates entirely in competitive markets."
+          "heading": "The cost of rigid debt",
+          "body": "Builders funded by strict institutional lenders have zero room to breathe when absorption slows down in a volatile rate environment."
         },
         {
-          "heading": "Financed buyers face doubled pressure",
-          "body": "Borrowers relying on mortgage financing face both high home prices driven by cash buyers and elevated interest rates caused by spread volatility."
+          "heading": "Underwriter view of land loans",
+          "body": "When evaluating builder credit lines, we look closely at land acquisition loans versus vertical construction financing to spot potential default risks."
         },
         {
-          "heading": "Underwriters analyze non-traditional asset verification",
-          "body": "Here's what this actually changes when a file hits underwriting: Verifying stock-based income or equity liquidation requires strict asset seasoning (proving funds were held for 60 days)."
+          "heading": "Pricing power mechanics",
+          "body": "A builder with diverse capital sources can absorb temporary holding costs without panicking and dropping neighborhood home values."
         },
         {
-          "heading": "Bifurcated market distorts regional housing",
-          "body": "Housing demand is splitting sharply between tech-heavy markets with high cash activity and traditional markets struggling under elevated mortgage rates."
+          "heading": "Long-term market stability",
+          "body": "Financial resilience at the corporate level prevents the kind of distress sales that distort local appraisal values for retail resale agents."
         }
       ],
-      "my_take_heading": "Equities drive housing inequality",
-      "my_take": "The current market rewards liquid asset holders while penalizing wage earners dependent on mortgages. High stock valuations keep home prices firm even as rate spreads restrict main street affordability.",
-      "action_lo": "Build specialized expertise in asset-depletion and stock-based income documentation to capture equity-rich buyers.",
-      "action_realtor": "Structure offers for wage-earning buyers that leverage seller concessions rather than competing on purchase price alone.",
-      "cta_question": "What percentage of your closed purchase volume this quarter involved stock liquidation down payments?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "ai-stocks-mortgage-rate-spreads",
-      "title": "Por qué la volatilidad de las acciones de IA frena las tasas hipotecarias",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "Por qué las acciones de IA frenan las tasas",
-      "caption": "Los altibajos en la bolsa por las acciones de IA están afectando las tasas hipotecarias. Aunque los titulares solo hablan del rendimiento del Bono del Tesoro a 10 años, la verdadera historia está en el diferencial de tasas (mortgage spread), es decir, la brecha entre esos bonos y las tasas de las hipotecas. Cuando la bolsa sube y baja sin control, los mercados secundarios exigen un mayor margen por riesgo. ¿Qué cambia esto cuando tu caso llega al asesor de préstamos? Los prestamistas agregan un margen de protección al congelar la tasa, elevando lo que paga tu comprador sin importar la calma en los bonos. Hasta que la volatilidad se reduzca, las bajadas de tasas no llegarán del todo al comprador. Como oficial de préstamos, explica esto a tiempo para que tus clientes no pierdan poder de compra.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates射",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates射"
-      ],
-      "hook_tag": "Volatilidad de tasas",
-      "hook": "La volatilidad del sector tecnológico de IA mantiene altas las tasas hipotecarias.",
-      "what_happened_heading": "La volatilidad bursátil altera el costo real de las hipotecas",
-      "what_happened": "La reciente volatilidad bursátil impulsada por empresas de IA amplió el diferencial de tasas (mortgage spread) frente a los bonos del Tesoro a 10 años. Esta distorsión mantiene elevadas las tasas para compradores aunque el mercado de bonos muestre calma.",
-      "breakdown": [
-        {
-          "heading": "Cómo funciona el diferencial de tasas",
-          "body": "Las tasas hipotecarias suelen seguir a los bonos a 10 años. Si la bolsa se vuelve inestable, los inversores exigen más rentabilidad, ampliando la brecha entre ambos."
-        },
-        {
-          "heading": "Por qué los recortes no llegan al comprador",
-          "body": "Aunque los rendimientos base bajen, los prestamistas no pueden pasar todo el ahorro al comprador. El diferencial ampliado absorbe la bajada y mantiene las tasas infladas de forma artificial."
-        },
-        {
-          "heading": "Lo que ocurre en la evaluación del préstamo",
-          "body": "Al llegar el expediente al asesor, la mesa secundaria aumenta el margen al congelar la tasa. Esto protege al prestamista del riesgo, pero reduce de inmediato el presupuesto del comprador."
-        },
-        {
-          "heading": "Presión continua en el mercado secundario",
-          "body": "Las mesas de precios deben cubrir los costos de protegerse ante giros bursátiles. Esto se traduce en mayores cargos de originación para los compradores en cualquier tipo de préstamo."
-        }
-      ],
-      "my_take_heading": "El diferencial es quien manda en la tasa",
-      "my_take": "Deja de mirar solo el bono a 10 años para predecir rebajas. Mientras la bolsa siga volátil y el diferencial no regrese a sus promedios históricos, las caídas en las tasas base no mejorarán la accesibilidad a la vivienda.",
-      "action_lo": "Explica a tus clientes cómo funciona el margen de protección para que bloqueen su tasa temprano en lugar de flotar con un mercado volátil.",
-      "action_realtor": "Prepara a los compradores para los costos de bloqueo y explica por qué la tasa diaria cambia aunque las noticias de bonos parezcan estables.",
-      "cta_question": "¿Tus mesas secundarias están aumentando los márgenes de bloqueo para gestionar la volatilidad actual?"
-    },
-    {
-      "slug": "mortgage-rates-outlook-2027-ai-capital",
-      "title": "La batalla entre el capital de IA y las tasas hipotecarias hacia 2027",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "El gasto en IA amenazaría las tasas hipotecarias",
-      "caption": "El futuro de las tasas hipotecarias ya no depende únicamente de la inflación. La enorme cantidad de dinero que las corporaciones piden prestado para desarrollar inteligencia artificial compite directamente con los títulos respaldados por hipotecas (MBS) por conseguir inversionistas. Cuando las empresas tecnológicas ofrecen deuda con rendimientos altos, los bonos hipotecarios se ven obligados a pagar más para seguir siendo atractivos. ¿Qué cambia esto cuando tu expediente llega al asesor (underwriter)? El equipo de evaluación aplicará límites más estrictos a la relación deuda-ingreso (DTI) porque las tasas base seguirán elevadas hasta 2027. Esperar un regreso a los mínimos históricos ignora este cambio gigantesco en el mercado de capitales. Los originadores inteligentes deben adaptar su estrategia de prospección desde ahora.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates射",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates射"
-      ],
-      "hook_tag": "Perspectiva de mercado 2027",
-      "hook": "Inversiones gigantescas en IA podrían mantener las tasas altas hasta 2027.",
-      "what_happened_heading": "La competencia de capital tecnológico presiona los rendimientos a largo plazo",
-      "what_happened": "Trillones de dólares destinados a infraestructura de IA compiten directamente con la deuda pública e hipotecaria por el capital de los inversionistas. Este cambio estructural amenaza con empujar al alza los costos de endeudamiento durante los próximos tres años.",
-      "breakdown": [
-        {
-          "heading": "La competencia por el capital resta dinero a las hipotecas",
-          "body": "La deuda emitida para financiar tecnología atrae el capital global y lo aleja de los títulos respaldados por hipotecas (MBS), los paquetes de préstamos residenciales vendidos a inversionistas."
-        },
-        {
-          "heading": "Se exigen mayores rendimientos para atraer inversionistas",
-          "body": "Para competir con el alto rendimiento de los bonos tecnológicos, los bonos hipotecarios deben ofrecer mayores ganancias. Eso empuja directamente al alza las tasas de interés para los compradores."
-        },
-        {
-          "heading": "La evaluación del crédito enfrenta mayores restricciones de deuda",
-          "body": "Cuando el caso llega al asesor, las tasas base más altas reducen el monto máximo del préstamo. Esto obliga a revisar con más rigor la relación deuda-ingreso (DTI) del cliente."
-        },
-        {
-          "heading": "Cambios estructurales fijan un nuevo piso para las tasas",
-          "body": "Quienes esperan volver a tasas ultrabajas están calculando mal los flujos de capital. El punto de partida histórico para las tasas hipotecarias ha subido de forma permanente."
-        }
-      ],
-      "my_take_heading": "La competencia por el capital supera las decisiones de la Fed",
-      "my_take": "El sector vivienda ya no solo lucha contra la inflación; ahora compite contra la tecnología de IA por capital global. Esa competencia fija un piso más alto para las tasas hipotecarias de aquí al año 2027.",
-      "action_lo": "Diseña la estrategia de tus clientes en función de tasas estructuralmente más altas, en vez de prometer caídas temporales.",
-      "action_realtor": "Enfoca a los compradores en la plusvalía a largo plazo y sus necesidades de vida, no en intentar adivinar el ciclo de las tasas.",
-      "cta_question": "¿Cómo está ajustando tu equipo directivo las proyecciones a 3 años frente a mayores costos de capital?"
-    },
-    {
-      "slug": "underwriting-risk-market-volatility-rates",
-      "title": "Cómo la volatilidad del mercado reduce los límites de aprobación hipotecaria",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "La volatilidad reduce los límites de tu aprobación",
-      "caption": "La volatilidad del mercado bursátil no solo impacta a las acciones, también afecta las hipotecas. Cuando la inestabilidad en la bolsa amplía el diferencial de tasas, los prestamistas se protegen aumentando sus márgenes de ganancia. ¿Qué cambia esto cuando tu expediente llega al asesor (underwriter)? Ese margen extra de un cuarto de punto, añadido para amortiguar el riesgo del mercado, deja fuera de aprobación a compradores con una relación deuda-ingreso (DTI) ajustada. Una preaprobación emitida hace dos semanas puede no funcionar hoy si las tasas variaron mientras el préstamo continuaba flotando. Los oficiales de préstamos deben revisar activamente las solicitudes sin tasa congelada, mientras que los agentes de bienes raíces necesitan incluir más tiempo de margen en las contingencias de financiamiento.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer射",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer射"
-      ],
-      "hook_tag": "Estrategia de evaluación",
-      "hook": "La volatilidad del mercado está frenando aprobaciones antes de llegar al asesor.",
-      "what_happened_heading": "La volatilidad obliga a los prestamistas a ampliar sus márgenes",
-      "what_happened": "Los altibajos impredecibles en la bolsa han aumentado el riesgo para los prestamistas que mantienen préstamos pendientes de congelar. Para proteger sus márgenes de ganancia, las entidades aplican precios más altos y reglas más estrictas a los expedientes en flotación.",
-      "breakdown": [
-        {
-          "heading": "Aumenta el riesgo en los préstamos no congelados",
-          "body": "Cuando los diferenciales aumentan sin aviso, las solicitudes sin tasa bloqueada pierden valor antes de venderse en el mercado secundario. Los prestamistas absorben esas pérdidas si no aplican márgenes protectores."
-        },
-        {
-          "heading": "Márgenes más altos reducen la capacidad de compra",
-          "body": "Para cubrirse de los giros del mercado, las entidades elevan levemente las cotizaciones. Este ajuste aumenta el pago mensual y reduce el monto máximo que puede solicitar el comprador."
-        },
-        {
-          "heading": "Los asesores revisan las deudas con mayor rigor",
-          "body": "Al llegar el expediente al asesor, los compradores al límite del crédito quedan descalificados porque el margen de tasa eleva su relación deuda-ingreso (DTI) por encima del máximo legal."
-        },
-        {
-          "heading": "Las preaprobaciones requieren recalcularse constantemente",
-          "body": "Las cartas de preaprobación emitidas en momentos de calma pierden validez cuando se dispara la volatilidad. Los originadores deben reevaluar la capacidad de los compradores de manera continua."
-        }
-      ],
-      "my_take_heading": "La protección de márgenes endurece el crédito sin aviso",
-      "my_take": "El mercado no necesita cambiar sus normas oficiales para endurecer el crédito. La volatilidad del diferencial actúa como un freno invisible que reduce la capacidad del comprador antes de que el asesor abra el expediente.",
-      "action_lo": "Revisa semanalmente la relación deuda-ingreso de los clientes con tasa flotante para evitar rechazos inesperados al congelar.",
-      "action_realtor": "Agrega extensiones en las contingencias de financiamiento dentro de las ofertas para manejar plazos de congelación volátiles.",
-      "cta_question": "¿Tu equipo está viendo más casos rechazados por DTI debido a ajustes en la tasa flotante?"
-    },
-    {
-      "slug": "stock-wealth-vs-housing-market-affordability",
-      "title": "Por qué las ganancias bursátiles no solucionan la accesibilidad a la vivienda",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/ai-stocks-mortgage-rates-yield/",
-      "cover_text": "Las ganancias bursátiles no solucionan comprar vivienda",
-      "caption": "El auge de la bolsa está creando una profunda división en el mercado inmobiliario. Mientras las ganancias de las grandes empresas tecnológicas generan enorme liquidez para compradores en efectivo, la volatilidad resultante mantiene amplios los diferenciales hipotecarios y elevados los costos de financiamiento. ¿Qué cambia esto cuando tu expediente llega al asesor (underwriter)? Quienes liquidan acciones enfrentan reglas estrictas sobre la antigüedad de los fondos (comprobar 60 días en cuenta) y obligaciones por impuestos a las ganancias de capital. Mientras tanto, los compradores tradicionales que dependen solo de su sueldo quedan atrapados entre tasas altas y precios firmes. Ganar en el mercado actual exige diseñar estrategias a la medida para ambos tipos de cliente.\n\nFuente : https://tinyurl.com/25zwqgqw\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket射",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket射"
-      ],
-      "hook_tag": "Accesibilidad a la vivienda",
-      "hook": "Las ganancias récord en la bolsa profundizan la brecha para comprar vivienda.",
-      "what_happened_heading": "La riqueza tecnológica impulsa la demanda mientras las tasas siguen altas",
-      "what_happened": "El auge de las acciones tecnológicas ha concentrado gran patrimonio en pocos inversionistas, pero la volatilidad del mercado mantiene elevadas las tasas hipotecarias. Esta división frena a los compradores de primer ingreso mientras los compradores con capital dominan el mercado.",
-      "breakdown": [
-        {
-          "heading": "La riqueza bursátil favorece a los compradores en efectivo",
-          "body": "Los inversionistas que retiran sus ganancias en bolsa aportan grandes enganches o pagan en efectivo, evitando por completo las altas tasas hipotecarias en mercados donde hay mucha competencia."
-        },
-        {
-          "heading": "Los compradores financed sufren una doble presión",
-          "body": "Quienes requieren una hipoteca enfrentan precios altos impulsados por ofertas en efectivo y tasas de interés elevadas causadas por la volatilidad en los diferenciales del mercado."
-        },
-        {
-          "heading": "Los asesores analizan la verificación de activos no tradicionales",
-          "body": "Al revisar el expediente, el asesor exige verificación rigurosa de fondos e ingresos bursátiles, incluyendo la comprobación de que el dinero permaneció al menos 60 días en la cuenta."
-        },
-        {
-          "heading": "Un mercado dividido altera la dinámica inmobiliaria regional",
-          "body": "La demanda se divide marcadamente entre mercados tecnológicos con abundantes compras en efectivo y zonas tradicionales que sufren por el impacto de las altas tasas de interés."
-        }
-      ],
-      "my_take_heading": "Las acciones acentúan la desigualdad en la vivienda",
-      "my_take": "El mercado actual premia a quienes poseen activos líquidos y castiga a los asalariados que dependen de una hipoteca. Las elevadas valoraciones bursátiles sostienen los precios de las casas aunque las altas tasas frenen el acceso del comprador común.",
-      "action_lo": "Especialízate en documentación de ingresos por activos y venta de acciones para atender a compradores con alto patrimonio.",
-      "action_realtor": "Diseña ofertas para compradores asalariados que aprovechen las concesiones del vendedor en lugar de competir únicamente en el precio de compra.",
-      "cta_question": "¿Qué porcentaje de tus cierres este trimestre incluyó enganches provenientes de la liquidación de acciones?"
+      "my_take_heading": "Capital structure is destiny",
+      "my_take": "You cannot understand local housing inventory until you understand the debt covenants keeping the local builders awake at night.",
+      "action_lo": "Educate your referral partners on builder financial health so they can advise buyers on which local subdivisions are safe bets.",
+      "action_realtor": "Look past the marketing brochures and learn which local builders have the balance sheet strength to finish their phases on time.",
+      "cta_question": "Do you factor a builder's financial backing into your purchase recommendations?"
     }
   ]
 }
