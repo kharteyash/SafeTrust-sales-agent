@@ -1,182 +1,138 @@
 {
   "carousels": [
     {
-      "slug": "builder-demand-pool",
-      "title": "Builders face a smaller pool of ready buyers",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/who-buys-new-homes/",
-      "cover_text": "The new home buyer pool is shrinking.",
-      "caption": "Everyone is talking about housing demand like it is one giant bucket of buyers. It is not. New construction builders are now facing a much smaller, highly specific pool of qualified consumers who can actually handle today's costs. As a former underwriter, I look past the glossy builder sales offices and check the actual debt profiles walking through the door. If you are structuring files for new construction right now, you need to know who is left standing and how their income profile differs from the peak years. Check out the breakdown to see the real underwriting shift happening on site.\n\nSource : https://tinyurl.com/22qawdhn\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
+      "slug": "fannie-mae-lease-income-rules",
+      "title": "Fannie Mae Changes Move-Up Buyer Rent Rules",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/fannie-mae-drops-signed-leases-move-loan-math",
+      "cover_text": "Signed leases won't save move up buyers",
+      "caption": "Fannie Mae is cracking down on how move-up buyers use rental income from departing homes to qualify. Effective Dec. 1, lenders must establish market rent through independent valuation, even if the buyer already has a signed lease. In underwriting, paper leases will no longer bypass appraisal checks to clear DTI (how much income goes to debt). This closes a major loophole where inflated agreements offset high mortgage payments. Loan officers and realtors need to prepare clients for market rent appraisals early in the process to prevent closing delays.\n\nSource : https://tinyurl.com/2deto7r9\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateinvesting",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Underwriting update",
+      "hook": "Signed leases no longer count automatically for move up buyers.",
+      "what_happened_heading": "Fannie Mae changes market rent verification rules",
+      "what_happened": "Fannie Mae updated guidelines for move-up buyers using rent from their departing home to qualify. Starting Dec. 1, lenders must establish market rent regardless of whether a signed lease exists.",
+      "breakdown": [
+        {
+          "heading": "Paper leases lost their free pass",
+          "body": "Borrowers used to submit a signed lease agreement to offset their current mortgage payment. Now, a signed lease alone won't clear DTI (how much income goes to debt)."
+        },
+        {
+          "heading": "Appraisals now control the income calculation",
+          "body": "Lenders must obtain a market rent analysis to verify actual potential rent. If the appraiser's number is lower than the lease, the lower market rent rules."
+        },
+        {
+          "heading": "Here is what changes in underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: underwriters can no longer accept paper leases without independent market validation, killing fast-tracked approvals for departing residences."
+        },
+        {
+          "heading": "Move up timelines will stretch out",
+          "body": "Loan officers must order market rent schedules earlier in the process. Expect additional delays whenever lease terms exceed local market rent estimates."
+        }
+      ],
+      "my_take_heading": "Paper leases were a massive loophole",
+      "my_take": "Fannie Mae isn't killing move-up buyers; they're closing a loophole where fake or inflated leases wiped out debt ratios overnight. Real cash flow now requires real appraiser proof.",
+      "action_lo": "Order Form 1007 market rent schedules on departing residences immediately at application.",
+      "action_realtor": "Counsel move-up sellers that lease agreements won't bypass lender appraisal standards for rental income.",
+      "cta_question": "Will this rule change slow down your move-up buyer transactions this winter?"
+    },
+    {
+      "slug": "title-deed-fraud-closing-table",
+      "title": "Seller Impersonation Fraud Hits Closing Tables",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/deed-fraud-closing-table/",
+      "cover_text": "Deed fraud is executing at closing tables",
+      "caption": "Three in five title professionals reported seller impersonation attempts this year, according to ALTA (American Land Title Association). Fraudsters are targeting vacant and unencumbered properties, aiming for the wire payout at the closing table. In underwriting, this forces tighter scrutiny of seller identity verification and funding instructions before issuing clear to close. Industry professionals must treat seller verification as a frontline security issue rather than a routine closing formality.\n\nSource : https://tinyurl.com/2b5esgzv\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #mortgagebroker #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#mortgagebroker",
         "#homebuying"
       ],
-      "hook_tag": "Builder Markets",
-      "hook": "The buyer pool for new construction is shrinking to a specific demographic.",
-      "what_happened_heading": "Targeting the remaining active buyers",
-      "what_happened": "Homebuilders are adjusting their sales strategies as the pool of ready buyers contracts. They must now focus closely on who can still qualify and close in this rate environment.",
+      "hook_tag": "Fraud prevention",
+      "hook": "Seller impersonation fraud is hitting closing tables at scale.",
+      "what_happened_heading": "Title pros report surge in impersonation attempts",
+      "what_happened": "Data from ALTA (American Land Title Association) shows three in five title professionals saw seller impersonation attempts this year. Fraudsters are targeting funds right at the closing table.",
       "breakdown": [
         {
-          "heading": "The illusion of aggregate demand",
-          "body": "People look at total housing demand as one number. In reality, entry-level buyers are getting priced out by stubborn construction costs and rates."
+          "heading": "Fraud has shifted to vacant properties",
+          "body": "Impersonators target vacant land or free-and-clear homes to create fake seller identities. They push quick cash sales and remote closings to avoid detection."
         },
         {
-          "heading": "Underwriting the cash-heavy buyer",
-          "body": "When a file hits my desk from a builder community now, the borrower often brings significant equity from a previous sale or outside wealth."
+          "heading": "Closing tables are the final target",
+          "body": "Once identity theft succeeds during listing, the wire payout at closing becomes the ultimate payoff. Title companies are intercepting fake payouts right before funding."
         },
         {
-          "heading": "Shifting incentives",
-          "body": "Builders are relying less on raw volume and more on targeted rate buydowns to keep those specific qualified buyers moving through the pipeline."
+          "heading": "Here is what changes in underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: underwriters must scrutinize cash-out proceeds and unverified seller IDs, requiring multi-layered identity verification before clearing files for wire dispatch."
         },
         {
-          "heading": "Pipeline reality check",
-          "body": "If your pre-approvals rely on average income metrics from two years ago, your fallout rate on new construction loans is going to skyrocket."
+          "heading": "Remote closings require strict identity protocols",
+          "body": "Notary checks alone are no longer enough to satisfy title or lender risk desks. In-person verification and digital ID authentication are becoming mandatories."
         }
       ],
-      "my_take_heading": "Stop treating all buyers the same",
-      "my_take": "Builders who survive this cycle will stop chasing phantom demand and start designing products exclusively for cash-heavy move-up buyers.",
-      "action_lo": "Audit your builder relationships and ensure your pre-approval criteria match the higher down payment profile of today's active new construction buyer.",
-      "action_realtor": "Stop showing entry-level clients inventory they cannot sustainably finance, and pivot your focus to buyers with existing equity.",
-      "cta_question": "Are your builder partners shifting their floor plans or just complaining about traffic?"
+      "my_take_heading": "Fraud is an operational flaw not title bad luck",
+      "my_take": "Seller impersonation isn't a title bad-luck story; it's a breakdown in initial listing verification. If realtors don't verify seller identity at contract, lenders pay the ultimate price at funding.",
+      "action_lo": "Implement mandatory wire verification calls and ID authentication before sending loan closing documents.",
+      "action_realtor": "Require live video or in-person ID checks for all vacant or unencumbered property listings.",
+      "cta_question": "Is your firm updating seller ID protocols before closing funds are wired?"
     },
     {
-      "slug": "builder-capital-structure",
-      "title": "Why capital structure drives better homebuilder decisions",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/builder-capital-structure-part-6/",
-      "cover_text": "Capital flexibility beats the lowest cost.",
-      "caption": "In development and construction, everybody chases the lowest cost of capital. But as any veteran who has watched projects stall will tell you, flexibility and unused capacity matter way more when the market gets choppy. When liquidity tightens, the builder with the smartest capital stack wins, not the one who saved a few basis points on paper. Let us look at why corporate finance choices dictate your local market inventory.\n\nSource : https://tinyurl.com/2dkx9863\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateagent",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Builder Finance",
-      "hook": "Unused financial capacity matters more than finding the lowest interest rate.",
-      "what_happened_heading": "The true cost of capital",
-      "what_happened": "Analysis of homebuilder capital structures reveals that financial flexibility outperforms a low cost of capital during market shifts. Builders must prioritize liquidity over squeezing every last percentage point of savings.",
-      "breakdown": [
-        {
-          "heading": "The trap of cheap debt",
-          "body": "Chasing the absolute lowest borrowing cost often locks a builder into rigid covenants that destroy operational flexibility when conditions shift."
-        },
-        {
-          "heading": "Underwriting corporate balance sheets",
-          "body": "When lenders look at builder lines of credit, we care less about the stated rate and more about their cash reserves and undrawn capacity."
-        },
-        {
-          "heading": "Inventory pacing power",
-          "body": "Builders with flexible capital can slow down starts without panicking, protecting land values instead of fire-selling finished homes to service debt."
-        },
-        {
-          "heading": "The supply chain connection",
-          "body": "Financial liquidity lets builders lock in trade partners early, avoiding the costly delays that kill project margins and push closing dates back."
-        }
-      ],
-      "my_take_heading": "Liquidity is your best insurance policy",
-      "my_take": "A slightly higher cost of capital is a cheap price to pay for the freedom to pivot when the market sneezes.",
-      "action_lo": "Check the balance sheet strength of your local builder clients before you commit to funding their buyer pipelines.",
-      "action_realtor": "Partner with builders who have strong balance sheets so your clients do not get caught in mid-construction bankruptcy delays.",
-      "cta_question": "How often do you evaluate a builder's financial health before selling their homes?"
-    },
-    {
-      "slug": "mortgage-lock-in-whole-move",
-      "title": "Mortgage lock-in: Price the whole move, not one loan",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-lock-in-whole-move/",
-      "cover_text": "Keep the 3 percent rate? Maybe.",
-      "caption": "Everyone is terrified of giving up their 3 percent mortgage rate. But holding onto that low payment while turning your old property into a rental can wreck your next purchase if you do not price the whole move. As an underwriter, I see borrowers try to protect an old rate while blowing up their DTI (how much of your income goes to debt) on the new loan. Let us break down how to look at the entire financial picture instead of clinging to one legacy note.\n\nSource : https://tinyurl.com/2ypy7bgu\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #firsttimehomebuyer #homebuying",
+      "slug": "2027-conforming-loan-limits-set",
+      "title": "FHFA Sets 2027 Conforming Loan Limit at $855,400",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/2027-conforming-loan-limit-hits-855400-outpacing-early-lender-bets",
+      "cover_text": "New conforming loan limits beat early bets",
+      "caption": "The FHFA (Federal Housing Finance Agency) announced the 2027 baseline conforming loan limit is $855,400, a $22,650 increase from 2026. This 2.72% bump beat early lender bets and expands agency financing options. In underwriting, moving loans from jumbo guidelines to automated conforming systems reduces reserve requirements and expands allowable DTI (how much income goes to debt). Loan officers should review their current pipelines to restructure loans under the new threshold.\n\nSource : https://tinyurl.com/2ca5qc6k\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#mortgagerates",
-        "#firsttimehomebuyer",
-        "#homebuying"
+        "#housingmarket",
+        "#loanofficer"
       ],
-      "hook_tag": "Rate Lock Dilemma",
-      "hook": "Keeping your 3% mortgage might destroy your chances at your next home.",
-      "what_happened_heading": "Evaluating the whole financial move",
-      "what_happened": "Homeowners clinging to a low mortgage rate by renting out their old home must analyze the impact on their next purchase. The decision involves weighing cash reserves and subsequent loan qualifications, not just the old payment.",
+      "hook_tag": "Capital markets",
+      "hook": "The 2027 conforming loan limit just jumped to $855,400.",
+      "what_happened_heading": "FHFA increases baseline conforming cap for 2027",
+      "what_happened": "The FHFA (Federal Housing Finance Agency) set the 2027 baseline conforming loan limit at $855,400. This represents a $22,650 increase, or 2.72%, from the 2026 baseline.",
       "breakdown": [
         {
-          "heading": "The rate obsession trap",
-          "body": "Borrowers hyper-focus on protecting a sub-4% note, forgetting that adding a second primary mortgage or complex rental debt changes their entire risk profile."
+          "heading": "Higher limits outpace early lender predictions",
+          "body": "The new baseline surpassed early borrowing thresholds introduced by dozens of lenders this fall. Borrowers gain expanded access to conventional financing earlier than anticipated."
         },
         {
-          "heading": "Underwriting the departure residence",
-          "body": "If you rent out the old house, underwriters do not just trust your word. We need signed leases and often offset losses depending on your tax returns."
+          "heading": "Jumbo pricing pressures shift back to conforming",
+          "body": "Buyers who previously required jumbo loans (loans above agency limits) can now use standard Fannie Mae and Freddie Mac programs. This lowers cash reserve expectations for buyers."
         },
         {
-          "heading": "Cash out the door",
-          "body": "Keeping the old home ties up substantial equity. You might find yourself short on the cash needed for down payment and reserves on the new property."
+          "heading": "Here is what changes in underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: files previously flagged for strict jumbo underwriting standards can now be underwritten under flexible automated underwriting system guidelines."
         },
         {
-          "heading": "DTI calculation friction",
-          "body": "Your new DTI (how much of your income goes to debt) can spike dangerously high when carrying two mortgages, even if the old one is technically a rental."
+          "heading": "Purchase power gets an immediate boost",
+          "body": "Higher loan limits allow buyers in mid-tier markets to purchase higher-priced homes without triggering tougher jumbo debt ratio limits or manual underwriting rules."
         }
       ],
-      "my_take_heading": "Look at the net cash, not the rate",
-      "my_take": "Sentimentality toward a 3 percent rate will cost you more in lost buying power than ripping off the band-aid and selling.",
-      "action_lo": "Run a dual-scenario analysis for clients wanting to keep their old home, showing them exact DTI impacts before they make an offer.",
-      "action_realtor": "Help clients look past their current interest rate and calculate the actual net proceeds and cash required for their next lifestyle move.",
-      "cta_question": "Are your clients willing to sell their low-rate homes, or are they stubbornly holding on?"
+      "my_take_heading": "Limits expand capacity without solving rate affordability",
+      "my_take": "Higher loan limits give high-balance buyers easier underwriting guidelines, but expanding credit limits without rate relief simply expands borrower leverage in high-cost housing markets.",
+      "action_lo": "Audit your pipeline for jumbo-bound buyers who now fit 2027 conforming guidelines.",
+      "action_realtor": "Update home search parameters for buyers capped near the prior limit to increase purchasing power.",
+      "cta_question": "How will the $855,400 conforming limit impact your pipeline moving into next year?"
     },
     {
-      "slug": "builder-capital-structure-redux",
-      "title": "Why capital structure drives better homebuilder decisions part two",
+      "slug": "nar-capital-gains-tax-proposal",
+      "title": "NAR Links Capital Gains Tax to Locked Inventory",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/builder-capital-structure-part-6/",
-      "cover_text": "Structure dictates builder survival.",
-      "caption": "We talk endlessly about market demand and interest rates, but the real engine behind housing supply is how builders fund their operations. Part six of the ongoing builder capital analysis proves that financial structure dictates market behavior far more than consumer sentiment. When you understand how revolving debt and equity lines work behind the scenes, you can predict which developers will discount and which ones will hold firm. Here is the operational breakdown.\n\nSource : https://tinyurl.com/2dkx9863\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateinvesting",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Builder Strategy",
-      "hook": "How a builder structures their capital dictates whether they slash prices or hold.",
-      "what_happened_heading": "Connecting finance to inventory",
-      "what_happened": "Advanced analysis of builder capital structures shows that financial design directly dictates pricing strategy and inventory release pacing. Understanding these mechanics explains why some builders drop prices while others stand pat.",
-      "breakdown": [
-        {
-          "heading": "The cost of rigid debt",
-          "body": "Builders funded by strict institutional lenders have zero room to breathe when absorption slows down in a volatile rate environment."
-        },
-        {
-          "heading": "Underwriter view of land loans",
-          "body": "When evaluating builder credit lines, we look closely at land acquisition loans versus vertical construction financing to spot potential default risks."
-        },
-        {
-          "heading": "Pricing power mechanics",
-          "body": "A builder with diverse capital sources can absorb temporary holding costs without panicking and dropping neighborhood home values."
-        },
-        {
-          "heading": "Long-term market stability",
-          "body": "Financial resilience at the corporate level prevents the kind of distress sales that distort local appraisal values for retail resale agents."
-        }
-      ],
-      "my_take_heading": "Capital structure is destiny",
-      "my_take": "You cannot understand local housing inventory until you understand the debt covenants keeping the local builders awake at night.",
-      "action_lo": "Educate your referral partners on builder financial health so they can advise buyers on which local subdivisions are safe bets.",
-      "action_realtor": "Look past the marketing brochures and learn which local builders have the balance sheet strength to finish their phases on time.",
-      "cta_question": "Do you factor a builder's financial backing into your purchase recommendations?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "builder-demand-pool",
-      "title": "Los constructores enfrentan menos compradores listos",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/who-buys-new-homes/",
-      "cover_text": "El grupo de compradores se reduce.",
-      "caption": "Todo el mundo habla de la demanda de vivienda como si fuera un solo balde de compradores. No es así. Los constructores de casas nuevas ahora ven un grupo mucho más pequeño y muy específico de consumidores calificados que realmente pueden afrontar los costos actuales. Como ex asesor, miro más allá de los brillantes mostradores y reviso los perfiles de deuda reales que llegan. Si estás estructurando archivos para construcción nueva, necesitas saber quién queda y cómo difiere su ingreso de los años de auge. Revisa el desglose para ver el verdadero cambio de underwriting en el sitio.\n\nFuente : https://tinyurl.com/22qawdhn\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
+      "source_url": "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
+      "cover_text": "Capital gains tax is locking up home listings",
+      "caption": "NAR (National Association of Realtors) reports that outdated capital gains tax exclusions are keeping 638,000 home listings off the market. The organization is advocating to double current tax caps to $500,000 for single filers and $1,000,000 for joint filers, indexed to inflation. In underwriting, heavy capital gains liabilities reduce net proceeds available for buyers down-sizing or purchasing replacement homes. Addressing tax lock-in is vital for unlocking frozen housing inventory across the nation.\n\nSource : https://tinyurl.com/23j3xljq\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
@@ -184,159 +140,33 @@
         "#realestateinvesting",
         "#homebuying"
       ],
-      "hook_tag": "Builder Markets",
-      "hook": "El grupo de compradores para nueva construcción se vuelve más específico.",
-      "what_happened_heading": "Enfocándose en los compradores activos restantes",
-      "what_happened": "Los constructores están ajustando sus estrategias de venta mientras el grupo de compradores listos se contrae. Ahora deben concentrarse en quién aún puede calificar y cerrar en este entorno de tasas.",
+      "hook_tag": "Market analysis",
+      "hook": "Capital gains tax rules are hiding 638,000 missing home listings.",
+      "what_happened_heading": "NAR proposes doubling capital gains tax exclusions",
+      "what_happened": "NAR (National Association of Realtors) linked current capital gains exclusion caps to 638,000 missing housing listings. They proposed raising exclusions to $500,000 for single tax filers and $1 million for joint filers.",
       "breakdown": [
         {
-          "heading": "La ilusión de la demanda agregada",
-          "body": "Muchos ven la demanda total como un número único. En realidad, los compradores de nivel de entrada son expulsados por los altos costos de construcción y las tasas."
+          "heading": "Tax caps haven't adjusted for rapid home appreciation",
+          "body": "Exclusion limits have remained unchanged while home values surged over decades. Long-time homeowners face massive tax bills if they sell and move."
         },
         {
-          "heading": "Underwriting al comprador con mucho efectivo",
-          "body": "Cuando recibo un expediente de una comunidad de constructores, el comprador suele aportar gran equity de una venta previa o riqueza externa."
+          "heading": "Tax lock-in matches rate lock-in pressure",
+          "body": "Rate lock-in gets the headlines, but equity tax hits prevent mature homeowners from downsizing. This keeps starter homes trapped under long-term owners."
         },
         {
-          "heading": "Cambios en los incentivos",
-          "body": "Los constructores dependen menos del volumen bruto y más de reducciones de tasa dirigidas a esos compradores calificados."
+          "heading": "Here is what changes in underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: underwriters see downsizing sellers forced to bring unexpected tax-liability debt or reduced net cash proceeds to their replacement property purchase."
         },
         {
-          "heading": "Chequeo de la realidad del pipeline",
-          "body": "Si tus preaprobaciones usan métricas de ingreso promedio de hace dos años, la tasa de caída en préstamos de nueva construcción se disparará."
+          "heading": "Unlocking equity requires legislative tax indexing",
+          "body": "NAR's proposal would index future tax exclusions to inflation. Without legislative action, locked equity continues restricting inventory growth nationwide."
         }
       ],
-      "my_take_heading": "Deja de tratar a todos igual",
-      "my_take": "Los constructores que sobrevivan dejarán de perseguir demanda fantasma y crearán productos para compradores con mucho cash y que buscan mejorar.",
-      "action_lo": "Audita tus relaciones con constructores y asegura que tus criterios de preaprobación coincidan con el mayor pago inicial del comprador activo de nueva construcción.",
-      "action_realtor": "Deja de mostrar inventario a clientes de nivel de entrada que no pueden financiar sosteniblemente y enfócate en compradores con equity existente.",
-      "cta_question": "¿Tus socios constructores están cambiando sus planos o solo se quejan del tráfico?"
-    },
-    {
-      "slug": "builder-capital-structure",
-      "title": "Por qué la estructura de capital mejora decisiones de constructores",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/builder-capital-structure-part-6/",
-      "cover_text": "Flexibilidad supera costo mínimo.",
-      "caption": "En desarrollo y construcción, todos buscan el costo de capital más bajo. Pero cualquier veterano que haya visto proyectos paralizados sabe que la flexibilidad y la capacidad sin usar valen mucho más cuando el mercado se vuelve turbulento. Cuando la liquidez se aprieta, gana el constructor con la pila de capital más inteligente, no quien ahorró unos puntos básicos en papel. Veamos por qué las decisiones de finanzas corporativas dictan el inventario local.\n\nFuente : https://tinyurl.com/2dkx9863\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateagent",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Builder Finance",
-      "hook": "Capacidad financiera sin usar vale más que la tasa más baja.",
-      "what_happened_heading": "El verdadero costo del capital",
-      "what_happened": "El análisis de estructuras de capital de constructores muestra que la flexibilidad financiera supera al bajo costo de capital en cambios de mercado. Los constructores deben priorizar liquidez sobre exprimir cada punto porcentual de ahorro.",
-      "breakdown": [
-        {
-          "heading": "La trampa de la deuda barata",
-          "body": "Buscar el costo de endeudamiento más bajo suele atar al constructor a covenants rígidos que destruyen su flexibilidad operativa cuando cambian las condiciones."
-        },
-        {
-          "heading": "Underwriting de balances corporativos",
-          "body": "Al revisar líneas de crédito de constructores, nos importa más su reserva de efectivo y capacidad no usada que la tasa anunciada."
-        },
-        {
-          "heading": "Poder de ritmo de inventario",
-          "body": "Los constructores con capital flexible pueden frenar inicios sin pánico, protegiendo el valor del terreno en vez de vender rápido casas terminadas para pagar deuda."
-        },
-        {
-          "heading": "Conexión con la cadena de suministro",
-          "body": "La liquidez permite a los constructores asegurar socios comerciales temprano, evitando retrasos costosos que matan márgenes y retrasan cierres."
-        }
-      ],
-      "my_take_heading": "Liquidez, tu mejor póliza",
-      "my_take": "Un costo de capital ligeramente mayor es un precio barato por la libertad de pivotar cuando el mercado estornuda.",
-      "action_lo": "Revisa la fortaleza del balance de tus clientes constructores locales antes de financiar sus pipelines de compradores.",
-      "action_realtor": "Alíate con constructores que tengan balances sólidos para que tus clientes no queden atrapados en quiebras a mitad de obra.",
-      "cta_question": "¿Con qué frecuencia evalúas la salud financiera de un constructor antes de vender sus casas?"
-    },
-    {
-      "slug": "mortgage-lock-in-whole-move",
-      "title": "Bloqueo hipotecario: cotiza todo el movimiento, no solo un préstamo",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-lock-in-whole-move/",
-      "cover_text": "¿Mantener 3%? Tal vez.",
-      "caption": "Todos temen perder su tasa hipotecaria del 3 %. Pero conservar ese pago bajo mientras conviertes tu casa anterior en alquiler puede arruinar tu próxima compra si no valoras todo el movimiento. Como asesor, veo a prestatarios intentar proteger una tasa antigua mientras disparan su DTI en el nuevo préstamo. Desglosaremos cómo mirar la imagen financiera completa en vez de aferrarse a una nota legado.\n\nFuente : https://tinyurl.com/2ypy7bgu\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #firsttimehomebuyer #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#firsttimehomebuyer",
-        "#homebuying"
-      ],
-      "hook_tag": "Rate Lock Dilemma",
-      "hook": "Mantener tu hipoteca al 3 % puede arruinar tu próxima compra.",
-      "what_happened_heading": "Evaluando todo el movimiento financiero",
-      "what_happened": "Los propietarios que aferran a una tasa baja al rentar su casa antigua deben analizar el impacto en su próxima compra. La decisión implica sopesar reservas de efectivo y calificaciones del nuevo préstamo, no solo el pago antiguo.",
-      "breakdown": [
-        {
-          "heading": "La trampa de la obsesión por la tasa",
-          "body": "Los prestatarios se enfocan en proteger una nota sub‑4 %, olvidando que agregar una segunda hipoteca o deuda de alquiler cambia todo su perfil de riesgo."
-        },
-        {
-          "heading": "Underwriting de la residencia de salida",
-          "body": "Si alquilas la casa vieja, los asesores no aceptan solo tu palabra; requerimos contratos firmados y a veces compensamos pérdidas según tus declaraciones de impuestos."
-        },
-        {
-          "heading": "Efectivo atrapado",
-          "body": "Mantener la casa antigua inmoviliza gran equity. Puedes quedarte corto de efectivo para el enganche y reservas de la nueva propiedad."
-        },
-        {
-          "heading": "Fricción en cálculo de DTI",
-          "body": "Tu nuevo DTI puede dispararse peligrosamente al cargar dos hipotecas, aun cuando la antigua sea técnicamente un alquiler."
-        }
-      ],
-      "my_take_heading": "Mira el efectivo neto, no la tasa",
-      "my_take": "Apegarse sentimentalmente a una tasa del 3 % te costará más poder de compra que soltarla y vender.",
-      "action_lo": "Realiza un análisis de dos escenarios para clientes que quieren conservar su casa vieja, mostrando el impacto exacto en DTI antes de hacer una oferta.",
-      "action_realtor": "Ayuda a los clientes a mirar más allá de su tasa actual y calcular los ingresos netos reales y el efectivo necesario para su próximo paso de vida.",
-      "cta_question": "¿Tus clientes están dispuestos a vender sus casas de tasa baja o se aferran obstinadamente?"
-    },
-    {
-      "slug": "builder-capital-structure-redux",
-      "title": "Por qué la estructura de capital impulsa mejores decisiones de constructores parte dos",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/builder-capital-structure-part-6/",
-      "cover_text": "La estructura determina la supervivencia.",
-      "caption": "Hablamos sin parar de demanda y tasas, pero el motor real del suministro de vivienda es cómo los constructores financian sus operaciones. La parte seis del análisis de capital muestra que la estructura financiera dicta el comportamiento del mercado más que el sentimiento del consumidor. Cuando entiendes cómo funcionan la deuda rotativa y las líneas de equity detrás de escena, puedes predecir qué desarrolladores descontarán y cuáles se mantendrán firmes. Aquí el desglose operativo.\n\nFuente : https://tinyurl.com/2dkx9863\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateinvesting",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Builder Strategy",
-      "hook": "Cómo un constructor estructura su capital decide si baja precios o se mantiene.",
-      "what_happened_heading": "Conectando finanzas e inventario",
-      "what_happened": "El análisis avanzado de estructuras de capital muestra que el diseño financiero determina la estrategia de precios y el ritmo de liberación de inventario. Entender esta mecánica explica por qué algunos constructores rebajan precios y otros se mantienen.",
-      "breakdown": [
-        {
-          "heading": "El costo de la deuda rígida",
-          "body": "Constructores financiados por prestamistas institucionales estrictos no tienen espacio para respirar cuando la absorción se desacelera en un entorno volátil."
-        },
-        {
-          "heading": "Underwriter ve préstamos de terreno",
-          "body": "Al evaluar líneas de crédito de constructores, observamos de cerca los préstamos de adquisición de terreno versus la financiación de construcción vertical para detectar riesgos de incumplimiento."
-        },
-        {
-          "heading": "Mecánica del poder de precios",
-          "body": "Un constructor con fuentes de capital diversas puede absorber costos temporales de retención sin entrar en pánico y sin bajar los valores del vecindario."
-        },
-        {
-          "heading": "Estabilidad de mercado a largo plazo",
-          "body": "La resiliencia financiera a nivel corporativo evita ventas de emergencia que distorsionan los valores de tasación local para agentes de reventa."
-        }
-      ],
-      "my_take_heading": "La estructura de capital es el destino",
-      "my_take": "No puedes entender el inventario local hasta que comprendas los covenants de deuda que mantienen despiertos a los constructores locales.",
-      "action_lo": "Educa a tus socios de referencia sobre la salud financiera de los constructores para que aconsejen a compradores sobre qué subdivisiones son apuestas seguras.",
-      "action_realtor": "Mira más allá de los folletos y descubre qué constructores locales tienen la fortaleza de balance para terminar sus fases a tiempo.",
-      "cta_question": "¿Consideras el respaldo financiero de un constructor al recomendar una compra?"
+      "my_take_heading": "Rates aren't the only lock-in freezing inventory",
+      "my_take": "Everyone blames 3% mortgage rates for missing inventory, but unindexed capital gains taxes create a silent inventory freeze. Tax relief is necessary to unlock long-held equity.",
+      "action_lo": "Run net sheet scenarios for long-term homeowners showing potential capital gains tax liabilities upon sale.",
+      "action_realtor": "Target move-up and downsizing prospects with clear breakdowns of tax impact versus equity gains.",
+      "cta_question": "Do you think raising capital gains exclusions would unlock inventory faster than lower rates?"
     }
   ]
 }
