@@ -168,5 +168,175 @@
       "action_realtor": "Explain credit check costs to buyers early so they avoid unneeded credit inquiries during home searches.",
       "cta_question": "Should mortgage vendors cap fee increases while lender origination margins remain under pressure?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "fannie-mae-departing-residence-rule",
+      "title": "Fannie Mae cambia reglas de ingresos por renta de residencia saliente",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/137996/fannie-mae-departing-residence-rental-income",
+      "cover_text": "Fannie Mae cambió la regla para rentar tu casa",
+      "caption": "Fannie Mae acaba de eliminar un atajo clave para compradores que rentan su casa actual.\n\nA partir del 1 de diciembre, los prestamistas ya no pueden usar un contrato de arrendamiento firmado para compensar el pago de la vivienda que dejas. En su lugar, el asesor (underwriter) debe aplicar la regla del 75% de la renta de mercado. Si el cálculo del tasador resulta menor que el pago de la hipoteca, esa diferencia afecta directamente tu relación deuda-ingreso (DTI, el porcentaje de tu ingreso dedicado a deudas). Esto elimina los arreglos rápidos con contratos de renta y frena aprobaciones de compradores que buscan cambiar de casa. Los oficiales de préstamo deben revisar estos expedientes con datos del tasador para evitar sorpresas con el DTI al momento de aprobar el crédito.\n\nFuente : https://tinyurl.com/2aqbqml7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#realestateagent"
+      ],
+      "hook_tag": "Cambio de reglas",
+      "hook": "No asumas que un contrato firmado aprueba a tu comprador.",
+      "what_happened_heading": "Fannie Mae actualiza reglas de rentas",
+      "what_happened": "A partir del 1 de diciembre, Fannie Mae no permitirá usar contratos firmados para justificar ingresos de tu casa anterior. Los prestamistas usarán la regla del 75% de la renta de mercado para calcular ingresos y la relación deuda-ingreso (DTI, cuánto de tu ingreso va a deudas).",
+      "breakdown": [
+        {
+          "heading": "El truco del contrato firmado ya no funciona",
+          "body": "Antes bastaba mostrar un contrato de renta y un cheque para compensar la hipoteca actual. Ese trámite rápido quedó totalmente eliminado con las nuevas reglas de Fannie Mae."
+        },
+        {
+          "heading": "Cómo evalúa el asesor tu expediente hoy",
+          "body": "Cuando tu expediente llega al asesor, este topa el crédito por renta al 75% del valor de mercado fijado en el avalúo, ignorando el monto en tu contrato."
+        },
+        {
+          "heading": "Un DTI más alto puede frenar tu cierre",
+          "body": "Si la renta estimada por el tasador es menor al pago de la hipoteca, la diferencia sube tu DTI. Este aumento repentino de deuda puede tumbar la aprobación."
+        },
+        {
+          "heading": "Hay que recalcular la estrategia de comprar sin vender",
+          "body": "Si vas a rentar tu casa actual, calificar será más estricto. El oficial de préstamo debe verificar los datos del tasador antes de dar una preaprobación."
+        }
+      ],
+      "my_take_heading": "Esta regla protege la operación de sorpresas",
+      "my_take": "Los contratos en papel causaban fraudes e ingresos falsos. Exigir el 75% del valor de avalúo revela las deudas reales del comprador antes del cierre y da seguridad a todos.",
+      "action_lo": "Recalcula hoy el DTI de tus compradores con el 75% de la renta de mercado.",
+      "action_realtor": "Pregunta a tus clientes que rentarán su casa si califican bajo estos nuevos límites.",
+      "cta_question": "¿Esta medida obligará a más compradores a vender su casa antes de comprar otra?"
+    },
+    {
+      "slug": "price-the-loan-not-the-lead",
+      "title": "Por qué los leads baratos destruyen las ganancias del prestamista",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/price-loan-not-lead/",
+      "cover_text": "Los leads baratos destruyen tus ganancias",
+      "caption": "Los prestamistas hipotecarios están perdiendo un promedio de $30 antes de impuestos por préstamo, mientras los costos de producción alcanzan $11,615 por expediente según la MBA.\n\nEn un mercado tan apretado, buscar leads baratos es una trampa. Un costo bajo por contacto oculta un gran freno operativo. Los contactos de baja calidad generan expedientes incompletos que requieren múltiples revisiones del asesor, más trabajo de procesamiento y horas perdidas de los oficiales de préstamo. Al sumar el trabajo humano, ese lead de $10 cuesta miles de dólares en fricción operativa. Para sobrevivir, los prestamistas deben enfocarse en el costo total del préstamo cerrado.\n\nFuente : https://tinyurl.com/2bkq74f8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Estrategia de rentabilidad",
+      "hook": "Deja de comprar leads baratos que destruyen tu margen.",
+      "what_happened_heading": "Costos de producción generan pérdidas a prestamistas",
+      "what_happened": "Según datos de la MBA, los costos de producción alcanzaron los $11,615 por préstamo, dejando una pérdida promedio de $30 antes de impuestos. Con márgenes tan estrechos, no hay espacio para desperdiciar recursos en leads de mala calidad.",
+      "breakdown": [
+        {
+          "heading": "El bajo costo por lead es una trampa",
+          "body": "Un lead de diez dólares se ve muy bien en el reporte. Sin embargo, su baja conversión obliga a trabajar cientos de expedientes sin futuro, disparando tus costos."
+        },
+        {
+          "heading": "Lo que sucede al evaluar el expediente",
+          "body": "Al llegar el expediente al asesor, los leads malos generan archivos incompletos. Esto duplica las condiciones requeridas y suma horas de trabajo costosas por cada préstamo cerrado."
+        },
+        {
+          "heading": "Calcula el costo real por préstamo cerrado",
+          "body": "El costo real incluye el tiempo del oficial de préstamo, procesadores y asesores. Trabajar volumen con baja calidad cuesta mucho más que recibir referidos con verdadero interés."
+        },
+        {
+          "heading": "Los costos fijos exigen cuentas claras",
+          "body": "Cuando procesar una hipoteca cuesta $11,615, el margen se pierde en la operación. Los prestamistas deben medir cada canal por su ganancia neta real."
+        }
+      ],
+      "my_take_heading": "El costo por lead es una métrica engañosa",
+      "my_take": "Comprar contactos sin interés para bajar el costo de adquisición es un error cuando procesar cuesta $11,615. Los prestamistas inteligentes calculan el costo operativo total, no solo el precio del lead.",
+      "action_lo": "Audita tus fuentes de leads evaluando la ganancia real por préstamo cerrado.",
+      "action_realtor": "Trabaja con oficiales de préstamo enfocados en clientes decididos y no en volumen.",
+      "cta_question": "¿Los canales de baja conversión están elevando tu costo operativo por préstamo?"
+    },
+    {
+      "slug": "dscr-cash-out-refinance-pricing",
+      "title": "Lo que cuesta un DSCR bajo en refinanciamientos cash-out",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/what-dscr-below-100-can-cost-cash-out-refinance",
+      "cover_text": "Un DSCR bajo cuesta miles a inversionistas",
+      "caption": "En un refinanciamiento cash-out (extracción de capital) de $420,000 para una propiedad de $600,000, no alcanzar el índice de cobertura de la deuda (DSCR, la renta dividida entre la hipoteca) cuesta miles de dólares.\n\nCuando la renta no cubre el pago de la hipoteca, el DSCR cae por debajo de 1.00. Este indicador hace que los prestamistas apliquen ajustes de precio altos para compensar el riesgo. El asesor (underwriter) debe aplicar reglas estrictas de renta y avalúo sin margen para excepciones. Los oficiales de préstamo que asesoren a sus clientes con ajustes al LTV (relación préstamo-valor) o contratos de renta les ahorrarán miles de dólares.\n\nFuente : https://tinyurl.com/22tnedse\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #mortgagebroker #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateinvesting",
+        "#mortgagebroker",
+        "#loanofficer"
+      ],
+      "hook_tag": "Préstamos para inversionistas",
+      "hook": "Un DSCR menor a 1.0 puede costar miles al cliente.",
+      "what_happened_heading": "Rentas bajas generan recargos altos en préstamos",
+      "what_happened": "En un refinanciamiento cash-out de $420,000 para una propiedad de $600,000, si la renta no cubre la hipoteca se generan miles en ajustes de precio. Los prestamistas cobran cargos altos cuando la cobertura cae de 1.00.",
+      "breakdown": [
+        {
+          "heading": "La cobertura de deuda determina el costo",
+          "body": "El DSCR (índice de cobertura de deuda, renta dividida entre la hipoteca) mide el flujo de caja. Si la renta no cubre el pago, los costos del préstamo suben."
+        },
+        {
+          "heading": "Cómo evalúa el asesor el flujo negativo",
+          "body": "Al revisar el expediente, el asesor no puede modificar los montos de renta. Si hay déficit, se aplican ajustes obligatorios al precio del préstamo de inmediato."
+        },
+        {
+          "heading": "Cargos iniciales ocultos tras la tasa",
+          "body": "Dos préstamos DSCR pueden ofrecer la misma tasa pero tener costos de cierre muy distintos. Estar por debajo de 1.00 traslada miles de dólares a los costos iniciales."
+        },
+        {
+          "heading": "Pequeños ajustes protegen tu capital",
+          "body": "Subir un poco la renta o bajar la relación préstamo-valor (LTV) puede subir el DSCR a más de 1.00, eliminando los recargos del prestamista al instante."
+        }
+      ],
+      "my_take_heading": "El flujo de caja importa más que la tasa",
+      "my_take": "Muchos inversionistas se fijan solo en la tasa e ignoran los límites del DSCR. Pasar de 0.99 a 1.00 ahorra más dinero en el cierre que reducir un cuarto de punto en la tasa.",
+      "action_lo": "Estructura los préstamos cash-out según los límites de DSCR antes de bloquear la tasa.",
+      "action_realtor": "Ayuda a tus inversionistas a analizar la renta de mercado antes de refinanciar.",
+      "cta_question": "¿Tus inversionistas consideran los recargos por DSCR en sus refinanciamientos cash-out?"
+    },
+    {
+      "slug": "lenders-press-fico-price-delay",
+      "title": "Prestamistas piden a FICO congelar aumento de precios",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/lenders-urge-fico-delay-new-credit-score-pricing/",
+      "cover_text": "Prestamistas se unen contra alzas de FICO",
+      "caption": "Los prestamistas hipotecarios se unen contra el aumento de costos de proveedores.\n\nLa organización The Mortgage Collaborative está pidiendo oficialmente a FICO posponer el incremento en el precio de los reportes de crédito hasta el 1 de abril. En un mercado con costos de producción altos y márgenes reducidos, el alza constante de estos reportes afecta directamente las ganancias. El asesor y los equipos operativos enfrentan gastos no recuperables cada vez que revisan el crédito de expedientes que no llegan al cierre. Esta postura de la industria demuestra que los prestamistas ya no pueden absorber más aumentos sin afectar sus operaciones.\n\nFuente : https://tinyurl.com/23o4rsmf\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Costos de la industria",
+      "hook": "Los prestamistas frenan alzas que reducen sus márgenes.",
+      "what_happened_heading": "Piden a FICO congelar precios de reportes de crédito",
+      "what_happened": "La organización The Mortgage Collaborative solicitó a FICO aplazar el aumento en sus tarifas de crédito hasta el 1 de abril. Los prestamistas enfrentan serias dificultades para absorber estos costos crecientes en un mercado de bajos márgenes.",
+      "breakdown": [
+        {
+          "heading": "Los costos de reportes de crédito siguen subiendo",
+          "body": "El precio de los reportes crediticios ha subido año tras año. Esto obliga a los prestamistas a asumir gastos iniciales por cada cliente, llegue o no al cierre."
+        },
+        {
+          "heading": "Lo que ve el asesor al iniciar el proceso",
+          "body": "Al llegar el expediente al asesor, estos aumentos elevan los costos previos al cierre. Esto amplía las pérdidas en préstamos cancelados o denegados."
+        },
+        {
+          "heading": "Márgenes mínimos impiden absorber aumentos",
+          "body": "Con prestamistas operando casi al punto de equilibrio, los aumentos de proveedores ya no pueden absorberse internamente sin golpear la rentabilidad neta de las sucursales."
+        },
+        {
+          "heading": "La industria exige frenar los aumentos",
+          "body": "Exigir una prórroga al 1 de abril demuestra que los prestamistas independientes están unidos contra alzas que afectan sus finanzas antes de la temporada fuerte de compras."
+        }
+      ],
+      "my_take_heading": "Es momento de frenar el aumento de proveedores",
+      "my_take": "El aumento constante de tarifas de proveedores destruye la rentabilidad tan rápido como la baja en ventas. Era necesario que la industria se uniera contra estos incrementos obligatorios.",
+      "action_lo": "Revisa el cobro inicial de reportes de crédito para proteger el margen de tu sucursal.",
+      "action_realtor": "Explica a tus compradores los costos de revisión crediticia para evitar consultas innecesarias.",
+      "cta_question": "¿Deberían los proveedores limitar sus alzas mientras los márgenes de los prestamistas estén ajustados?"
+    }
   ]
 }
