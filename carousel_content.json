@@ -1,12 +1,54 @@
 {
   "carousels": [
     {
-      "slug": "fannie-mae-lease-income-rules",
-      "title": "Fannie Mae Changes Move-Up Buyer Rent Rules",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/fannie-mae-drops-signed-leases-move-loan-math",
-      "cover_text": "Signed leases won't save move up buyers",
-      "caption": "Fannie Mae is cracking down on how move-up buyers use rental income from departing homes to qualify. Effective Dec. 1, lenders must establish market rent through independent valuation, even if the buyer already has a signed lease. In underwriting, paper leases will no longer bypass appraisal checks to clear DTI (how much income goes to debt). This closes a major loophole where inflated agreements offset high mortgage payments. Loan officers and realtors need to prepare clients for market rent appraisals early in the process to prevent closing delays.\n\nSource : https://tinyurl.com/2deto7r9\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "slug": "fannie-mae-departing-residence-rule",
+      "title": "Fannie Mae changes departing residence rental income rules",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/137996/fannie-mae-departing-residence-rental-income",
+      "cover_text": "Fannie Mae just killed the departing lease shortcut",
+      "caption": "Fannie Mae just closed a major qualifying loophole for buyers keeping their current home as a rental. Starting Dec. 1, lenders can no longer use a signed lease agreement to offset the departing home payment. Instead, underwriters must apply a 75% market-rent rule. If the appraiser's market rent estimate falls short of the full mortgage payment, the remaining debt hits the borrower's debt-to-income (DTI, how much income goes to debt) ratio directly. This eliminates quick lease workarounds and creates unexpected underwriting roadblocks for move-up buyers. Loan officers need to pre-screen these files against appraiser market data immediately to prevent deal-killing DTI surprises at conditional approval.\n\nSource : https://tinyurl.com/2aqbqml7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#realestateagent"
+      ],
+      "hook_tag": "Guideline shift",
+      "hook": "Stop assuming a signed lease qualifies your departing residence buyer.",
+      "what_happened_heading": "Fannie Mae updates departing rental rules",
+      "what_happened": "Starting Dec. 1, Fannie Mae lenders cannot use an executed lease to count rent from a home being left behind. Lenders must now use a 75% market-rent rule to calculate income and debt-to-income (DTI, how much of your income goes to debt).",
+      "breakdown": [
+        {
+          "heading": "The old workaround is officially gone",
+          "body": "Buyers used to produce a signed lease and deposit check to offset their existing mortgage. That quick paper fix no longer works under the new Fannie Mae guidelines."
+        },
+        {
+          "heading": "How underwriters evaluate the file today",
+          "body": "Here is what this actually changes when a file hits underwriting: the underwriter must cap rental credit at 75% of market rent from an appraisal report, ignoring contract rent."
+        },
+        {
+          "heading": "Higher DTI ratios will stall closings",
+          "body": "If projected market rent is lower than the full mortgage payment, the shortfall hits the borrower's DTI ratio directly. That unexpected debt spike can instantly kill approval."
+        },
+        {
+          "heading": "Buy-before-you-sell strategies need recalculation",
+          "body": "Clients keeping their current house as a rental face tighter qualifying math. Loan originators must test files against appraiser market rent figures before writing pre-approvals."
+        }
+      ],
+      "my_take_heading": "Why this guideline change protects pipelines",
+      "my_take": "Paper leases were the easiest source of mortgage fraud and weak qualification. Forcing a 75% market rent appraisal floor exposes real debt obligations before closing day.",
+      "action_lo": "Recalculate DTI for all departing residence buyers using a conservative 75% market rent estimate today.",
+      "action_realtor": "Ask move-up buyers planning to rent their current home if they qualify under strict market rent caps.",
+      "cta_question": "Will this rule change force more buyers to sell their current home before purchasing?"
+    },
+    {
+      "slug": "price-the-loan-not-the-lead",
+      "title": "Why cheap mortgage leads are destroying lender profits",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/price-loan-not-lead/",
+      "cover_text": "Cheap leads are draining your mortgage profit margin",
+      "caption": "Mortgage lenders are losing an average of $30 pretax per loan while production costs sit at $11,615 per file according to MBA data. In a market this tight, chasing cheap leads is a trap. A low front-end cost per lead hides massive back-end operational drag. Low-quality inquiries create incomplete loan files that require multiple underwriting reviews, processor touches, and wasted loan officer hours. When you factor in human labor, that $10 lead costs thousands in operational friction. Lenders must shift focus from cost per lead to fully loaded cost per closed loan to survive.\n\nSource : https://tinyurl.com/2bkq74f8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
@@ -14,169 +56,83 @@
         "#loanofficer",
         "#housingmarket"
       ],
-      "hook_tag": "Underwriting update",
-      "hook": "Signed leases no longer count automatically for move up buyers.",
-      "what_happened_heading": "Fannie Mae changes market rent verification rules",
-      "what_happened": "Fannie Mae updated guidelines for move-up buyers using rent from their departing home to qualify. Starting Dec. 1, lenders must establish market rent regardless of whether a signed lease exists.",
+      "hook_tag": "Profitability strategy",
+      "hook": "Stop buying cheap leads that destroy your loan margin.",
+      "what_happened_heading": "Production costs push lenders into negative territory",
+      "what_happened": "MBA data shows mortgage production costs reached $11,615 per loan, resulting in an average $30 pretax loss per loan. Thin margins leave zero room for hidden lead channel drag.",
       "breakdown": [
         {
-          "heading": "Paper leases lost their free pass",
-          "body": "Borrowers used to submit a signed lease agreement to offset their current mortgage payment. Now, a signed lease alone won't clear DTI (how much income goes to debt)."
+          "heading": "Low cost per lead is a trap",
+          "body": "A ten-dollar lead looks great on a marketing dashboard. But low conversion rates force staff to work hundreds of dead files, driving operational costs through the roof."
         },
         {
-          "heading": "Appraisals now control the income calculation",
-          "body": "Lenders must obtain a market rent analysis to verify actual potential rent. If the appraiser's number is lower than the lease, the lower market rent rules."
+          "heading": "Here is the view inside underwriting",
+          "body": "Here is what this actually changes when a file hits underwriting: junk leads create incomplete files, triggering double the conditions and adding expensive labor hours per closed loan."
         },
         {
-          "heading": "Here is what changes in underwriting",
-          "body": "Here's what this actually changes when a file hits underwriting: underwriters can no longer accept paper leases without independent market validation, killing fast-tracked approvals for departing residences."
+          "heading": "Calculating real cost per closed loan",
+          "body": "True channel cost includes loan officer time, processing touches, and underwriter reviews. High-volume, low-quality leads cost far more to close than high-intent referral business."
         },
         {
-          "heading": "Move up timelines will stretch out",
-          "body": "Loan officers must order market rent schedules earlier in the process. Expect additional delays whenever lease terms exceed local market rent estimates."
+          "heading": "Fixed costs demand full channel accounting",
+          "body": "When total originations cost $11,615 per file, margin erosion happens in operations. Lenders must evaluate lead sources by net margin after accounting for operational friction."
         }
       ],
-      "my_take_heading": "Paper leases were a massive loophole",
-      "my_take": "Fannie Mae isn't killing move-up buyers; they're closing a loophole where fake or inflated leases wiped out debt ratios overnight. Real cash flow now requires real appraiser proof.",
-      "action_lo": "Order Form 1007 market rent schedules on departing residences immediately at application.",
-      "action_realtor": "Counsel move-up sellers that lease agreements won't bypass lender appraisal standards for rental income.",
-      "cta_question": "Will this rule change slow down your move-up buyer transactions this winter?"
+      "my_take_heading": "Cost per lead is a vanity metric",
+      "my_take": "Buying low-intent leads to lower customer acquisition cost is financial suicide when origination costs $11,615 per file. Smart lenders price total underwriting friction, not lead price.",
+      "action_lo": "Audit your lead sources by closed loan margin instead of front-end cost per contact.",
+      "action_realtor": "Partner with originators who focus on high-intent clients rather than chasing volume pipeline leads.",
+      "cta_question": "Are low-converting lead channels driving up your operational cost per loan?"
     },
     {
-      "slug": "title-deed-fraud-closing-table",
-      "title": "Seller Impersonation Fraud Hits Closing Tables",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/deed-fraud-closing-table/",
-      "cover_text": "Deed fraud is executing at closing tables",
-      "caption": "Three in five title professionals reported seller impersonation attempts this year, according to ALTA (American Land Title Association). Fraudsters are targeting vacant and unencumbered properties, aiming for the wire payout at the closing table. In underwriting, this forces tighter scrutiny of seller identity verification and funding instructions before issuing clear to close. Industry professionals must treat seller verification as a frontline security issue rather than a routine closing formality.\n\nSource : https://tinyurl.com/2b5esgzv\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #mortgagebroker #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateagent",
-        "#mortgagebroker",
-        "#homebuying"
-      ],
-      "hook_tag": "Fraud prevention",
-      "hook": "Seller impersonation fraud is hitting closing tables at scale.",
-      "what_happened_heading": "Title pros report surge in impersonation attempts",
-      "what_happened": "Data from ALTA (American Land Title Association) shows three in five title professionals saw seller impersonation attempts this year. Fraudsters are targeting funds right at the closing table.",
-      "breakdown": [
-        {
-          "heading": "Fraud has shifted to vacant properties",
-          "body": "Impersonators target vacant land or free-and-clear homes to create fake seller identities. They push quick cash sales and remote closings to avoid detection."
-        },
-        {
-          "heading": "Closing tables are the final target",
-          "body": "Once identity theft succeeds during listing, the wire payout at closing becomes the ultimate payoff. Title companies are intercepting fake payouts right before funding."
-        },
-        {
-          "heading": "Here is what changes in underwriting",
-          "body": "Here's what this actually changes when a file hits underwriting: underwriters must scrutinize cash-out proceeds and unverified seller IDs, requiring multi-layered identity verification before clearing files for wire dispatch."
-        },
-        {
-          "heading": "Remote closings require strict identity protocols",
-          "body": "Notary checks alone are no longer enough to satisfy title or lender risk desks. In-person verification and digital ID authentication are becoming mandatories."
-        }
-      ],
-      "my_take_heading": "Fraud is an operational flaw not title bad luck",
-      "my_take": "Seller impersonation isn't a title bad-luck story; it's a breakdown in initial listing verification. If realtors don't verify seller identity at contract, lenders pay the ultimate price at funding.",
-      "action_lo": "Implement mandatory wire verification calls and ID authentication before sending loan closing documents.",
-      "action_realtor": "Require live video or in-person ID checks for all vacant or unencumbered property listings.",
-      "cta_question": "Is your firm updating seller ID protocols before closing funds are wired?"
-    },
-    {
-      "slug": "2027-conforming-loan-limits-set",
-      "title": "FHFA Sets 2027 Conforming Loan Limit at $855,400",
+      "slug": "dscr-cash-out-refinance-pricing",
+      "title": "What a low DSCR costs on investor cash-out loans",
       "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/2027-conforming-loan-limit-hits-855400-outpacing-early-lender-bets",
-      "cover_text": "New conforming loan limits beat early bets",
-      "caption": "The FHFA (Federal Housing Finance Agency) announced the 2027 baseline conforming loan limit is $855,400, a $22,650 increase from 2026. This 2.72% bump beat early lender bets and expands agency financing options. In underwriting, moving loans from jumbo guidelines to automated conforming systems reduces reserve requirements and expands allowable DTI (how much income goes to debt). Loan officers should review their current pipelines to restructure loans under the new threshold.\n\nSource : https://tinyurl.com/2ca5qc6k\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
+      "source_url": "https://nationalmortgageprofessional.com/news/what-dscr-below-100-can-cost-cash-out-refinance",
+      "cover_text": "A low DSCR score costs investors thousands",
+      "caption": "On a $420,000 cash-out refinance of a $600,000 rental property, falling short on debt service coverage ratio (DSCR, rental income divided by mortgage payment) can cost real estate investors thousands of dollars at the exact same interest rate. When rental income does not cover the new mortgage payment, the DSCR drops below 1.00. That single metric trigger prompts lenders to add steep pricing adjustments to offset risk. Underwriters must enforce strict lease and market rent guidelines, meaning there is zero room to bypass coverage rules. Loan originators who coach investors on small LTV (loan-to-value, loan amount divided by property value) adjustments or lease updates can save their clients major upfront fees.\n\nSource : https://tinyurl.com/22tnedse\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #mortgagebroker #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#housingmarket",
+        "#realestateinvesting",
+        "#mortgagebroker",
         "#loanofficer"
       ],
-      "hook_tag": "Capital markets",
-      "hook": "The 2027 conforming loan limit just jumped to $855,400.",
-      "what_happened_heading": "FHFA increases baseline conforming cap for 2027",
-      "what_happened": "The FHFA (Federal Housing Finance Agency) set the 2027 baseline conforming loan limit at $855,400. This represents a $22,650 increase, or 2.72%, from the 2026 baseline.",
+      "hook_tag": "Investor lending",
+      "hook": "A sub-1.0 DSCR ratio can cost investors thousands upfront.",
+      "what_happened_heading": "Rental income gaps trigger heavy fee adjustments",
+      "what_happened": "On a $420,000 cash-out refinance for a $600,000 rental property, rental income falling below the mortgage payment creates thousands in pricing adjustments. Lenders charge heavy fees when coverage drops below 1.00.",
       "breakdown": [
         {
-          "heading": "Higher limits outpace early lender predictions",
-          "body": "The new baseline surpassed early borrowing thresholds introduced by dozens of lenders this fall. Borrowers gain expanded access to conventional financing earlier than anticipated."
+          "heading": "Debt coverage ratio dictates loan pricing",
+          "body": "DSCR (debt service coverage ratio, rental income divided by mortgage payment) measures cash flow. When qualifying rent falls short of total payment, risk pricing spikes."
         },
         {
-          "heading": "Jumbo pricing pressures shift back to conforming",
-          "body": "Buyers who previously required jumbo loans (loans above agency limits) can now use standard Fannie Mae and Freddie Mac programs. This lowers cash reserve expectations for buyers."
+          "heading": "How underwriters evaluate negative cash flow",
+          "body": "Here is what this actually changes when a file hits underwriting: underwriters cannot fudge lease figures, so shortfalls trigger mandatory loan-level price adjustments immediately."
         },
         {
-          "heading": "Here is what changes in underwriting",
-          "body": "Here's what this actually changes when a file hits underwriting: files previously flagged for strict jumbo underwriting standards can now be underwritten under flexible automated underwriting system guidelines."
+          "heading": "Rate quotes hide massive upfront points",
+          "body": "Two DSCR loans can show identical interest rates while carrying drastically different closing costs. Falling below 1.00 DSCR shifts thousands of dollars into upfront loan fees."
         },
         {
-          "heading": "Purchase power gets an immediate boost",
-          "body": "Higher loan limits allow buyers in mid-tier markets to purchase higher-priced homes without triggering tougher jumbo debt ratio limits or manual underwriting rules."
+          "heading": "Small rent adjustments save real equity",
+          "body": "Raising rent slightly or reducing loan-to-value (LTV, loan amount divided by property value) can push DSCR above 1.00, instantly eliminating heavy lender pricing surcharges."
         }
       ],
-      "my_take_heading": "Limits expand capacity without solving rate affordability",
-      "my_take": "Higher loan limits give high-balance buyers easier underwriting guidelines, but expanding credit limits without rate relief simply expands borrower leverage in high-cost housing markets.",
-      "action_lo": "Audit your pipeline for jumbo-bound buyers who now fit 2027 conforming guidelines.",
-      "action_realtor": "Update home search parameters for buyers capped near the prior limit to increase purchasing power.",
-      "cta_question": "How will the $855,400 conforming limit impact your pipeline moving into next year?"
+      "my_take_heading": "Cash flow gaps cost more than rate",
+      "my_take": "Investors obsess over interest rates while ignoring DSCR thresholds. Crossing from 0.99 to 1.00 DSCR saves more cash at closing than a quarter-point rate reduction.",
+      "action_lo": "Structure investor cash-out loans around DSCR thresholds before locking pricing with wholesale lenders.",
+      "action_realtor": "Help investor clients analyze market rent potential before they apply for cash-out refinancing.",
+      "cta_question": "Are your investor clients factoring DSCR pricing hits into their cash-out refinance math?"
     },
     {
-      "slug": "nar-capital-gains-tax-proposal",
-      "title": "NAR Links Capital Gains Tax to Locked Inventory",
+      "slug": "lenders-press-fico-price-delay",
+      "title": "Mortgage lenders urge FICO to delay price increases",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
-      "cover_text": "Capital gains tax is locking up home listings",
-      "caption": "NAR (National Association of Realtors) reports that outdated capital gains tax exclusions are keeping 638,000 home listings off the market. The organization is advocating to double current tax caps to $500,000 for single filers and $1,000,000 for joint filers, indexed to inflation. In underwriting, heavy capital gains liabilities reduce net proceeds available for buyers down-sizing or purchasing replacement homes. Addressing tax lock-in is vital for unlocking frozen housing inventory across the nation.\n\nSource : https://tinyurl.com/23j3xljq\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateinvesting",
-        "#homebuying"
-      ],
-      "hook_tag": "Market analysis",
-      "hook": "Capital gains tax rules are hiding 638,000 missing home listings.",
-      "what_happened_heading": "NAR proposes doubling capital gains tax exclusions",
-      "what_happened": "NAR (National Association of Realtors) linked current capital gains exclusion caps to 638,000 missing housing listings. They proposed raising exclusions to $500,000 for single tax filers and $1 million for joint filers.",
-      "breakdown": [
-        {
-          "heading": "Tax caps haven't adjusted for rapid home appreciation",
-          "body": "Exclusion limits have remained unchanged while home values surged over decades. Long-time homeowners face massive tax bills if they sell and move."
-        },
-        {
-          "heading": "Tax lock-in matches rate lock-in pressure",
-          "body": "Rate lock-in gets the headlines, but equity tax hits prevent mature homeowners from downsizing. This keeps starter homes trapped under long-term owners."
-        },
-        {
-          "heading": "Here is what changes in underwriting",
-          "body": "Here's what this actually changes when a file hits underwriting: underwriters see downsizing sellers forced to bring unexpected tax-liability debt or reduced net cash proceeds to their replacement property purchase."
-        },
-        {
-          "heading": "Unlocking equity requires legislative tax indexing",
-          "body": "NAR's proposal would index future tax exclusions to inflation. Without legislative action, locked equity continues restricting inventory growth nationwide."
-        }
-      ],
-      "my_take_heading": "Rates aren't the only lock-in freezing inventory",
-      "my_take": "Everyone blames 3% mortgage rates for missing inventory, but unindexed capital gains taxes create a silent inventory freeze. Tax relief is necessary to unlock long-held equity.",
-      "action_lo": "Run net sheet scenarios for long-term homeowners showing potential capital gains tax liabilities upon sale.",
-      "action_realtor": "Target move-up and downsizing prospects with clear breakdowns of tax impact versus equity gains.",
-      "cta_question": "Do you think raising capital gains exclusions would unlock inventory faster than lower rates?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "fannie-mae-lease-income-rules",
-      "title": "Fannie Mae cambia reglas de renta para compradores que se mudan",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/fannie-mae-drops-signed-leases-move-loan-math",
-      "cover_text": "Los contratos firmados ya no salvan a los compradores que se mudan",
-      "caption": "Fannie Mae está regulando cómo los compradores que se mudan usan la renta de su casa anterior para calificar. A partir del 1 de diciembre, los prestamistas deben establecer la renta de mercado mediante una valoración independiente, aunque el comprador ya tenga un contrato firmado. En la evaluación, los contratos ya no omiten las verificaciones de tasación para aprobar el DTI (qué ingreso va a la deuda). Esto cierra una gran brecha donde los acuerdos inflados compensaban los altos pagos hipotecarios. Los oficiales de préstamos y agentes deben preparar a los clientes para las tasaciones de renta de mercado temprano en el proceso para evitar retrasos en el cierre.\n\nFuente : https://tinyurl.com/2deto7r9\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "source_url": "https://www.housingwire.com/articles/lenders-urge-fico-delay-new-credit-score-pricing/",
+      "cover_text": "Lenders fight back against rising FICO costs",
+      "caption": "Mortgage lenders are taking a stand against rising vendor costs. The Mortgage Collaborative is officially urging FICO to push back its planned credit score price increases until April 1. In a market where origination costs remain high and lender profits are tight, repeated fee hikes on credit reports directly erode operating margins. Underwriters and operations teams face growing unrecoverable expenses when pulling credit on files that never reach the closing table. This organized industry pushback highlights a growing consensus: lenders can no longer absorb rising vendor fees without impacting their bottom line.\n\nSource : https://tinyurl.com/23o4rsmf\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
@@ -184,159 +140,33 @@
         "#loanofficer",
         "#housingmarket"
       ],
-      "hook_tag": "Actualización de evaluación",
-      "hook": "Los contratos firmados ya no cuentan automáticamente para compradores que se mudan.",
-      "what_happened_heading": "Fannie Mae cambia reglas de verificación de renta de mercado",
-      "what_happened": "Fannie Mae actualizó las pautas para compradores que se mudan usando la renta de su casa anterior para calificar. A partir del 1 de diciembre, los prestamistas deben establecer la renta de mercado sin importar si existe un contrato firmado.",
+      "hook_tag": "Industry costs",
+      "hook": "Lenders are pushing back as vendor price hikes crush margins.",
+      "what_happened_heading": "The Mortgage Collaborative requests credit price delay",
+      "what_happened": "The Mortgage Collaborative is asking FICO to delay its new credit score pricing rollout until April 1. Lenders are struggling to absorb rapidly escalating credit report fees in a low-margin market.",
       "breakdown": [
         {
-          "heading": "Los contratos pierden su pase libre",
-          "body": "Los prestatarios solían presentar un contrato firmado para compensar su pago hipotecario actual. Ahora, un contrato firmado por sí solo no aprueba el DTI."
+          "heading": "Credit report fees continue to escalate",
+          "body": "Credit scoring costs have surged over recent years, forcing lenders to absorb higher upfront expenses for every borrower credit pull, regardless of whether the file closes."
         },
         {
-          "heading": "Las tasaciones controlan el cálculo de ingresos",
-          "body": "Los prestamistas deben obtener un análisis de renta de mercado para verificar la renta real. Si el tasador da un número menor que el contrato, se aplica la regla de renta de mercado menor."
+          "heading": "What underwriters see at file setup",
+          "body": "Here is what this actually changes when a file hits underwriting: fee increases raise pre-closing origination costs, expanding unrecoverable expenses on canceled or denied loan files."
         },
         {
-          "heading": "Qué cambia en la evaluación",
-          "body": "Cuando un expediente llega a la evaluación, los evaluadores ya no aceptan contratos sin validación independiente de mercado, lo que elimina aprobaciones rápidas para casas que se están dejando."
+          "heading": "Thin margins make fee increases unviable",
+          "body": "With lenders operating near breakeven per loan, vendor fee increases cannot be absorbed internally without directly harming originations net profitability across active branch networks."
         },
         {
-          "heading": "Los plazos de mudanza se alargan",
-          "body": "Los oficiales de préstamos deben solicitar las tablas de renta de mercado antes en el proceso. Se esperan retrasos adicionales cuando los términos del contrato superen las estimaciones locales."
+          "heading": "Industry pushback signals fee fatigue",
+          "body": "Demanding an April 1 delay shows independent mortgage bankers are uniting against supplier cost hikes that hit balance sheets before spring homebuying season opens."
         }
       ],
-      "my_take_heading": "Los contratos eran una gran brecha",
-      "my_take": "Fannie Mae no está matando a los compradores que se mudan; están cerrando una brecha donde los contratos falsos o inflados eliminaban los ratios de deuda de la noche a la mañana. El flujo real ahora necesita prueba real del tasador.",
-      "action_lo": "Solicita las tablas de renta de mercado 1007 de inmediato en la solicitud.",
-      "action_realtor": "Informa a los vendedores que los contratos no evitan los estándares de tasación de la renta de mercado.",
-      "cta_question": "¿Crees que esta regla ralentizará tus transacciones de compradores que se mudan este invierno?"
-    },
-    {
-      "slug": "title-deed-fraud-closing-table",
-      "title": "Fraude de suplantación de vendedores golpea las mesas de cierre",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/deed-fraud-closing-table/",
-      "cover_text": "El fraude de escrituras se ejecuta en las mesas de cierre",
-      "caption": "Tres de cada cinco profesionales de títulos informaron intentos de suplantación de vendedores este año, según ALTA (American Land Title Association). Los estafadores apuntan a propiedades vacías y sin gravámenes, buscando el pago por transferencia en la mesa de cierre. En la evaluación, esto obliga a una revisión más estricta de la verificación de identidad del vendedor y las instrucciones de financiamiento antes de emitir la aprobación final. Los profesionales de la industria deben tratar la verificación del vendedor como un problema de seguridad de primera línea, no como una formalidad de cierre.\n\nFuente : https://tinyurl.com/2b5esgzv\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #mortgagebroker #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateagent",
-        "#mortgagebroker",
-        "#homebuying"
-      ],
-      "hook_tag": "Prevención de fraude",
-      "hook": "El fraude de suplantación de vendedores está golpeando las mesas de cierre a gran escala.",
-      "what_happened_heading": "Los profesionales de títulos reportan aumento de intentos de suplantación",
-      "what_happened": "Los datos de ALTA (American Land Title Association) muestran que tres de cada cinco profesionales de títulos vieron intentos de suplantación de vendedores este año. Los estafadores apuntan a los fondos justo en la mesa de cierre.",
-      "breakdown": [
-        {
-          "heading": "El fraude se centra en propiedades vacías",
-          "body": "Los suplantadores apuntan a terrenos vacíos o casas libres de gravámenes para crear identidades falsas de vendedores. Impulsan ventas rápidas y cierres remotos para evitar la detección."
-        },
-        {
-          "heading": "Las mesas de cierre son el objetivo final",
-          "body": "Una vez que el robo de identidad tiene éxito durante el listado, el pago por transferencia en el cierre se convierte en el pago final. Las compañías de títulos interceptan pagos falsos justo antes del financiamiento."
-        },
-        {
-          "heading": "Qué cambia en la evaluación",
-          "body": "Cuando un expediente llega a la evaluación, los evaluadores deben examinar los ingresos por retiro y las identificaciones de vendedores no verificadas, requiriendo verificación de identidad en varias capas antes de aprobar el envío de fondos."
-        },
-        {
-          "heading": "Los cierres remotos requieren protocolos estrictos",
-          "body": "Las verificaciones notariales ya no son suficientes para satisfacer los riesgos de títulos o prestamistas. La verificación presencial y la autenticación digital de identidad se están volviendo obligatorias."
-        }
-      ],
-      "my_take_heading": "El fraude es una falla operativa, no mala suerte de título",
-      "my_take": "La suplantación de vendedores no es una historia de mala suerte de título; es una ruptura en la verificación inicial del listado. Si los agentes no verifican la identidad del vendedor al contrato, los prestamistas pagan el precio final al financiar.",
-      "action_lo": "Implementa llamadas de verificación obligatorias de transferencia y autenticación de ID antes de enviar los documentos de cierre del préstamo.",
-      "action_realtor": "Requiere video en vivo o verificaciones presenciales de ID para todas las propiedades vacías o sin gravámenes.",
-      "cta_question": "¿Está actualizando tu firma los protocolos de ID del vendedor antes de que se transfieran los fondos?"
-    },
-    {
-      "slug": "2027-conforming-loan-limits-set",
-      "title": "FHFA fija límite de préstamo conformado 2027 en $855,400",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/2027-conforming-loan-limit-hits-855400-outpacing-early-lender-bets",
-      "cover_text": "Los nuevos límites de préstamo superan las apuestas tempranas",
-      "caption": "La FHFA (Federal Housing Finance Agency) anunció que el límite de préstamo conformado base para 2027 es de $855,400, un aumento de $22,650 respecto a 2026. Este aumento del 2,72 % superó las apuestas tempranas de los prestamistas y amplía las opciones de financiamiento de la agencia. En la evaluación, mover los préstamos de las pautas jumbo a sistemas automáticos conformados reduce los requisitos de reserva y amplía el DTI permitido. Los oficiales de préstamos deben revisar sus pipelines actuales para reestructurar los préstamos bajo el nuevo umbral.\n\nFuente : https://tinyurl.com/2ca5qc6k\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#housingmarket",
-        "#loanofficer"
-      ],
-      "hook_tag": "Mercados de capital",
-      "hook": "El límite de préstamo conformado 2027 acaba de subir a $855,400.",
-      "what_happened_heading": "FHFA aumenta el límite de préstamo base para 2027",
-      "what_happened": "La FHFA (Federal Housing Finance Agency) estableció el límite de préstamo conformado base para 2027 en $855,400. Esto representa un aumento de $22,650, o 2,72 %, respecto al 2026.",
-      "breakdown": [
-        {
-          "heading": "Los límites más altos superan las predicciones tempranas",
-          "body": "El nuevo umbral superó los umbrales de préstamo introducidos por decenas de prestamistas este otoño. Los prestatarios obtienen acceso ampliado a financiamiento convencional antes de lo previsto."
-        },
-        {
-          "heading": "La presión de precios jumbo vuelve a conformados",
-          "body": "Los compradores que antes requerían préstamos jumbo (por encima del límite de la agencia) ahora pueden usar programas estándar de Fannie Mae y Freddie Mac. Esto reduce las expectativas de reserva de efectivo."
-        },
-        {
-          "heading": "Qué cambia en la evaluación",
-          "body": "Cuando un expediente llega a la evaluación, los expedientes previamente marcados para estándares de evaluación jumbo estrictos ahora pueden ser evaluados bajo pautas de sistema automatizado flexible."
-        },
-        {
-          "heading": "El poder de compra recibe un impulso inmediato",
-          "body": "Los límites más altos permiten a los compradores en mercados de nivel medio comprar casas de mayor precio sin activar límites de ratio de deuda más estrictos o reglas de evaluación manual."
-        }
-      ],
-      "my_take_heading": "Los límites amplían la capacidad sin resolver la asequibilidad de tasas",
-      "my_take": "Los límites más altos dan a los compradores de altos saldos pautas de evaluación más fáciles, pero ampliar los límites de crédito sin alivio de tasas simplemente expande el apalancamiento de los prestatarios en mercados de vivienda de alto costo.",
-      "action_lo": "Audita tu pipeline para compradores que antes requerían jumbo y que ahora cumplen con las pautas 2027.",
-      "action_realtor": "Actualiza los parámetros de búsqueda de casa para compradores cercanos al límite anterior para aumentar su poder de compra.",
-      "cta_question": "¿Cómo afectará el límite conformado de $855,400 a tu pipeline al entrar el próximo año?"
-    },
-    {
-      "slug": "nar-capital-gains-tax-proposal",
-      "title": "NAR vincula impuestos sobre ganancias de capital a inventario bloqueado",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/nar-capital-gains-exclusion/",
-      "cover_text": "El impuesto sobre ganancias de capital bloquea listados de casas",
-      "caption": "NAR (National Association of Realtors) informa que las exclusiones de impuestos sobre ganancias de capital obsoletas están manteniendo 638,000 listados de casas fuera del mercado. La organización aboga por duplicar los límites actuales a $500,000 para solteros y $1,000,000 para casados, indexados a la inflación. En la evaluación, las altas responsabilidades de ganancias de capital reducen los ingresos netos disponibles para compradores que reducen tamaño o compran casas de reemplazo. Abordar el bloqueo fiscal es vital para desbloquear el inventario congelado en todo el país.\n\nFuente : https://tinyurl.com/23j3xljq\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateinvesting",
-        "#homebuying"
-      ],
-      "hook_tag": "Análisis de mercado",
-      "hook": "Las reglas de impuestos sobre ganancias de capital ocultan 638,000 listados de casas faltantes.",
-      "what_happened_heading": "NAR propone duplicar las exclusiones de impuestos sobre ganancias de capital",
-      "what_happened": "NAR (National Association of Realtors) vinculó los límites actuales de exclusión de ganancias de capital a 638,000 listados de vivienda faltantes. Propusieron elevar las exclusiones a $500,000 para solteros y $1 millón para casados.",
-      "breakdown": [
-        {
-          "heading": "Los límites fiscales no se ajustaron a la apreciación rápida",
-          "body": "Los límites de exclusión han permanecido sin cambios mientras los valores de las casas aumentaron en décadas. Los propietarios de larga data enfrentan facturas fiscales enormes si venden y se mudan."
-        },
-        {
-          "heading": "El bloqueo fiscal coincide con la presión de bloqueo de tasa",
-          "body": "El bloqueo de tasa recibe titulares, pero el impuesto sobre la equidad impide que los propietarios maduros reduzcan tamaño. Esto mantiene las casas de entrada atrapadas bajo dueños de largo plazo."
-        },
-        {
-          "heading": "Qué cambia en la evaluación",
-          "body": "Cuando un expediente llega a la evaluación, los evaluadores ven a los vendedores que reducen tamaño obligados a traer deudas de impuestos inesperadas o ingresos netos reducidos para la compra de su propiedad de reemplazo."
-        },
-        {
-          "heading": "Desbloquear la equidad requiere indexación fiscal legislativa",
-          "body": "La propuesta de NAR indexaría futuras exclusiones de impuestos a la inflación. Sin acción legislativa, la equidad bloqueada sigue restringiendo el crecimiento del inventario a nivel nacional."
-        }
-      ],
-      "my_take_heading": "Las tasas no son el único bloqueo que congela inventario",
-      "my_take": "Todos culpan a las tasas hipotecarias del 3 % por el inventario faltante, pero los impuestos sobre ganancias de capital sin indexar crean un congelamiento silencioso. Se necesita alivio fiscal para desbloquear la equidad acumulada.",
-      "action_lo": "Ejecuta escenarios de hoja de neto para propietarios de larga data mostrando posibles responsabilidades fiscales de ganancias de capital al vender.",
-      "action_realtor": "Apunta a prospectos de reducción de tamaño con desgloses claros del impacto fiscal frente a la ganancia de equidad.",
-      "cta_question": "¿Crees que elevar las exclusiones de ganancias de capital desbloquearía inventario más rápido que bajar las tasas?"
+      "my_take_heading": "Vendor cost inflation must end",
+      "my_take": "Escalating vendor fees destroy lending margins just as fast as lower loan volume. Industry coalition pushback against mandatory price hikes is long overdue.",
+      "action_lo": "Monitor upfront credit report fee collection processes to protect branch margins on unclosed files.",
+      "action_realtor": "Explain credit check costs to buyers early so they avoid unneeded credit inquiries during home searches.",
+      "cta_question": "Should mortgage vendors cap fee increases while lender origination margins remain under pressure?"
     }
   ]
 }
