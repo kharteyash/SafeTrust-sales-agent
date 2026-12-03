@@ -1,54 +1,96 @@
 {
   "carousels": [
     {
-      "slug": "fannie-mae-departing-residence-rule",
-      "title": "Fannie Mae changes departing residence rental income rules",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/137996/fannie-mae-departing-residence-rental-income",
-      "cover_text": "Fannie Mae just killed the departing lease shortcut",
-      "caption": "Fannie Mae just closed a major qualifying loophole for buyers keeping their current home as a rental. Starting Dec. 1, lenders can no longer use a signed lease agreement to offset the departing home payment. Instead, underwriters must apply a 75% market-rent rule. If the appraiser's market rent estimate falls short of the full mortgage payment, the remaining debt hits the borrower's debt-to-income (DTI, how much income goes to debt) ratio directly. This eliminates quick lease workarounds and creates unexpected underwriting roadblocks for move-up buyers. Loan officers need to pre-screen these files against appraiser market data immediately to prevent deal-killing DTI surprises at conditional approval.\n\nSource : https://tinyurl.com/2aqbqml7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #realestateagent",
+      "slug": "mortgage-rates-750-oil-prices",
+      "title": "Mortgage Rates Approach 7.50% Again as Oil Prices Jump on Iran Tensions",
+      "source": "The Truth About Mortgage",
+      "source_url": "https://www.thetruthaboutmortgage.com/mortgage-rates-approach-7-50-again-as-oil-prices-jump-on-iran-tensions/",
+      "cover_text": "Rates creeping back to 7.5 percent",
+      "caption": "Mortgage rates are knocking on the door of 7.50% again as oil prices surge and the 10-year Treasury yield climbs to around 5.07%. If you are waiting for rate relief to enter the market, this is a stark reminder of how fast macroeconomic shocks can derail affordability. Underwriters are seeing tighter DTI (how much of your income goes to debt) ratios across the board as payments jump. Here is why the bond market is reacting this way and what it means for your active pipeline. Drop your thoughts below on how your clients are reacting to this latest rate push.\n\nSource : https://tinyurl.com/2ystpubv\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#realestateagent"
+        "#mortgagerates",
+        "#housingmarket",
+        "#mortgagebroker"
       ],
-      "hook_tag": "Guideline shift",
-      "hook": "Stop assuming a signed lease qualifies your departing residence buyer.",
-      "what_happened_heading": "Fannie Mae updates departing rental rules",
-      "what_happened": "Starting Dec. 1, Fannie Mae lenders cannot use an executed lease to count rent from a home being left behind. Lenders must now use a 75% market-rent rule to calculate income and debt-to-income (DTI, how much of your income goes to debt).",
+      "hook_tag": "Rate Reality",
+      "hook": "Why surging oil prices just dragged mortgage rates back toward 7.5 percent.",
+      "what_happened_heading": "Rates climb as oil spikes",
+      "what_happened": "Mortgage rates are approaching the 7.50% threshold again as oil prices jump on rising geopolitical tensions involving Iran. The benchmark 10-year Treasury yield climbed to around 5.07%, putting upward pressure on the 30-year fixed loan.",
       "breakdown": [
         {
-          "heading": "The old workaround is officially gone",
-          "body": "Buyers used to produce a signed lease and deposit check to offset their existing mortgage. That quick paper fix no longer works under the new Fannie Mae guidelines."
+          "heading": "The oil and bond connection",
+          "body": "Higher oil prices drive inflation fears. When inflation expectations rise, bond investors demand higher yields to protect their capital."
         },
         {
-          "heading": "How underwriters evaluate the file today",
-          "body": "Here is what this actually changes when a file hits underwriting: the underwriter must cap rental credit at 75% of market rent from an appraisal report, ignoring contract rent."
+          "heading": "Underwriting the payment shock",
+          "body": "Here is what this actually changes when a file hits underwriting: higher rates squeeze borrower purchasing power, pushing DTI (how much of your income goes to debt) ratios to the absolute max."
         },
         {
-          "heading": "Higher DTI ratios will stall closings",
-          "body": "If projected market rent is lower than the full mortgage payment, the shortfall hits the borrower's DTI ratio directly. That unexpected debt spike can instantly kill approval."
+          "heading": "The 5 percent Treasury ceiling",
+          "body": "With the 10-year Treasury holding near 5.07%, lenders are repricing pipelines daily to match the new secondary market reality."
         },
         {
-          "heading": "Buy-before-you-sell strategies need recalculation",
-          "body": "Clients keeping their current house as a rental face tighter qualifying math. Loan originators must test files against appraiser market rent figures before writing pre-approvals."
+          "heading": "Affordability hits another wall",
+          "body": "Buyers who qualified for a specific purchase price last month are suddenly priced out by hundreds of dollars in monthly payment increases."
         }
       ],
-      "my_take_heading": "Why this guideline change protects pipelines",
-      "my_take": "Paper leases were the easiest source of mortgage fraud and weak qualification. Forcing a 75% market rent appraisal floor exposes real debt obligations before closing day.",
-      "action_lo": "Recalculate DTI for all departing residence buyers using a conservative 75% market rent estimate today.",
-      "action_realtor": "Ask move-up buyers planning to rent their current home if they qualify under strict market rent caps.",
-      "cta_question": "Will this rule change force more buyers to sell their current home before purchasing?"
+      "my_take_heading": "The inflation ghost is back",
+      "my_take": "Stop telling clients rates will drop next month. The bond market does not care about your timeline; it cares about inflation and energy shocks.",
+      "action_lo": "Run a worst-case scenario pricing check on every pre-approval in your pipeline today.",
+      "action_realtor": "Call buyers near their max pre-approval amount and recalculate their monthly payment at 7.5 percent.",
+      "cta_question": "How are your buyers adjusting their purchase price targets as rates tick back up?"
     },
     {
-      "slug": "price-the-loan-not-the-lead",
-      "title": "Why cheap mortgage leads are destroying lender profits",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/price-loan-not-lead/",
-      "cover_text": "Cheap leads are draining your mortgage profit margin",
-      "caption": "Mortgage lenders are losing an average of $30 pretax per loan while production costs sit at $11,615 per file according to MBA data. In a market this tight, chasing cheap leads is a trap. A low front-end cost per lead hides massive back-end operational drag. Low-quality inquiries create incomplete loan files that require multiple underwriting reviews, processor touches, and wasted loan officer hours. When you factor in human labor, that $10 lead costs thousands in operational friction. Lenders must shift focus from cost per lead to fully loaded cost per closed loan to survive.\n\nSource : https://tinyurl.com/2bkq74f8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "slug": "fannie-mae-k1-verification-rule",
+      "title": "Fannie Mae’s New K-1 Verification Rule Takes Effect Dec. 2",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/fannie-maes-new-k-1-verification-rule-takes-effect-dec-2",
+      "cover_text": "New Fannie rule for business owners",
+      "caption": "Self-employed borrowers just hit a new underwriting speed bump with Fannie Mae's brand-new K-1 verification rule. Starting today, lenders must complete a verbal verification of employment when qualifying income includes Schedule K-1 income from a business the borrower owns less than 25% of. Underwriters are going to scrutinize these files extra hard to avoid buybacks. If you originate loans for small business owners or investors, this operational shift will impact your processing timelines immediately. Read on for the breakdown of what this rule means for your next file.\n\nSource : https://tinyurl.com/22gfrow7\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #firsttimehomebuyer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#firsttimehomebuyer"
+      ],
+      "hook_tag": "Underwriting Alert",
+      "hook": "Fannie Mae just added a mandatory verification step for self-employed borrowers.",
+      "what_happened_heading": "New K-1 rule takes effect",
+      "what_happened": "For applications dated Dec. 2 or later, lenders must complete a verbal verification of employment when qualifying income includes Schedule K-1 income from a business the borrower owns less than 25%. Rental income K-1s are exempt from this specific requirement.",
+      "breakdown": [
+        {
+          "heading": "Targeting minor ownership stakes",
+          "body": "Fannie Mae is tightening oversight on borrowers using pass-through income from businesses where they hold a fractional, non-controlling ownership interest."
+        },
+        {
+          "heading": "The new VOE requirement",
+          "body": "Here is what this actually changes when a file hits underwriting: processors must now secure and document a verbal VOE (verification of employment) specifically for these minority business stakes."
+        },
+        {
+          "heading": "Exemptions to keep in mind",
+          "body": "If the K-1 reports strictly rental real estate income, you do not need to trigger this extra verification step."
+        },
+        {
+          "heading": "Processing timeline impacts",
+          "body": "Expect an extra delay on self-employed files as processors hunt down third-party verifications for businesses your borrower barely owns."
+        }
+      ],
+      "my_take_heading": "Protecting against future buybacks",
+      "my_take": "This is not about making life hard; it is about Fannie Mae locking down fraud vectors on pass-through income before the auditors show up.",
+      "action_lo": "Audit your active self-employed pipeline for minority K-1 income before submission.",
+      "action_realtor": "Advise self-employed clients to prep their CPA contact info early in the transaction.",
+      "cta_question": "Are your processors ready to handle the extra verification load on minority business owners?"
+    },
+    {
+      "slug": "fico-credit-score-pricing-delay",
+      "title": "Lenders Urge FICO To Delay January Credit Score Pricing",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/lenders-urge-fico-delay-january-credit-score-pricing",
+      "cover_text": "Lenders fight FICO pricing hike",
+      "caption": "Independent lenders are scrambling as the January FICO credit score pricing change approaches without clear answers. The Mortgage Collaborative is actively urging FICO to delay the rollout because many lenders still do not know what they will pay per file. Underwriters and operations managers are left guessing how credit reporting providers will structure subscription pricing. This creates a massive operational headache for loans currently sitting in your pipeline. Here is why this pricing dispute matters for your bottom line. Drop a comment if your shop is prepared for January.\n\nSource : https://tinyurl.com/267v5pls\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
@@ -56,287 +98,75 @@
         "#loanofficer",
         "#housingmarket"
       ],
-      "hook_tag": "Profitability strategy",
-      "hook": "Stop buying cheap leads that destroy your loan margin.",
-      "what_happened_heading": "Production costs push lenders into negative territory",
-      "what_happened": "MBA data shows mortgage production costs reached $11,615 per loan, resulting in an average $30 pretax loss per loan. Thin margins leave zero room for hidden lead channel drag.",
+      "hook_tag": "Industry Dispute",
+      "hook": "Lenders are pushing back hard against FICO over January credit score pricing.",
+      "what_happened_heading": "The push for a delay",
+      "what_happened": "The Mortgage Collaborative is asking FICO to delay its Jan. 1 mortgage credit score pricing change. Independent lenders argue they still do not know what their per-file costs will be.",
       "breakdown": [
         {
-          "heading": "Low cost per lead is a trap",
-          "body": "A ten-dollar lead looks great on a marketing dashboard. But low conversion rates force staff to work hundreds of dead files, driving operational costs through the roof."
+          "heading": "The great pricing unknown",
+          "body": "Lenders enter the final month of the year completely in the dark regarding whether their credit reporting providers will offer subscription pricing."
         },
         {
-          "heading": "Here is the view inside underwriting",
-          "body": "Here is what this actually changes when a file hits underwriting: junk leads create incomplete files, triggering double the conditions and adding expensive labor hours per closed loan."
+          "heading": "Pipeline cost uncertainty",
+          "body": "Here is what this actually changes when a file hits underwriting: operational cost projections for Q1 are pure guesswork right now."
         },
         {
-          "heading": "Calculating real cost per closed loan",
-          "body": "True channel cost includes loan officer time, processing touches, and underwriter reviews. High-volume, low-quality leads cost far more to close than high-intent referral business."
+          "heading": "Independent lenders at risk",
+          "body": "Smaller and independent mortgage shops absorb these sudden data cost increases much harder than large retail banking giants."
         },
         {
-          "heading": "Fixed costs demand full channel accounting",
-          "body": "When total originations cost $11,615 per file, margin erosion happens in operations. Lenders must evaluate lead sources by net margin after accounting for operational friction."
+          "heading": "The ticking clock",
+          "body": "With January just weeks away, lenders need immediate clarity on credit report fees to price their locks accurately."
         }
       ],
-      "my_take_heading": "Cost per lead is a vanity metric",
-      "my_take": "Buying low-intent leads to lower customer acquisition cost is financial suicide when origination costs $11,615 per file. Smart lenders price total underwriting friction, not lead price.",
-      "action_lo": "Audit your lead sources by closed loan margin instead of front-end cost per contact.",
-      "action_realtor": "Partner with originators who focus on high-intent clients rather than chasing volume pipeline leads.",
-      "cta_question": "Are low-converting lead channels driving up your operational cost per loan?"
+      "my_take_heading": "Passing costs down the line",
+      "my_take": "When data monopolies hike fees without warning, the consumer ultimately pays more for a mortgage through hidden operational overhead.",
+      "action_lo": "Check with your credit reporting vendor today to understand your projected January fee structure.",
+      "action_realtor": "Keep an eye on lender fee sheets as origination costs shift heading into the new year.",
+      "cta_question": "Do you expect FICO to grant the delay, or will lenders absorb the January price shock?"
     },
     {
-      "slug": "dscr-cash-out-refinance-pricing",
-      "title": "What a low DSCR costs on investor cash-out loans",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/what-dscr-below-100-can-cost-cash-out-refinance",
-      "cover_text": "A low DSCR score costs investors thousands",
-      "caption": "On a $420,000 cash-out refinance of a $600,000 rental property, falling short on debt service coverage ratio (DSCR, rental income divided by mortgage payment) can cost real estate investors thousands of dollars at the exact same interest rate. When rental income does not cover the new mortgage payment, the DSCR drops below 1.00. That single metric trigger prompts lenders to add steep pricing adjustments to offset risk. Underwriters must enforce strict lease and market rent guidelines, meaning there is zero room to bypass coverage rules. Loan originators who coach investors on small LTV (loan-to-value, loan amount divided by property value) adjustments or lease updates can save their clients major upfront fees.\n\nSource : https://tinyurl.com/22tnedse\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #mortgagebroker #loanofficer",
+      "slug": "home-prices-october-cotality",
+      "title": "Home Prices Up Just 1.7% as 21 Big Metros Face Declines",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/138016/home-prices-october-2026-cotality",
+      "cover_text": "Home price growth slows to 1.7 percent",
+      "caption": "National home prices rose just 1.7% in October, and Cotality now expects outright price declines in 21 of the top 100 metros. The era of runaway double-digit appreciation is officially cooling into a fragmented, micro-market reality. Underwriters are keeping a close eye on appraisals in those softening metros to ensure LTV (loan-to-value) ratios stay safe. If you are structuring deals in high-appreciation boomtowns from the past few years, your pricing strategy needs an immediate adjustment. Read on to see what this slowdown means for buyers and sellers.\n\nSource : https://tinyurl.com/2xjy2rrf\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #housingmarket #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#realestateinvesting",
-        "#mortgagebroker",
-        "#loanofficer"
+        "#housingmarket",
+        "#homebuying"
       ],
-      "hook_tag": "Investor lending",
-      "hook": "A sub-1.0 DSCR ratio can cost investors thousands upfront.",
-      "what_happened_heading": "Rental income gaps trigger heavy fee adjustments",
-      "what_happened": "On a $420,000 cash-out refinance for a $600,000 rental property, rental income falling below the mortgage payment creates thousands in pricing adjustments. Lenders charge heavy fees when coverage drops below 1.00.",
+      "hook_tag": "Market Shift",
+      "hook": "Home price growth crawls to 1.7 percent as 21 major metros face declines.",
+      "what_happened_heading": "Appreciation cools nationwide",
+      "what_happened": "Home prices rose just 1.7% in October according to recent data. Meanwhile, Cotality expects price declines in 21 of the top 100 metropolitan areas across the country.",
       "breakdown": [
         {
-          "heading": "Debt coverage ratio dictates loan pricing",
-          "body": "DSCR (debt service coverage ratio, rental income divided by mortgage payment) measures cash flow. When qualifying rent falls short of total payment, risk pricing spikes."
+          "heading": "The end of universal growth",
+          "body": "National averages mask a fractured market where hyper-local conditions dictate whether property values rise or fall."
         },
         {
-          "heading": "How underwriters evaluate negative cash flow",
-          "body": "Here is what this actually changes when a file hits underwriting: underwriters cannot fudge lease figures, so shortfalls trigger mandatory loan-level price adjustments immediately."
+          "heading": "Underwriting softening markets",
+          "body": "Here is what this actually changes when a file hits underwriting: appraisers in those 21 declining metros are leaning heavily on recent, hyper-local comps."
         },
         {
-          "heading": "Rate quotes hide massive upfront points",
-          "body": "Two DSCR loans can show identical interest rates while carrying drastically different closing costs. Falling below 1.00 DSCR shifts thousands of dollars into upfront loan fees."
+          "heading": "Buyer leverage returns",
+          "body": "Slow appreciation gives buyers more breathing room to negotiate seller concessions and inspection repairs without getting outbid."
         },
         {
-          "heading": "Small rent adjustments save real equity",
-          "body": "Raising rent slightly or reducing loan-to-value (LTV, loan amount divided by property value) can push DSCR above 1.00, instantly eliminating heavy lender pricing surcharges."
+          "heading": "Seller mindset adjustment",
+          "body": "Homeowners accustomed to rapid equity gains must now price competitively to match cooling buyer demand."
         }
       ],
-      "my_take_heading": "Cash flow gaps cost more than rate",
-      "my_take": "Investors obsess over interest rates while ignoring DSCR thresholds. Crossing from 0.99 to 1.00 DSCR saves more cash at closing than a quarter-point rate reduction.",
-      "action_lo": "Structure investor cash-out loans around DSCR thresholds before locking pricing with wholesale lenders.",
-      "action_realtor": "Help investor clients analyze market rent potential before they apply for cash-out refinancing.",
-      "cta_question": "Are your investor clients factoring DSCR pricing hits into their cash-out refinance math?"
-    },
-    {
-      "slug": "lenders-press-fico-price-delay",
-      "title": "Mortgage lenders urge FICO to delay price increases",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/lenders-urge-fico-delay-new-credit-score-pricing/",
-      "cover_text": "Lenders fight back against rising FICO costs",
-      "caption": "Mortgage lenders are taking a stand against rising vendor costs. The Mortgage Collaborative is officially urging FICO to push back its planned credit score price increases until April 1. In a market where origination costs remain high and lender profits are tight, repeated fee hikes on credit reports directly erode operating margins. Underwriters and operations teams face growing unrecoverable expenses when pulling credit on files that never reach the closing table. This organized industry pushback highlights a growing consensus: lenders can no longer absorb rising vendor fees without impacting their bottom line.\n\nSource : https://tinyurl.com/23o4rsmf\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Industry costs",
-      "hook": "Lenders are pushing back as vendor price hikes crush margins.",
-      "what_happened_heading": "The Mortgage Collaborative requests credit price delay",
-      "what_happened": "The Mortgage Collaborative is asking FICO to delay its new credit score pricing rollout until April 1. Lenders are struggling to absorb rapidly escalating credit report fees in a low-margin market.",
-      "breakdown": [
-        {
-          "heading": "Credit report fees continue to escalate",
-          "body": "Credit scoring costs have surged over recent years, forcing lenders to absorb higher upfront expenses for every borrower credit pull, regardless of whether the file closes."
-        },
-        {
-          "heading": "What underwriters see at file setup",
-          "body": "Here is what this actually changes when a file hits underwriting: fee increases raise pre-closing origination costs, expanding unrecoverable expenses on canceled or denied loan files."
-        },
-        {
-          "heading": "Thin margins make fee increases unviable",
-          "body": "With lenders operating near breakeven per loan, vendor fee increases cannot be absorbed internally without directly harming originations net profitability across active branch networks."
-        },
-        {
-          "heading": "Industry pushback signals fee fatigue",
-          "body": "Demanding an April 1 delay shows independent mortgage bankers are uniting against supplier cost hikes that hit balance sheets before spring homebuying season opens."
-        }
-      ],
-      "my_take_heading": "Vendor cost inflation must end",
-      "my_take": "Escalating vendor fees destroy lending margins just as fast as lower loan volume. Industry coalition pushback against mandatory price hikes is long overdue.",
-      "action_lo": "Monitor upfront credit report fee collection processes to protect branch margins on unclosed files.",
-      "action_realtor": "Explain credit check costs to buyers early so they avoid unneeded credit inquiries during home searches.",
-      "cta_question": "Should mortgage vendors cap fee increases while lender origination margins remain under pressure?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "fannie-mae-departing-residence-rule",
-      "title": "Fannie Mae cambia reglas de ingresos por renta de residencia saliente",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/137996/fannie-mae-departing-residence-rental-income",
-      "cover_text": "Fannie Mae cambió la regla para rentar tu casa",
-      "caption": "Fannie Mae acaba de eliminar un atajo clave para compradores que rentan su casa actual.\n\nA partir del 1 de diciembre, los prestamistas ya no pueden usar un contrato de arrendamiento firmado para compensar el pago de la vivienda que dejas. En su lugar, el asesor (underwriter) debe aplicar la regla del 75% de la renta de mercado. Si el cálculo del tasador resulta menor que el pago de la hipoteca, esa diferencia afecta directamente tu relación deuda-ingreso (DTI, el porcentaje de tu ingreso dedicado a deudas). Esto elimina los arreglos rápidos con contratos de renta y frena aprobaciones de compradores que buscan cambiar de casa. Los oficiales de préstamo deben revisar estos expedientes con datos del tasador para evitar sorpresas con el DTI al momento de aprobar el crédito.\n\nFuente : https://tinyurl.com/2aqbqml7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#realestateagent"
-      ],
-      "hook_tag": "Cambio de reglas",
-      "hook": "No asumas que un contrato firmado aprueba a tu comprador.",
-      "what_happened_heading": "Fannie Mae actualiza reglas de rentas",
-      "what_happened": "A partir del 1 de diciembre, Fannie Mae no permitirá usar contratos firmados para justificar ingresos de tu casa anterior. Los prestamistas usarán la regla del 75% de la renta de mercado para calcular ingresos y la relación deuda-ingreso (DTI, cuánto de tu ingreso va a deudas).",
-      "breakdown": [
-        {
-          "heading": "El truco del contrato firmado ya no funciona",
-          "body": "Antes bastaba mostrar un contrato de renta y un cheque para compensar la hipoteca actual. Ese trámite rápido quedó totalmente eliminado con las nuevas reglas de Fannie Mae."
-        },
-        {
-          "heading": "Cómo evalúa el asesor tu expediente hoy",
-          "body": "Cuando tu expediente llega al asesor, este topa el crédito por renta al 75% del valor de mercado fijado en el avalúo, ignorando el monto en tu contrato."
-        },
-        {
-          "heading": "Un DTI más alto puede frenar tu cierre",
-          "body": "Si la renta estimada por el tasador es menor al pago de la hipoteca, la diferencia sube tu DTI. Este aumento repentino de deuda puede tumbar la aprobación."
-        },
-        {
-          "heading": "Hay que recalcular la estrategia de comprar sin vender",
-          "body": "Si vas a rentar tu casa actual, calificar será más estricto. El oficial de préstamo debe verificar los datos del tasador antes de dar una preaprobación."
-        }
-      ],
-      "my_take_heading": "Esta regla protege la operación de sorpresas",
-      "my_take": "Los contratos en papel causaban fraudes e ingresos falsos. Exigir el 75% del valor de avalúo revela las deudas reales del comprador antes del cierre y da seguridad a todos.",
-      "action_lo": "Recalcula hoy el DTI de tus compradores con el 75% de la renta de mercado.",
-      "action_realtor": "Pregunta a tus clientes que rentarán su casa si califican bajo estos nuevos límites.",
-      "cta_question": "¿Esta medida obligará a más compradores a vender su casa antes de comprar otra?"
-    },
-    {
-      "slug": "price-the-loan-not-the-lead",
-      "title": "Por qué los leads baratos destruyen las ganancias del prestamista",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/price-loan-not-lead/",
-      "cover_text": "Los leads baratos destruyen tus ganancias",
-      "caption": "Los prestamistas hipotecarios están perdiendo un promedio de $30 antes de impuestos por préstamo, mientras los costos de producción alcanzan $11,615 por expediente según la MBA.\n\nEn un mercado tan apretado, buscar leads baratos es una trampa. Un costo bajo por contacto oculta un gran freno operativo. Los contactos de baja calidad generan expedientes incompletos que requieren múltiples revisiones del asesor, más trabajo de procesamiento y horas perdidas de los oficiales de préstamo. Al sumar el trabajo humano, ese lead de $10 cuesta miles de dólares en fricción operativa. Para sobrevivir, los prestamistas deben enfocarse en el costo total del préstamo cerrado.\n\nFuente : https://tinyurl.com/2bkq74f8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Estrategia de rentabilidad",
-      "hook": "Deja de comprar leads baratos que destruyen tu margen.",
-      "what_happened_heading": "Costos de producción generan pérdidas a prestamistas",
-      "what_happened": "Según datos de la MBA, los costos de producción alcanzaron los $11,615 por préstamo, dejando una pérdida promedio de $30 antes de impuestos. Con márgenes tan estrechos, no hay espacio para desperdiciar recursos en leads de mala calidad.",
-      "breakdown": [
-        {
-          "heading": "El bajo costo por lead es una trampa",
-          "body": "Un lead de diez dólares se ve muy bien en el reporte. Sin embargo, su baja conversión obliga a trabajar cientos de expedientes sin futuro, disparando tus costos."
-        },
-        {
-          "heading": "Lo que sucede al evaluar el expediente",
-          "body": "Al llegar el expediente al asesor, los leads malos generan archivos incompletos. Esto duplica las condiciones requeridas y suma horas de trabajo costosas por cada préstamo cerrado."
-        },
-        {
-          "heading": "Calcula el costo real por préstamo cerrado",
-          "body": "El costo real incluye el tiempo del oficial de préstamo, procesadores y asesores. Trabajar volumen con baja calidad cuesta mucho más que recibir referidos con verdadero interés."
-        },
-        {
-          "heading": "Los costos fijos exigen cuentas claras",
-          "body": "Cuando procesar una hipoteca cuesta $11,615, el margen se pierde en la operación. Los prestamistas deben medir cada canal por su ganancia neta real."
-        }
-      ],
-      "my_take_heading": "El costo por lead es una métrica engañosa",
-      "my_take": "Comprar contactos sin interés para bajar el costo de adquisición es un error cuando procesar cuesta $11,615. Los prestamistas inteligentes calculan el costo operativo total, no solo el precio del lead.",
-      "action_lo": "Audita tus fuentes de leads evaluando la ganancia real por préstamo cerrado.",
-      "action_realtor": "Trabaja con oficiales de préstamo enfocados en clientes decididos y no en volumen.",
-      "cta_question": "¿Los canales de baja conversión están elevando tu costo operativo por préstamo?"
-    },
-    {
-      "slug": "dscr-cash-out-refinance-pricing",
-      "title": "Lo que cuesta un DSCR bajo en refinanciamientos cash-out",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/what-dscr-below-100-can-cost-cash-out-refinance",
-      "cover_text": "Un DSCR bajo cuesta miles a inversionistas",
-      "caption": "En un refinanciamiento cash-out (extracción de capital) de $420,000 para una propiedad de $600,000, no alcanzar el índice de cobertura de la deuda (DSCR, la renta dividida entre la hipoteca) cuesta miles de dólares.\n\nCuando la renta no cubre el pago de la hipoteca, el DSCR cae por debajo de 1.00. Este indicador hace que los prestamistas apliquen ajustes de precio altos para compensar el riesgo. El asesor (underwriter) debe aplicar reglas estrictas de renta y avalúo sin margen para excepciones. Los oficiales de préstamo que asesoren a sus clientes con ajustes al LTV (relación préstamo-valor) o contratos de renta les ahorrarán miles de dólares.\n\nFuente : https://tinyurl.com/22tnedse\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #mortgagebroker #loanofficer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateinvesting",
-        "#mortgagebroker",
-        "#loanofficer"
-      ],
-      "hook_tag": "Préstamos para inversionistas",
-      "hook": "Un DSCR menor a 1.0 puede costar miles al cliente.",
-      "what_happened_heading": "Rentas bajas generan recargos altos en préstamos",
-      "what_happened": "En un refinanciamiento cash-out de $420,000 para una propiedad de $600,000, si la renta no cubre la hipoteca se generan miles en ajustes de precio. Los prestamistas cobran cargos altos cuando la cobertura cae de 1.00.",
-      "breakdown": [
-        {
-          "heading": "La cobertura de deuda determina el costo",
-          "body": "El DSCR (índice de cobertura de deuda, renta dividida entre la hipoteca) mide el flujo de caja. Si la renta no cubre el pago, los costos del préstamo suben."
-        },
-        {
-          "heading": "Cómo evalúa el asesor el flujo negativo",
-          "body": "Al revisar el expediente, el asesor no puede modificar los montos de renta. Si hay déficit, se aplican ajustes obligatorios al precio del préstamo de inmediato."
-        },
-        {
-          "heading": "Cargos iniciales ocultos tras la tasa",
-          "body": "Dos préstamos DSCR pueden ofrecer la misma tasa pero tener costos de cierre muy distintos. Estar por debajo de 1.00 traslada miles de dólares a los costos iniciales."
-        },
-        {
-          "heading": "Pequeños ajustes protegen tu capital",
-          "body": "Subir un poco la renta o bajar la relación préstamo-valor (LTV) puede subir el DSCR a más de 1.00, eliminando los recargos del prestamista al instante."
-        }
-      ],
-      "my_take_heading": "El flujo de caja importa más que la tasa",
-      "my_take": "Muchos inversionistas se fijan solo en la tasa e ignoran los límites del DSCR. Pasar de 0.99 a 1.00 ahorra más dinero en el cierre que reducir un cuarto de punto en la tasa.",
-      "action_lo": "Estructura los préstamos cash-out según los límites de DSCR antes de bloquear la tasa.",
-      "action_realtor": "Ayuda a tus inversionistas a analizar la renta de mercado antes de refinanciar.",
-      "cta_question": "¿Tus inversionistas consideran los recargos por DSCR en sus refinanciamientos cash-out?"
-    },
-    {
-      "slug": "lenders-press-fico-price-delay",
-      "title": "Prestamistas piden a FICO congelar aumento de precios",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/lenders-urge-fico-delay-new-credit-score-pricing/",
-      "cover_text": "Prestamistas se unen contra alzas de FICO",
-      "caption": "Los prestamistas hipotecarios se unen contra el aumento de costos de proveedores.\n\nLa organización The Mortgage Collaborative está pidiendo oficialmente a FICO posponer el incremento en el precio de los reportes de crédito hasta el 1 de abril. En un mercado con costos de producción altos y márgenes reducidos, el alza constante de estos reportes afecta directamente las ganancias. El asesor y los equipos operativos enfrentan gastos no recuperables cada vez que revisan el crédito de expedientes que no llegan al cierre. Esta postura de la industria demuestra que los prestamistas ya no pueden absorber más aumentos sin afectar sus operaciones.\n\nFuente : https://tinyurl.com/23o4rsmf\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Costos de la industria",
-      "hook": "Los prestamistas frenan alzas que reducen sus márgenes.",
-      "what_happened_heading": "Piden a FICO congelar precios de reportes de crédito",
-      "what_happened": "La organización The Mortgage Collaborative solicitó a FICO aplazar el aumento en sus tarifas de crédito hasta el 1 de abril. Los prestamistas enfrentan serias dificultades para absorber estos costos crecientes en un mercado de bajos márgenes.",
-      "breakdown": [
-        {
-          "heading": "Los costos de reportes de crédito siguen subiendo",
-          "body": "El precio de los reportes crediticios ha subido año tras año. Esto obliga a los prestamistas a asumir gastos iniciales por cada cliente, llegue o no al cierre."
-        },
-        {
-          "heading": "Lo que ve el asesor al iniciar el proceso",
-          "body": "Al llegar el expediente al asesor, estos aumentos elevan los costos previos al cierre. Esto amplía las pérdidas en préstamos cancelados o denegados."
-        },
-        {
-          "heading": "Márgenes mínimos impiden absorber aumentos",
-          "body": "Con prestamistas operando casi al punto de equilibrio, los aumentos de proveedores ya no pueden absorberse internamente sin golpear la rentabilidad neta de las sucursales."
-        },
-        {
-          "heading": "La industria exige frenar los aumentos",
-          "body": "Exigir una prórroga al 1 de abril demuestra que los prestamistas independientes están unidos contra alzas que afectan sus finanzas antes de la temporada fuerte de compras."
-        }
-      ],
-      "my_take_heading": "Es momento de frenar el aumento de proveedores",
-      "my_take": "El aumento constante de tarifas de proveedores destruye la rentabilidad tan rápido como la baja en ventas. Era necesario que la industria se uniera contra estos incrementos obligatorios.",
-      "action_lo": "Revisa el cobro inicial de reportes de crédito para proteger el margen de tu sucursal.",
-      "action_realtor": "Explica a tus compradores los costos de revisión crediticia para evitar consultas innecesarias.",
-      "cta_question": "¿Deberían los proveedores limitar sus alzas mientras los márgenes de los prestamistas estén ajustados?"
+      "my_take_heading": "A healthy return to reality",
+      "my_take": "A 1.7% growth rate is not a crash; it is a much-needed cooling period that restores basic sanity to American housing.",
+      "action_lo": "Warn your underwriting team to scrutinize appraisals extra closely in high-risk metro areas.",
+      "action_realtor": "Educate sellers that yesterday's peak pricing no longer works in a 1.7 percent growth environment.",
+      "cta_question": "Which local markets in your territory are showing the strongest resistance to this national slowdown?"
     }
   ]
 }
