@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "rocket-sp500-wholesale-broker-push",
-      "title": "Rocket Pro Prepares Aggressive Broker Push Following S&P 500 Inclusion",
+      "slug": "fico-pricing-delay-10t",
+      "title": "Pulte Warns FICO Pricing Could Delay Credit Model Rollout",
       "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/rockets-sp-500-debut-sets-stage-bigger-broker-push",
-      "cover_text": "Rocket S&P 500 entry means price war",
-      "caption": "Rocket joining the S&P 500 is not just a corporate milestone; it is the opening bell for a wholesale pricing war in 2027. With institutional index capital behind them, Rocket Pro plans to aggressively compete on wholesale rate sheets and broker technology. For independent loan officers, this pricing competition offers short-term margin opportunities and sharper rate sheets. But for boutique wholesale lenders operating on thin margins, it creates intense margin compression. Originators who rely on legacy lender relationships without automated pricing tools will quickly fall behind. Here is what smart mortgage executives and loan officers need to prepare for right now.\n\nSource : https://tinyurl.com/22qp8jay\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "source_url": "https://nationalmortgageprofessional.com/news/pulte-warns-fico-pricing-could-delay-10t-rollout",
+      "cover_text": "FICO price hikes threaten new mortgage credit models",
+      "caption": "Credit score pricing is turning into a regulatory battleground that directly impacts your pipeline. FHFA Director Bill Pulte has warned FICO over price increases, cautioning that escalating costs could delay the rollout of FICO 10T and VantageScore 4.0. For loan officers and realtors, this isn't just back-office news. Modernized models use trended credit data (how borrowers manage debt over time) to widen the credit box (qualifying standards). When credit report fees rise, those costs flow directly into the LE (Loan Estimate, the standard form detailing initial loan terms). If implementation stalls, lenders remain stuck using legacy scoring systems that penalize credit-worthy buyers. Executives need to watch credit vendor contracts closely as margin compression continues across the industry.\n\nSource : https://tinyurl.com/2cp62plx\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
         "#loanofficer",
+        "#mortgagebroker",
         "#housingmarket"
       ],
-      "hook_tag": "Wholesale Price Wars",
-      "hook": "Rocket's S&P 500 debut will trigger a massive wholesale pricing war.",
-      "what_happened_heading": "Rocket enters S&P 500 while expanding wholesale",
-      "what_happened": "Rocket Companies joins the S&P 500 index on Friday, December 4, replacing Bio-Techne Corp. Following the news, Rocket Pro announced plans to aggressively compete on wholesale mortgage pricing and tech investments in 2027.",
+      "hook_tag": "Credit Tech Wars",
+      "hook": "The fight over credit score pricing could stall mortgage modernization for years.",
+      "what_happened_heading": "FHFA clashes with FICO over scoring costs",
+      "what_happened": "FHFA Director Bill Pulte warned FICO CEO Will Lansing that escalating credit score pricing threatens the timeline for adopting modernized models. The standoff could delay the industry's planned transition to FICO 10T and VantageScore 4.0 credit scoring.",
       "breakdown": [
         {
-          "heading": "Institutional capital fuels wholesale margin pressure",
-          "body": "S&P 500 inclusion gives Rocket access to massive passive fund capital, letting them sacrifice short-term gain-on-sale profit per loan to capture wholesale broker market share."
+          "heading": "Monopoly pricing triggers regulatory pushback",
+          "body": "FICO has repeatedly raised wholesale scoring fees, forcing lenders to absorb costs or pass them directly to consumers on their loan estimates."
         },
         {
-          "heading": "Underwriter efficiency becomes the primary competitive weapon",
-          "body": "Here's what this actually changes when a file hits underwriting: institutional tech budgets push automated underwriting system (AUS) speed down to minutes, squeezing boutique lenders on turn times."
+          "heading": "Tech adoption hits a wall",
+          "body": "Modernizing credit models requires massive system updates across loan origination platforms, but fee disputes create friction among tech vendors and lenders."
         },
         {
-          "heading": "Independent mortgage brokers gain massive short-term leverage",
-          "body": "Wholesale brokers get better pricing options, but local lenders operating on thin margins will face severe pressure to match Rocket's aggressive rate sheets."
+          "heading": "Underwriting reality on credit fees",
+          "body": "Here's what this actually changes when a file hits underwriting: fee increases directly push up cash-to-close calculations, while delayed 10T implementation keeps trended credit data out of automated underwriting engines."
         },
         {
-          "heading": "Tech integration replaces traditional account executive relationships",
-          "body": "Rocket's investment in broker tech signals a move away from relationship-based wholesaling toward automated submission platforms and instant pricing engines."
+          "heading": "Secondary market integration remains stalled",
+          "body": "Investors cannot price loans accurately under new models until credit bureaus, lenders, and government-sponsored enterprises align on cost structures."
         }
       ],
-      "my_take_heading": "Aggressive pricing is a market share trap",
-      "my_take": "Lower wholesale pricing buys short-term loan volume, but it does not buy loan officer loyalty when underwriting turn times slow down during volume spikes.",
-      "action_lo": "Audit your wholesale lender lineup today and lock in competitive pricing tiers before margin compression squeezes smaller wholesale outlets.",
-      "action_realtor": "Partner with originators who leverage multiple wholesale channels so your buyers always secure the best rates regardless of lender market shifts.",
-      "cta_question": "Will Rocket's wholesale push force smaller wholesale lenders out of the broker channel entirely in 2027?"
+      "my_take_heading": "The real cost of delayed credit tech",
+      "my_take": "Blocking 10T over fee disputes hurts qualified borrowers more than tech vendors. Trended data would expand access, but corporate margin battles are keeping old scoring models on life support.",
+      "action_lo": "Audit your third-party credit report invoices to explain rising upfront costs clearly to buyers.",
+      "action_realtor": "Prepare buyers for higher upfront application fees as lenders pass through vendor cost increases.",
+      "cta_question": "Should regulators cap credit score fees to force modern model adoption across secondary markets?"
     },
     {
-      "slug": "sellers-outnumber-buyers-half-million",
-      "title": "Sellers Outnumber Buyers by Half a Million as Pending Sales Drop",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/138038/redfin-sellers-outnumber-buyers-december-2026",
-      "cover_text": "Half a million extra sellers shift market",
-      "caption": "Sellers now outnumber buyers by more than 500,000 as pending sales drop nearly 15 percent. This massive supply imbalance is creating the strongest buyer leverage we have seen in recent memory. Buyers are finally securing appraisal contingencies, seller-paid repairs, and temporary rate buy-downs. However, for loan officers and realtors, navigating property valuations is becoming far more challenging as home prices tick down for four straight weeks. Underwriters are watching declining comparable sales closely to protect collateral values. Here is how high-producing originators and listing agents can adapt their pricing strategies to win in this shifting market.\n\nSource : https://tinyurl.com/25a2fup4\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #homebuying #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#homebuying",
-        "#realestateagent"
-      ],
-      "hook_tag": "Housing Supply Shift",
-      "hook": "Half a million extra sellers are creating unprecedented leverage for home buyers.",
-      "what_happened_heading": "Inventory surges while pending home sales drop sharply",
-      "what_happened": "Redfin reports sellers outnumber buyers by more than 500,000 as pending sales dropped 14.7%. Home-sale prices also ticked down for four consecutive weeks to a median of $384,613.",
-      "breakdown": [
-        {
-          "heading": "Seller surplus creates real negotiation leverage for buyers",
-          "body": "Inventory is accumulating fast while buyer demand remains depressed, forcing listing agents to accept seller concessions and price reductions."
-        },
-        {
-          "heading": "Underwriting appraisals face increased downward price pressure",
-          "body": "Here's what this actually changes when a file hits underwriting: declining comps mean underwriters are scrutinizing appraisal valuations far more strictly to avoid over-leveraged collateral."
-        },
-        {
-          "heading": "Rate lock strategy matters more than initial listing prices",
-          "body": "Buyers are using temporary rate buy-downs paid by desperate sellers instead of asking for minor purchase price discounts."
-        },
-        {
-          "heading": "Days on market stretch standard closing timelines",
-          "body": "Homes sitting longer give buyers room to include full appraisal and inspection contingencies without fear of getting outbid in multi-offer wars."
-        }
-      ],
-      "my_take_heading": "Inventory accumulation rebalances leverage without crashing values",
-      "my_take": "A half-million seller surplus is not a housing crash signal; it is the long-overdue return of normal buyer contingencies and seller concessions.",
-      "action_lo": "Educate realtors on seller-paid interest rate buy-downs to help move stagnant listings without forcing price slashes.",
-      "action_realtor": "Stop pricing listings based on summer comps and advise sellers to offer closing credit concessions upfront to attract buyers.",
-      "cta_question": "Are your listing clients ready to offer rate buy-downs, or are they still expecting peak pricing?"
-    },
-    {
-      "slug": "financial-advisers-target-heloc-launch",
-      "title": "HighTechLending Targets Financial Advisers with EquitySelect HELOC",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
-      "cover_text": "Lenders target financial advisers for HELOCs",
-      "caption": "Mortgage lenders are tapping into trillions of dollars in home equity by partnering directly with financial advisers. HighTechLending's new EquitySelect HELOC is specifically designed to help wealth planners integrate home equity into client retirement and liquidity strategies. This marks a major pivot away from relying solely on traditional real estate agent referrals. Originators who learn to speak the language of financial planning—such as tax efficiency and asset allocation—will unlock a steady stream of high-net-worth clients. Here is what mortgage executives and loan officers must do to capture this high-margin referral channel today.\n\nSource : https://tinyurl.com/23vg6eun\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #realestateinvesting",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#realestateinvesting"
-      ],
-      "hook_tag": "Equity Retirement Strategy",
-      "hook": "Mortgage originators are bypassing realtors to partner directly with wealth managers.",
-      "what_happened_heading": "HighTechLending launches HELOC targeted at financial advisers",
-      "what_happened": "HighTechLending launched EquitySelect, a new HELOC (home equity line of credit) option built specifically for financial advisers. The program helps wealth planners integrate home equity into overall client retirement and liquidity strategies.",
-      "breakdown": [
-        {
-          "heading": "Financial planners become primary mortgage referral sources",
-          "body": "Wealth managers oversee trillions in untapped home equity, making them ideal partners for originators targeting high-net-worth liquidity solutions."
-        },
-        {
-          "heading": "Underwriting debt ratios require precise income verification rules",
-          "body": "Here's what this actually changes when a file hits underwriting: asset-depletion calculations and HELOC draw rules require strict verification of non-taxable retirement income and distribution schedules."
-        },
-        {
-          "heading": "HELOC products protect retirement portfolios from forced liquidation",
-          "body": "Using home equity during market dips prevents retirees from selling equities at a loss to cover major living expenses."
-        },
-        {
-          "heading": "Mortgage originators must master financial planning vernacular",
-          "body": "Loan officers who speak wealth management language like asset allocation and tax efficiency will win high-value referrals over traditional rate-checkers."
-        }
-      ],
-      "my_take_heading": "Wealth management is the new high-margin referral channel",
-      "my_take": "The real money in mortgage origination is moving away from quick refis toward comprehensive home equity integration with wealth advisers.",
-      "action_lo": "Reach out to three local certified financial planners (CFPs) to present home equity as a tax-efficient retirement liquidity buffer.",
-      "action_realtor": "Connect with wealth managers to offer joint home equity evaluations for senior homeowners considering downsizing or restructuring assets.",
-      "cta_question": "Has your lending team built formal referral partnerships with wealth managers yet?"
-    },
-    {
-      "slug": "net-migration-drop-housing-impact",
-      "title": "Net Migration Drop Threatens Construction Labor and Buyer Demand",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/immigration-housing-triple-threat/",
-      "cover_text": "Immigration drop risks housing supply shock",
-      "caption": "Projected net migration declines of 340,000 to 890,000 people could result in the first U.S. population contraction since 1790. While most industry headlines focus on shrinking homebuyer demand, the immediate threat is in residential construction labor. Fewer incoming construction workers mean prolonged build schedules, labor shortages, and higher project costs for new housing inventory. For mortgage executives and real estate agents, regional demographic shifts will matter far more than national averages in 2027. Here is what you need to know to navigate shifting construction timelines and local buyer demand.\n\nSource : https://tinyurl.com/2bedsg9w\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #homebuying #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#homebuying",
-        "#realestateagent"
-      ],
-      "hook_tag": "Population Housing Impact",
-      "hook": "A net migration drop risks shrinking both home construction and buyer demand.",
-      "what_happened_heading": "Brookings and AEI project negative net migration for 2025",
-      "what_happened": "Brookings and AEI project 2025 net migration will turn negative by 340,000 to 890,000 people. This could cause the first U.S. population decline since 1790, threatening construction labor and future housing demand.",
-      "breakdown": [
-        {
-          "heading": "Construction labor shortages push home building costs higher",
-          "body": "Fewer incoming workers in residential construction mean extended building timelines and higher labor costs for new housing inventory."
-        },
-        {
-          "heading": "Underwriting developer financing faces tighter cash flow reviews",
-          "body": "Here's what this actually changes when a file hits underwriting: construction lenders will scrutinize builder debt service coverage ratios as labor delays stretch project completion dates."
-        },
-        {
-          "heading": "Entry-level rental and buyer demand faces regional pullbacks",
-          "body": "Reduced population growth weakens household formation rates, directly slowing demand for starter homes and multi-family rental units."
-        },
-        {
-          "heading": "Local demographic trends dictate market stability over national averages",
-          "body": "Markets reliant on net inbound migration will see localized inventory spikes while high-cost metro areas suffer faster demand declines."
-        }
-      ],
-      "my_take_heading": "Labor scarcity hurts housing inventory far more than buyer demand",
-      "my_take": "The biggest risk from declining net migration isn't fewer buyers—it's that builders won't have the labor force to build affordable housing.",
-      "action_lo": "Analyze builder client pipelines to ensure construction financing accounts for potential labor delays and increased cost overruns.",
-      "action_realtor": "Focus marketing efforts on move-up and downsizer demographics rather than relying strictly on entry-level buyer household formation.",
-      "cta_question": "How is your team preparing for construction delays and shifting regional demographics in 2027?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "rocket-sp500-wholesale-broker-push",
-      "title": "Rocket Pro Prepara Empuje Agresivo de Corredores Tras Ingreso al S&P 500",
+      "slug": "zero-down-loans-attorneys-pilots",
+      "title": "Lenders Launch Zero-Down Loans for Attorneys and Pilots",
       "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/rockets-sp-500-debut-sets-stage-bigger-broker-push",
-      "cover_text": "Rocket S&P 500 inicia guerra de precios",
-      "caption": "El ingreso de Rocket al S&P 500 no es solo un hito corporativo; es la campana de inicio de una guerra de precios al por mayor en 2027. Con capital institucional detrás, Rocket Pro planea competir agresivamente en hojas de tasas mayoristas y tecnología para corredores. Para los oficiales de crédito independientes, esta competencia abre oportunidades de margen a corto plazo y hojas de tasas más afinadas. Pero para los prestadores mayoristas boutique, con márgenes estrechos, genera una fuerte compresión. Quienes dependan de relaciones tradicionales sin herramientas automáticas perderán terreno rápidamente. Esto es lo que los ejecutivos y oficiales de crédito deben preparar ahora.\n\nFuente : https://tinyurl.com/22qp8jay\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "source_url": "https://nationalmortgageprofessional.com/news/lenders-court-attorneys-pilots-zero-down-loans",
+      "cover_text": "Zero-down mortgages expand beyond doctors to high earners",
+      "caption": "Lenders are looking beyond doctors to build high-balance purchase volume in a tight market. Independent mortgage companies have introduced zero-down-payment loan options specifically designed for attorneys and commercial pilots. These programs address high-earning professionals who have strong cash flow but limited liquid down-payment assets. For originators, these files require specialized handling. You cannot just run them through AUS (Automated Underwriting System, the software that evaluates credit file eligibility). Underwriters have to carefully analyze K-1s (tax forms reporting partnership income) and flight-hour variable pay. Loan officers and realtors who understand these balance sheet nuances can unlock a highly lucrative buyer segment that traditional loan programs miss.\n\nSource : https://tinyurl.com/27zn9fh2\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #realestateagent #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#realestateagent",
+        "#homebuying"
+      ],
+      "hook_tag": "Niche Loan Products",
+      "hook": "Specialty zero-down loans are expanding fast to capture professional buyers.",
+      "what_happened_heading": "Lenders target lawyers and aviators with specialized financing",
+      "what_happened": "Independent mortgage companies are rolling out dedicated zero-down-payment loan programs specifically for attorneys and pilots. These products mirror traditional physician loans designed for high-earning professionals with non-standard income structures.",
+      "breakdown": [
+        {
+          "heading": "Expanding past the medical niche",
+          "body": "Lenders are expanding professional loan programs beyond doctors to capture high-earning buyers who lack liquid down payments due to career timing."
+        },
+        {
+          "heading": "High income meets low cash reserves",
+          "body": "Young partners and commercial pilots often generate strong cash flow but lack liquid assets, making zero-down structures an ideal fit for purchase volume."
+        },
+        {
+          "heading": "Underwriting complex income documents",
+          "body": "Here's what this actually changes when a file hits underwriting: underwriters must manually verify K-1 partner distributions or flight-hour bonuses instead of relying on standard paystubs and automated engines."
+        },
+        {
+          "heading": "Risk management on non-agency paper",
+          "body": "Because these niche products remain portfolio or proprietary loans, lenders retain credit risk and require strict DTI (debt-to-income ratio) guardrails despite zero down."
+        }
+      ],
+      "my_take_heading": "Niche products win back high-margin volume",
+      "my_take": "Zero-down loans for high earners prove that credit availability isn't dead—it's just shifting to specialized niches where lenders can price for complex underwriting.",
+      "action_lo": "Map your local law firms and regional flight hubs to position yourself as the specialized lender.",
+      "action_realtor": "Target associate attorneys and senior pilots with zero-down marketing campaigns to unlock hidden buyer demand.",
+      "cta_question": "Are non-agency professional loans worth the operational drag of manual underwriting?"
+    },
+    {
+      "slug": "non-qm-year-end-pricing-specials",
+      "title": "Lenders Offer Year-End Pricing Specials on Non-QM Loans",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/year-end-non-qm-pricing-specials-brokers-should-know-about",
+      "cover_text": "Wholesale lenders cut rates on Non-QM loans",
+      "caption": "Wholesale lenders are aggressively competing for year-end volume by cutting pricing on Non-QM (Non-Qualified Mortgage, loans that don't meet standard agency criteria) products by up to 40 basis points through December 31. This creates a temporary window to convert self-employed borrowers and real estate investors. However, operational speed is the real test. Bank-statement loans and DSCR (Debt Service Coverage Ratio, a metric comparing property rental income to mortgage debt) files demand heavy documentation review. If your file hits underwriting without clean income calculations, that promotional rate benefit will vanish at deadline. Originators need tight processing to capture these pricing discounts before year-end.\n\nSource : https://tinyurl.com/297j3c54\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #realestateinvesting #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
+        "#realestateinvesting",
+        "#loanofficer"
       ],
-      "hook_tag": "Wholesale Price Wars",
-      "hook": "El debut de Rocket en el S&P 500 desatará una gran guerra de precios mayoristas.",
-      "what_happened_heading": "Rocket entra al S&P 500 mientras expande su mayorista",
-      "what_happened": "Rocket Companies se incorpora al índice S&P 500 el viernes 4 de diciembre, sustituyendo a Bio‑Techne Corp. Tras el anuncio, Rocket Pro declaró que competirá agresivamente en precios mayoristas y tecnología en 2027.",
+      "hook_tag": "Non-QM Strategy",
+      "hook": "Year-end Non-QM discounts are creating temporary margin opportunities for brokers.",
+      "what_happened_heading": "Wholesale channels offer price cuts on non-conforming loans",
+      "what_happened": "Wholesale mortgage lenders are offering pricing discounts ranging from 15 to 40 basis points on eligible Non-QM loans through December 31. The promotional cuts target self-employed borrowers and investors who do not fit standard agency guidelines.",
       "breakdown": [
         {
-          "heading": "El capital institucional presiona los márgenes mayoristas",
-          "body": "Entrar al S&P 500 le da a Rocket acceso a enormes fondos pasivos, permitiéndole sacrificar ganancias por venta a corto plazo para ganar cuota de mercado entre corredores mayoristas."
+          "heading": "Year-end volume push drives discounts",
+          "body": "Non-QM lenders are cutting pricing margins to hit annual balance sheet and investor delivery targets before the calendar turns."
         },
         {
-          "heading": "La eficiencia del asesor se vuelve el arma principal",
-          "body": "Esto cambia lo que ocurre al llegar a asesoría: los presupuestos tecnológicos institucionales reducen el tiempo de los sistemas automatizados de suscripción (AUS) a minutos, apretando a los boutique en sus tiempos de respuesta."
+          "heading": "Targeting self-employed and investor files",
+          "body": "The pricing incentives target bank statement loans and DSCR (debt service coverage ratio) products, giving non-traditional borrowers a temporary pricing break."
         },
         {
-          "heading": "Los corredores independientes ganan gran palanca a corto plazo",
-          "body": "Los corredores mayoristas obtienen mejores precios, pero los prestadores locales con márgenes estrechos sentirán presión para igualar las agresivas hojas de tasas de Rocket."
+          "heading": "Underwriting realities under short deadlines",
+          "body": "Here's what this actually changes when a file hits underwriting: alternative documentation requires rigorous verification, so rushing a complex bank-statement file before year-end risks major closing delays."
         },
         {
-          "heading": "La integración tecnológica reemplaza relaciones tradicionales",
-          "body": "La inversión de Rocket en tecnología para corredores indica un paso de la venta basada en relaciones a plataformas automáticas de envío y motores de precios instantáneos."
+          "heading": "Secondary market demand remains resilient",
+          "body": "Strong investor appetite for non-conforming paper allows wholesale lenders to absorb temporary price concessions without sacrificing credit performance standards."
         }
       ],
-      "my_take_heading": "Precios agresivos atrapan cuota de mercado",
-      "my_take": "Bajar precios mayoristas genera volumen a corto plazo, pero no asegura lealtad cuando los tiempos de suscripción se alargan en picos de demanda.",
-      "action_lo": "Revisa hoy tu lista de prestadores mayoristas y asegura niveles competitivos antes de que la compresión de márgenes apriete a los más pequeños.",
-      "action_realtor": "Alíate con originadores que usen varios canales mayoristas para que tus compradores siempre obtengan la mejor tasa, sin importar los cambios del mercado.",
-      "cta_question": "¿Forzará el empuje mayorista de Rocket a los pequeños prestadores fuera del canal de corredores en 2027?"
+      "my_take_heading": "Margin cuts expose the speed bottleneck",
+      "my_take": "A 40-basis-point pricing discount means nothing if your processing team cannot clear alternative documentation before the December 31 promotional deadline expires.",
+      "action_lo": "Review past turned-down bank-statement leads to see if year-end pricing makes those deals work today.",
+      "action_realtor": "Re-engage self-employed clients who paused their search due to higher non-conforming financing costs.",
+      "cta_question": "Will temporary Non-QM rate cuts trigger lasting price competition among wholesale lenders in 2027?"
     },
     {
-      "slug": "sellers-outnumber-buyers-half-million",
-      "title": "Vendedores Superan a los Compradores en Medio Millón mientras Caen Ventas Pendientes",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/138038/redfin-sellers-outnumber-buyers-december-2026",
-      "cover_text": "500,000 vendedores extra cambian el mercado",
-      "caption": "Ahora hay más de 500,000 vendedores más que compradores y las ventas pendientes cayeron casi un 15 %. Este desequilibrio crea la mayor ventaja para compradores que hemos visto en años. Los compradores ya obtienen cláusulas de tasación, reparaciones pagadas por el vendedor y reducciones temporales de tasa. Sin embargo, para oficiales de crédito y agentes inmobiliarios, valorar propiedades se vuelve más difícil mientras los precios bajan cuatro semanas seguidas. Los asesores revisan con detalle las ventas comparables en descenso para proteger el valor del colateral. Así pueden los originadores y agentes adaptar sus estrategias de precios y ganar en este mercado cambiante.\n\nFuente : https://tinyurl.com/25a2fup4\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #homebuying #realestateagent",
+      "slug": "realcomp-pre-market-listing-network",
+      "title": "Realcomp Launches Pre-Market Listing Network for MLS Subscribers",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/realcomp-pre-market-listing-network/",
+      "cover_text": "MLS launches pre-market network to test seller demand",
+      "caption": "Realcomp's new pre-market listing category highlights a major shift in how realtors test inventory and manage DOM (days on market, the count of how long a home is listed publicly). By sharing upcoming listings within a subscriber-only network, agents can test seller pricing without creating public price drop histories. But for loan officers and realtors, pre-market deals require extreme operational speed. When a seller moves fast on a pre-market offer, there is no time for pre-qualification letters. Buyers must have a fully underwritten pre-approval where an underwriter has already cleared income and assets. Originators who partner closely with agents on pre-market inventory will win deals before they ever reach public portals.\n\nSource : https://tinyurl.com/26o8txny\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #firsttimehomebuyer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#housingmarket",
-        "#homebuying",
-        "#realestateagent"
+        "#realestateagent",
+        "#firsttimehomebuyer"
       ],
-      "hook_tag": "Housing Supply Shift",
-      "hook": "Medio millón de vendedores extra brinda una ventaja sin precedentes a los compradores.",
-      "what_happened_heading": "El inventario se dispara mientras las ventas pendientes caen bruscamente",
-      "what_happened": "Redfin informa que los vendedores superan a los compradores en más de 500,000 y que las ventas pendientes bajaron 14.7 %. Los precios de venta también descendieron cuatro semanas consecutivas, con una mediana de $384,613.",
+      "hook_tag": "MLS Strategy",
+      "hook": "Pre-market listing networks are changing how purchase pipelines get built.",
+      "what_happened_heading": "Realcomp adds private inventory category for subscriber agents",
+      "what_happened": "MLS provider Realcomp introduced a pre-market listing category allowing subscriber agents to share inventory internally before going public. The platform lets realtors test listing demand without accumulating days on market or public price history.",
       "breakdown": [
         {
-          "heading": "El exceso de vendedores da verdadera palanca de negociación a los compradores",
-          "body": "El inventario se acumula rápido mientras la demanda sigue baja, obligando a los agentes a aceptar concesiones y rebajas de precio."
+          "heading": "Controlling DOM impact for sellers",
+          "body": "Testing inventory in a pre-market network prevents properties from accumulating high DOM (days on market) counts while sellers evaluate pricing and interest."
         },
         {
-          "heading": "Los asesores enfrentan mayor presión a la baja en tasaciones",
-          "body": "Al llegar a asesoría, los comparables en descenso hacen que los asesores revisen las valoraciones con mucho más rigor para evitar sobre‑apalancamiento."
+          "heading": "Keeping inventory inside the agent network",
+          "body": "Private listing categories give local brokers exclusive access to incoming inventory before public portals scrape and distribute the data."
         },
         {
-          "heading": "La estrategia de bloqueo de tasa pesa más que el precio de lista",
-          "body": "Los compradores usan reducciones temporales de tasa pagadas por vendedores desesperados en vez de pedir pequeños descuentos al precio de compra."
+          "heading": "Underwriting speed on off-market deals",
+          "body": "Here's what this actually changes when a file hits underwriting: fast pre-market purchase agreements require fully pre-approved borrowers, as tight closing timelines leave zero room for conditional approval delays."
         },
         {
-          "heading": "Los días en mercado alargan los plazos de cierre habituales",
-          "body": "Casas que permanecen más tiempo dan a los compradores espacio para incluir cláusulas completas de tasación e inspección sin temer ser superados."
+          "heading": "Shifting purchase pipeline dynamics",
+          "body": "Off-market transactions alter local comparable sales data, requiring originators and appraisers to closely track non-public sales velocity."
         }
       ],
-      "my_take_heading": "Acumulación de inventario rebalancea la palanca sin desplomar valores",
-      "my_take": "Un exceso de medio millón de vendedores no indica colapso; es el regreso esperado de contingencias y concesiones para compradores.",
-      "action_lo": "Enseña a los agentes cómo funcionan las reducciones de tasa pagadas por el vendedor para mover listados estancados sin recortar precios.",
-      "action_realtor": "Deja de fijar precios según comparables de verano y sugiere a los vendedores ofrecer créditos de cierre desde el inicio para atraer compradores.",
-      "cta_question": "¿Están tus clientes listadores listos para ofrecer reducciones de tasa o siguen esperando precios máximos?"
-    },
-    {
-      "slug": "financial-advisers-target-heloc-launch",
-      "title": "HighTechLending Apunta a Asesores Financieros con EquitySelect HELOC",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/hightechlending-equityselect-for-advisors-heloc-launch/",
-      "cover_text": "Prestamistas buscan asesores financieros para HELOCs",
-      "caption": "Los prestamistas hipotecarios están accediendo a billones de dólares en patrimonio de vivienda al asociarse directamente con asesores financieros. El nuevo EquitySelect HELOC de HighTechLending está pensado para que los planificadores patrimoniales integren el equity de la casa en estrategias de retiro y liquidez. Es un giro importante lejos de depender solo de referidos de agentes inmobiliarios. Los originadores que hablen el lenguaje de la planificación financiera —eficiencia fiscal, asignación de activos— abrirán un flujo constante de clientes de alto patrimonio. Esto es lo que ejecutivos y oficiales de crédito deben hacer hoy para capturar este canal de referidos de alto margen.\n\nFuente : https://tinyurl.com/23vg6eun\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #realestateinvesting",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#realestateinvesting"
-      ],
-      "hook_tag": "Equity Retirement Strategy",
-      "hook": "Los originadores hipotecarios están dejando de depender de agentes para asociarse con gestores de patrimonio.",
-      "what_happened_heading": "HighTechLending lanza HELOC dirigido a asesores financieros",
-      "what_happened": "HighTechLending lanzó EquitySelect, una nueva línea de crédito con garantía hipotecaria (HELOC) diseñada específicamente para asesores financieros. El programa ayuda a los planificadores patrimoniales a integrar el equity de la vivienda en estrategias de retiro y liquidez de sus clientes.",
-      "breakdown": [
-        {
-          "heading": "Los planificadores financieros se vuelven la principal fuente de referidos",
-          "body": "Los gestores de patrimonio manejan billones en equity sin usar, lo que los convierte en socios ideales para originadores que buscan soluciones de liquidez para clientes de alto patrimonio."
-        },
-        {
-          "heading": "Los ratios de deuda en asesoría requieren reglas precisas de verificación de ingresos",
-          "body": "Al llegar a asesoría, los cálculos de agotamiento de activos y reglas de extracción del HELOC exigen verificar estrictamente ingresos de jubilación no gravables y calendarios de distribución."
-        },
-        {
-          "heading": "Los productos HELOC protegen carteras de retiro de liquidaciones forzadas",
-          "body": "Usar el equity de la casa en caídas del mercado evita que los jubilados vendan acciones con pérdida para cubrir gastos mayores."
-        },
-        {
-          "heading": "Los originadores deben dominar la jerga de planificación financiera",
-          "body": "Los oficiales que hablen de asignación de activos y eficiencia fiscal ganarán referidos de alto valor frente a los que solo revisan tasas."
-        }
-      ],
-      "my_take_heading": "Gestión patrimonial, nuevo canal de referidos de alto margen",
-      "my_take": "El verdadero dinero en originación está pasando de refinanciamientos rápidos a la integración completa del equity de la vivienda con asesores de patrimonio.",
-      "action_lo": "Contacta a tres planificadores financieros certificados (CFP) locales y presenta el equity de la casa como buffer tributario de retiro.",
-      "action_realtor": "Conecta con gestores de patrimonio para ofrecer evaluaciones conjuntas de equity a propietarios senior que consideren downsizing o reestructuración de activos.",
-      "cta_question": "¿Tu equipo de préstamos ya tiene alianzas formales de referidos con gestores de patrimonio?"
-    },
-    {
-      "slug": "net-migration-drop-housing-impact",
-      "title": "Caída de Migración Neta Amenaza Mano de Obra y Demanda de Compradores",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/immigration-housing-triple-threat/",
-      "cover_text": "Descenso migratorio arriesga shock de oferta habitacional",
-      "caption": "Se proyecta que la migración neta disminuya entre 340,000 y 890,000 personas, lo que podría generar la primera contracción poblacional de EE. UU. desde 1790. Mientras la mayoría de los titulares hablan de menor demanda de compradores, la amenaza inmediata está en la mano de obra de la construcción residencial. Menos trabajadores entrantes prolongan los plazos de obra, generan escasez y elevan los costos de proyectos de vivienda nueva. Para ejecutivos hipotecarios y agentes inmobiliarios, los cambios demográficos regionales importarán más que los promedios nacionales en 2027. Esto es lo que debes saber para manejar los nuevos tiempos de construcción y la demanda local.\n\nFuente : https://tinyurl.com/2bedsg9w\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #homebuying #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#homebuying",
-        "#realestateagent"
-      ],
-      "hook_tag": "Population Housing Impact",
-      "hook": "Una caída de migración neta amenaza tanto la construcción como la demanda de compradores.",
-      "what_happened_heading": "Brookings y AEI proyectan migración neta negativa para 2025",
-      "what_happened": "Brookings y AEI estiman que la migración neta en 2025 será negativa entre 340,000 y 890,000 personas, lo que podría producir la primera disminución poblacional de EE. UU. desde 1790 y amenazar la mano de obra de construcción y la demanda futura de vivienda.",
-      "breakdown": [
-        {
-          "heading": "Escasez de mano de obra eleva costos de construcción de viviendas",
-          "body": "Menos trabajadores entrantes en construcción residencial alarga los plazos y encarece la mano de obra para nuevos inventarios."
-        },
-        {
-          "heading": "Los asesores revisan más estrictamente el flujo de caja de desarrolladores",
-          "body": "Al llegar a asesoría, los prestamistas de construcción examinarán con mayor rigor los ratios de cobertura de servicio de deuda ante retrasos laborales."
-        },
-        {
-          "heading": "La demanda de alquileres y viviendas de entrada retrocede regionalmente",
-          "body": "El menor crecimiento poblacional reduce la formación de hogares, frenando la demanda de viviendas starter y unidades multifamiliares de alquiler."
-        },
-        {
-          "heading": "Tendencias demográficas locales dictan estabilidad más que promedios nacionales",
-          "body": "Los mercados que dependen de migración neta verán picos de inventario locales, mientras áreas de alto costo sufrirán caídas de demanda más rápidas."
-        }
-      ],
-      "my_take_heading": "Escasez laboral afecta inventario más que la demanda de compradores",
-      "my_take": "El mayor riesgo de la migración neta negativa no es menos compradores, sino la falta de mano de obra para construir viviendas asequibles.",
-      "action_lo": "Analiza los pipelines de tus clientes constructores para asegurar que el financiamiento incluya posibles retrasos y sobrecostos laborales.",
-      "action_realtor": "Enfoca tu marketing en compradores que buscan mudarse a una vivienda mayor o downsizing, en vez de depender solo en la formación de hogares de nivel inicial.",
-      "cta_question": "¿Cómo se está preparando tu equipo para retrasos de construcción y cambios demográficos regionales en 2027?"
+      "my_take_heading": "Pre-market networks reward pre-approved buyers",
+      "my_take": "Off-market networks aren't about hiding listings—they are about filtering for serious, fully underwritten buyers who can close without finance contingency friction.",
+      "action_lo": "Issue fully underwritten pre-approvals for key agent partners targeting pre-market inventory.",
+      "action_realtor": "Use pre-market networks to test seller pricing strategy without risking public market stigma.",
+      "cta_question": "Do pre-market MLS categories help stabilize pricing or do they reduce overall market transparency?"
     }
   ]
 }
