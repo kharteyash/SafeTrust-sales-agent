@@ -168,5 +168,175 @@
       "action_realtor": "Partner with originators who use soft-pull pre-qualifications to protect client credit profiles and budgets.",
       "cta_question": "Should secondary market investors mandate immediate adoption of modern credit scoring models?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "home-equity-borrower-liquidity",
+      "title": "El patrimonio en casa no cubre la próxima cuota",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+      "cover_text": "El patrimonio en papel no cubre hipotecas mensuales",
+      "caption": "El patrimonio en papel parece bueno hasta que la liquidez se agota. En el entorno de tasas altas, los prestamistas evalúan la liquidez del prestatario junto al valor del inmueble. Tener cientos de miles en equidad no ayuda si no hay efectivo disponible cuando los ingresos fluctúan. Cuando el expediente llega al underwriting, la buena colateral protege al inversor después de un incumplimiento, pero las reservas líquidas evitan que ocurra el incumplimiento. Los originadores deben enfocarse en la liquidez real después del cierre, no en maximizar pagos iniciales o límites de retiro. ¿Tus overlays de underwriting garantizan suficientes reservas líquidas post-cierre?\n\nFuente : https://tinyurl.com/246zlskq\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Liquidez del prestatario",
+      "hook": "El patrimonio en papel parece bueno hasta que la liquidez se agota",
+      "what_happened_heading": "Los prestamistas miran más allá de la equidad",
+      "what_happened": "Los prestamistas y servicers están cambiando su enfoque hacia la liquidez del prestatario junto con la valoración tradicional de colateral en este entorno de altas tasas. La equidad sola ya no oculta reservas de efectivo débiles cuando vencen las cuotas mensuales.",
+      "breakdown": [
+        {
+          "heading": "El patrimonio en papel crea falsa seguridad",
+          "body": "Los prestatarios pueden tener gran equidad en papel, pero esa equidad no cubre las obligaciones mensuales cuando surgen gastos de emergencia."
+        },
+        {
+          "heading": "La visión del asesor sobre el efectivo",
+          "body": "Cuando el expediente llega al underwriting, los sistemas automáticos aprueban nada si la verificación de activos revela cero reservas líquidas post-cierre."
+        },
+        {
+          "heading": "Los servicers enfrentan riesgo de incumplimiento",
+          "body": "Los servicers aprenden que los propietarios sin liquidez incumplen a mayores tasas, sin importar su ratio préstamo-valor."
+        },
+        {
+          "heading": "El flujo de efectivo vence al patrimonio neto",
+          "body": "Evaluar la relación deuda-ingreso (DTI) requiere verificar la liquidez real, no solo la apreciación del inmueble."
+        }
+      ],
+      "my_take_heading": "La equidad es colateral, la liquidez es supervivencia",
+      "my_take": "La equidad protege al banco después de la ejecución, pero la liquidez es lo único que mantiene al prestatario fuera de ella.",
+      "action_lo": "Estructura refinanciamientos de retiro de efectivo para preservar reservas líquidas post-cierre en lugar de maximizar el desembolso.",
+      "action_realtor": "Conseja a los compradores a mantener intactas las reservas líquidas en vez de drenar cada dólar en pagos iniciales.",
+      "cta_question": "¿Tus overlays de underwriting están ajustando la liquidez post-cierre del prestatario en este mercado?"
+    },
+    {
+      "slug": "rising-credit-costs-fico",
+      "title": "Los costos de crédito aumentan para los prestamistas mientras los inversores se aferran al FICO clásico",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+      "cover_text": "Los costos de crédito alcanzan $300 por préstamo cerrado",
+      "caption": "Los costos de los informes de crédito están erosionando la rentabilidad de los prestamistas a un ritmo insostenible. Ahora gastan más de $300 por préstamo cerrado en informes durante una caída en las ventas de viviendas. El problema subyacente es que los inversores del mercado secundario siguen exigiendo puntajes FICO clásicos en lugar de modelos de crédito más nuevos. Cuando el expediente llega al underwriting, los estándares de crédito permanecen en el modelo legado, mientras los prestamistas absorben la inflación de tarifas en expedientes no cerrados. Los márgenes operativos se comprimen entre la caída de volumen y el aumento de costos de proveedores. Los oficiales de préstamo deben optimizar la preselección del prestatario para evitar cargos innecesarios. ¿Cómo gestiona tu equipo los gastos de extracción de crédito?\n\nFuente : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #mortgagerates",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#mortgagerates"
+      ],
+      "hook_tag": "Márgenes de prestamistas",
+      "hook": "Los crecientes costos de extracción de crédito están drenando los márgenes de los prestamistas",
+      "what_happened_heading": "Los gastos de informes de crédito se disparan para los prestamistas",
+      "what_happened": "Los prestamistas ahora citan costos superiores a $300 por préstamo cerrado para informes de crédito mientras las ventas de viviendas caen. Los inversores continúan requiriendo puntajes FICO clásicos en lugar de adoptar modelos de puntuación más nuevos.",
+      "breakdown": [
+        {
+          "heading": "Los expedientes no cerrados multiplican los costos de crédito",
+          "body": "Al pagar por extracciones de crédito en solicitudes no cerradas, las bajas tasas de conversión multiplican el gasto total por préstamo cerrado."
+        },
+        {
+          "heading": "Las reglas de los inversores bloquean modelos nuevos",
+          "body": "Los inversores del mercado secundario siguen exigiendo FICO clásico, impidiendo que los prestamistas usen alternativas de puntuación más modernas que podrían costar menos."
+        },
+        {
+          "heading": "La perspectiva del asesor sobre el crédito",
+          "body": "Cuando el expediente llega al underwriting, los asesores deben validar estrictamente los criterios FICO clásico mientras la gerencia absorbe los crecientes gastos pre-underwriting."
+        },
+        {
+          "heading": "La compresión de márgenes alcanza punto de inflexión",
+          "body": "Las tarifas fijas de informes de crédito de $300 por préstamo cerrado erosionan directamente los márgenes de ganancia por venta."
+        }
+      ],
+      "my_take_heading": "Los modelos de crédito legados gravan a los originadores",
+      "my_take": "La industria paga precios modernos por estándares de puntuación de crédito establecidos hace décadas.",
+      "action_lo": "Screena los perfiles de crédito de los solicitantes antes usando extracciones suaves antes de solicitar informes completos.",
+      "action_realtor": "Asegura que las preaprobaciones de los compradores estén totalmente verificadas para que las extracciones de crédito se traduzcan en transacciones cerradas.",
+      "cta_question": "¿Cómo gestiona tu pipeline el aumento de costos de extracción de crédito pre-cierre?"
+    },
+    {
+      "slug": "opportunity-zone-tax-rules-2027",
+      "title": "Los cambios en las reglas de impuestos de la Zona de Oportunidad en 2027",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "cover_text": "Las reglas de la Zona de Oportunidad cambian en 2027",
+      "caption": "Las reglas de la Zona de Oportunidad están programadas para una reforma importante el 1 de enero de 2027. Los inversionistas inmobiliarios adinerados enfrentan un nuevo marco regulatorio que añade un aplazamiento de cinco años, mapas geográficos actualizados y un aumento mayor en la base para fondos rurales calificados. Cuando el expediente llega al underwriting, los acuerdos complejos de inversionistas requerirán verificación estricta de estructuras de entidades con ventajas fiscales bajo los límites geográficos actualizados. Los oficiales de préstamo y agentes que comprendan estos incentivos rurales pueden posicionarse como asesores indispensables para clientes de alto patrimonio antes de que las reglas entren en vigor. ¿Tu pipeline está listo para el cambio hacia acuerdos de inversión rural?\n\nFuente : https://tinyurl.com/27kwknh4\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateinvesting",
+        "#homebuying",
+        "#realestateagent"
+      ],
+      "hook_tag": "Estrategia fiscal",
+      "hook": "Los cambios de reglas fiscales en 2027 remodelarán el capital de los inversionistas",
+      "what_happened_heading": "Nuevas regulaciones fiscales apuntan a inversionistas de la Zona de Oportunidad",
+      "what_happened": "Las reglas fiscales de la Zona de Oportunidad cambian el 1 de enero de 2027, introduciendo un aplazamiento de cinco años y mapas actualizados. El nuevo marco también ofrece un aumento mayor en la base para fondos rurales calificados.",
+      "breakdown": [
+        {
+          "heading": "El aplazamiento de cinco años altera los plazos",
+          "body": "A partir de 2027, los inversionistas calificados obtienen un aplazamiento fiscal de cinco años, cambiando las estrategias de asignación de capital para los acuerdos inmobiliarios."
+        },
+        {
+          "heading": "Los fondos rurales obtienen mayores incentivos",
+          "body": "Las nuevas reglas presentan un aumento mayor en la base específicamente dirigido a fondos rurales de la Zona de Oportunidad calificados."
+        },
+        {
+          "heading": "La visión del asesor sobre los expedientes de inversionistas",
+          "body": "Cuando el expediente llega al underwriting, los asesores deben verificar el cumplimiento de la estructura fiscal bajo los nuevos mapas geográficos."
+        },
+        {
+          "heading": "Las actualizaciones de mapa redefinen áreas elegibles",
+          "body": "Un mapa recién dibujado cambia qué tramos censales califican para inversiones inmobiliarias con ventajas fiscales a partir de 2027."
+        }
+      ],
+      "my_take_heading": "Los mercados rurales ganan con el cambio fiscal",
+      "my_take": "La actualización de 2027 de la Zona de Oportunidad desplaza la ventaja de los inversionistas de la ciudad a los desarrollos rurales.",
+      "action_lo": "Construye estructuras de financiamiento especializadas adaptadas a los requisitos de fondos rurales de la Zona de Oportunidad antes de 2027.",
+      "action_realtor": "Mapea los límites locales de la Zona de Oportunidad rural para atraer a inversionistas inmobiliarios acreditados temprano.",
+      "cta_question": "¿Tus clientes inversionistas inmobiliarios están preparando las redefiniciones de mapa de la Zona de Oportunidad 2027?"
+    },
+    {
+      "slug": "classic-fico-mandate-lender-friction",
+      "title": "El mandato de FICO clásico atrapa las operaciones de los prestamistas",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+      "cover_text": "Las reglas de FICO de los inversores atrapan a los prestamistas hipotecarios",
+      "caption": "Los inversores del mercado secundario están atrapando a los prestamistas en modelos de puntuación de crédito obsoletos a un gran costo. Con los costos de informes de crédito superando los $300 por préstamo cerrado, los prestamistas sufren una pesada carga financiera durante una caída en las ventas de viviendas. Los inversores siguen requiriendo FICO clásico sobre modelos más nuevos y potencialmente más precisos. Cuando el expediente llega al underwriting, los archivos de préstamo se evalúan con sistemas de puntuación legados que no incorporan datos modernos, mientras los originadores pagan. La adopción de tecnología sin aprobación del mercado secundario crea fricción innecesaria en todo el pipeline. ¿Es hora de que los inversores exijan puntuaciones de crédito modernas?\n\nFuente : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Reforma de crédito",
+      "hook": "Los inversores siguen exigiendo FICO clásico mientras los costos de crédito aumentan",
+      "what_happened_heading": "El requisito de FICO clásico eleva los costos de los prestamistas",
+      "what_happened": "Los prestamistas hipotecarios enfrentan tarifas de informes de crédito superiores a $300 por préstamo cerrado mientras las ventas de viviendas se ralentizan. Los inversores continúan mandando puntajes FICO clásicos sobre modelos de puntuación más nuevos.",
+      "breakdown": [
+        {
+          "heading": "Los modelos de crédito legados aumentan el gasto",
+          "body": "El mandato de FICO clásico obliga a los prestamistas a comprar informes de crédito tri-merge legados incluso cuando los precios de los proveedores aumentan."
+        },
+        {
+          "heading": "La caída de ventas de viviendas magnifica los costos por préstamo",
+          "body": "La disminución del volumen de transacciones significa que los gastos totales de los proveedores se distribuyen entre menos préstamos cerrados."
+        },
+        {
+          "heading": "La lente del asesor sobre los modelos de puntuación",
+          "body": "Cuando el expediente llega al underwriting, los asesores permanecen bloqueados en las directrices de FICO clásico, sin poder considerar alternativas de puntuación modernas que rastreen datos de tendencia."
+        },
+        {
+          "heading": "El retraso del mercado secundario frena la adaptación",
+          "body": "La negativa de los inversores a aceptar modelos de puntuación modernos deja a los prestamistas pagando costos mayores sin obtener mejores herramientas de evaluación de riesgo."
+        }
+      ],
+      "my_take_heading": "La inercia del mercado secundario cuesta a los prestamistas diariamente",
+      "my_take": "Los prestamistas pagan precios premium por puntuaciones de crédito obsoletas porque los inversores secundarios se niegan a modernizarse.",
+      "action_lo": "Audita los flujos de extracción de crédito para eliminar duplicados y pedidos innecesarios de tri-merge.",
+      "action_realtor": "Asóciate con originadores que usen pre-calificaciones de extracción suave para proteger los perfiles de crédito y presupuestos de los clientes.",
+      "cta_question": "¿Los inversores del mercado secundario deben exigir la adopción inmediata de modelos de puntuación modernos?"
+    }
   ]
 }
