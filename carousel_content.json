@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "nvidia-stock-drama-mortgage-rates",
-      "title": "How Tech Stock Volatility Impacts Mortgage Rates",
+      "slug": "home-equity-borrower-liquidity",
+      "title": "Home Equity Won't Make the Next Mortgage Payment",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
-      "cover_text": "How tech volatility impacts mortgage rates",
-      "caption": "Daily mortgage rate movements are no longer tied solely to standard economic data releases. Recent market trends show bond yields moving in tandem with AI mega-cap stocks like Nvidia. When tech stocks face sell-offs, institutional capital frequently rotates into Treasury bonds (government debt securities), pushing yields down and giving mortgage rates brief windows of relief. From an underwriting perspective, these sudden shifts mean borrower DTI (how much of your income goes to debt) can change mid-application if rates swing before a lock is finalized. Loan officers who monitor equity volatility can proactively guide buyers on when to lock versus when to float. Real estate professionals must understand that high-volatility tech news days might actually present the best rate lock opportunities for active buyers.\n\nSource : https://tinyurl.com/2d6fsapq\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #mortgagebroker",
+      "source_url": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
+      "cover_text": "Paper equity will not pay monthly mortgages",
+      "caption": "Paper equity will not make next month's mortgage payment. In today's high-rate environment, lenders and servicers are evaluating borrower liquidity right alongside property collateral. Having hundreds of thousands in home equity means very little if a borrower has zero liquid cash reserves when income fluctuates. Here is what this actually changes when a file hits underwriting: strong collateral protects the investor after a default, but liquid cash reserves prevent the default from happening in the first place. Originators must focus on true post-closing liquidity rather than maxing out down payments or cash-out limits. Are your underwriting overlays holding enough post-closing liquid reserves?\n\nSource : https://tinyurl.com/246zlskq\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#housingmarket",
-        "#mortgagebroker"
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
       ],
-      "hook_tag": "Rate Movement Drivers",
-      "hook": "Tech stock volatility is directly influencing Treasury yields and borrowing costs.",
-      "what_happened_heading": "Stock market shifts alter bond yields",
-      "what_happened": "Recent reporting shows bond yields moving in tandem with major AI stocks like Nvidia. When tech equities experience volatility, investor capital shifts, directly affecting overall housing market dynamics.",
+      "hook_tag": "Borrower Liquidity",
+      "hook": "Paper equity looks great until liquidity runs out completely.",
+      "what_happened_heading": "Lenders look beyond house equity",
+      "what_happened": "Lenders and servicers are shifting focus toward borrower liquidity alongside traditional collateral valuation in this high-rate environment. Equity alone can no longer mask weak cash reserves when monthly payments come due.",
       "breakdown": [
         {
-          "heading": "Stock swings hit bond markets",
-          "body": "Tech stock sell-offs prompt investors to move capital into safer assets like 10-year Treasury bonds (government debt securities), driving yields down."
+          "heading": "Paper equity creates false comfort",
+          "body": "Borrowers may have substantial home equity on paper, but that equity cannot cover monthly mortgage obligations when emergency expenses strike."
         },
         {
-          "heading": "Bond yields govern mortgage pricing",
-          "body": "Mortgage interest rates closely track 10-year Treasury yields. As bond yields drop due to stock market drama, home loan pricing softens."
+          "heading": "The underwriter view on cash",
+          "body": "Here is what this actually changes when a file hits underwriting: automated underwriting system approvals mean nothing if asset verification reveals zero liquid post-closing reserves."
         },
         {
-          "heading": "Underwriting stability in choppy markets",
-          "body": "Here is what this actually changes when a file hits underwriting. Choppy bond markets create rate lock (locking a specific interest rate) volatility, making pre-approval debt ratio calculations fluctuate rapidly."
+          "heading": "Servicers face default risk",
+          "body": "Servicers are learning that illiquid homeowners default at higher rates, regardless of their loan-to-value ratio."
         },
         {
-          "heading": "Market correlations are shifting",
-          "body": "Housing analysts are tracking how non-traditional catalysts like AI stock swings are becoming primary indicators for daily mortgage rate movements."
+          "heading": "Cash flow beats net worth",
+          "body": "Evaluating debt-to-income (DTI, how much income goes to debt) requires verifying real liquidity, not just property appreciation."
         }
       ],
-      "my_take_heading": "Tech earnings are the new inflation reports",
-      "my_take": "Stop watching traditional housing metrics alone; tech equity swings are currently dictating daily bond market movements and borrowing capacity.",
-      "action_lo": "Monitor morning stock futures to anticipate daily rate lock pricing changes before lock desks open.",
-      "action_realtor": "Prepare clients with float-or-lock strategies when major tech earnings reports create stock market swings.",
-      "cta_question": "Are your loan officers tracking equity market volatility to time client rate locks effectively?"
+      "my_take_heading": "Equity is collateral, liquidity is survival",
+      "my_take": "Equity keeps the bank safe after foreclosure, but liquidity is the only thing that keeps the borrower out of it.",
+      "action_lo": "Structure cash-out refinances to preserve post-closing liquid reserves rather than maximizing cash payout.",
+      "action_realtor": "Advise buyers to keep liquid reserves intact instead of draining every dollar into down payments.",
+      "cta_question": "Are your underwriting overlays adjusting for borrower post-closing liquidity in this market?"
     },
     {
-      "slug": "three-percent-mortgage-rates-never-returning",
-      "title": "Why 3 Percent Mortgage Rates Are Gone Forever",
-      "source": "The Truth About Mortgage",
-      "source_url": "https://www.thetruthaboutmortgage.com/nar-chief-economist-thinks-mortgage-rates-are-topping-out-but-will-come-down-thanks-to-ai/",
-      "cover_text": "Why three percent rates are not returning",
-      "caption": "The hope for 3 percent mortgage rates is officially dead according to industry leaders. Chief economist Lawrence Yun noted that while mortgage rates are topping out, current borrowing costs are actually normal when viewed historically. He emphasized that 3 percent rates will not be seen again in our lifetime. From an underwriting perspective, this means debt ratio (percentage of monthly income going toward debt service) must be calculated on sustainable long-term income rather than temporary rate assumptions. Borrowers waiting on the sidelines for emergency-era pricing are missing current opportunities while building unrealistic expectations. Loan officers and realtors must educate buyers on navigating normal rate cycles to keep transactions moving forward cleanly.\n\nSource : https://tinyurl.com/2cpp53c9\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #homebuying #realestateagent",
+      "slug": "rising-credit-costs-fico",
+      "title": "Rising Credit Costs Hit Lenders as Investors Stick to Classic FICO",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+      "cover_text": "Credit costs hit $300 per closed loan",
+      "caption": "Credit report costs are eating into lender profitability at an unsustainable rate. Lenders now report spending over $300 per closed loan on credit reports during a period of falling home sales. The underlying problem is that secondary market investors still require Classic FICO scores rather than newer credit models. Here is what this actually changes when a file hits underwriting: credit standards remain locked in legacy scoring, while lenders absorb massive fee inflation on unclosed files. Operating margins are squeezed between declining sales volume and rising vendor costs. Loan officers must optimize upfront borrower screening to avoid racking up wasted credit report fees. How is your team managing credit pull expenses?\n\nSource : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #mortgagerates",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#mortgagerates"
+      ],
+      "hook_tag": "Lender Margins",
+      "hook": "Rising credit pull costs are draining lender profit margins.",
+      "what_happened_heading": "Credit report expenses skyrocket for lenders",
+      "what_happened": "Lenders now cite costs exceeding $300 per closed loan for credit reports amid falling home sales. Investors continue requiring Classic FICO scores instead of adopting newer credit scoring models.",
+      "breakdown": [
+        {
+          "heading": "Unclosed files multiply credit costs",
+          "body": "Because lenders pay for credit pulls on unclosed applications, lower conversion rates multiply the total credit expense per closed loan."
+        },
+        {
+          "heading": "Investor rules block newer models",
+          "body": "Secondary market investors still require Classic FICO, preventing lenders from utilizing newer credit scoring alternatives that might cost less."
+        },
+        {
+          "heading": "The underwriter perspective on credit",
+          "body": "Here is what this actually changes when a file hits underwriting: underwriters must strictly validate Classic FICO criteria while management absorbs ballooning pre-underwriting credit expenses."
+        },
+        {
+          "heading": "Margin compression reaches tipping point",
+          "body": "Fixed credit report fees hitting $300 per closed loan directly erode lender gain-on-sale (profit earned when selling loans) margins."
+        }
+      ],
+      "my_take_heading": "Legacy credit models tax loan originators",
+      "my_take": "The industry is paying modern tech prices for credit scoring standards established decades ago.",
+      "action_lo": "Screen applicant credit profiles earlier using soft credit pulls before ordering full tri-merge reports.",
+      "action_realtor": "Ensure buyer pre-approvals are fully vetted so credit pulls translate into closed transactions.",
+      "cta_question": "How is your pipeline managing the rising cost of pre-closing credit pulls?"
+    },
+    {
+      "slug": "opportunity-zone-tax-rules-2027",
+      "title": "Opportunity Zone Tax Rules Change in 2027",
+      "source": "CNBC",
+      "source_url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
+      "cover_text": "Opportunity Zone rules shift in 2027",
+      "caption": "Opportunity Zone rules are set for a major overhaul on January 1, 2027. Wealthy real estate investors face a new regulatory framework that adds a five-year deferral, updated geographic maps, and a larger basis increase for qualifying rural funds. Here is what this actually changes when a file hits underwriting: complex investor deals will require strict verification of tax-advantaged entity structures under updated geographic boundaries. Loan officers and realtors who understand these rural incentives can position themselves as indispensable advisors to high-net-worth clients before the rules take effect. Is your pipeline ready for the shift toward rural investment deals?\n\nSource : https://tinyurl.com/27kwknh4\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateinvesting",
         "#homebuying",
         "#realestateagent"
       ],
-      "hook_tag": "Economic Rate Forecast",
-      "hook": "Expecting emergency pandemic rates to return is crippling your buyer pipeline.",
-      "what_happened_heading": "Mortgage rates reach historical normalization",
-      "what_happened": "Chief economist Lawrence Yun stated that mortgage rates have likely topped out at current levels. However, he warned that 3 percent rates will not return in our lifetime.",
+      "hook_tag": "Tax Strategy",
+      "hook": "Tax rule changes in 2027 will reshape investor capital.",
+      "what_happened_heading": "New tax regulations target Opportunity Zone investors",
+      "what_happened": "Opportunity Zone tax rules change on January 1, 2027, introducing a five-year deferral period and updated maps. The new framework also provides a larger basis increase for qualifying rural funds.",
       "breakdown": [
         {
-          "heading": "Current rates represent historical norms",
-          "body": "Current interest rates reflect typical historical levels rather than an anomaly. Waiting for pandemic-era lows is anchored in unrealistic market expectations."
+          "heading": "Five year deferral alters timelines",
+          "body": "Starting in 2027, qualifying investors receive a five-year tax deferral, changing capital allocation strategies for real estate deals."
         },
         {
-          "heading": "Peak rate ceiling reached",
-          "body": "Economists believe mortgage rates have reached their cycle peak. Future movement is expected to stabilize lower without hitting emergency historical bottoms."
+          "heading": "Rural funds gain bigger incentives",
+          "body": "The updated rules feature a larger basis increase specifically targeted at qualifying rural Opportunity Zone funds."
         },
         {
-          "heading": "Underwriting reality on buyer qualification",
-          "body": "Here is what this actually changes when a file hits underwriting. Underwriters evaluate debt ratio (percentage of income paying debt) against current rates, meaning buyers must qualify on realistic income."
+          "heading": "The underwriter view on investor files",
+          "body": "Here is what this actually changes when a file hits underwriting: underwriters analyzing investor cash flows must verify tax structure compliance under the newly designated geographic maps."
         },
         {
-          "heading": "Refinance expectations need adjustment",
-          "body": "Buyers counting on massive future rate reductions to salvage overleveraged purchases face severe financial risk if rates remain around normal baselines."
+          "heading": "Map updates redefine eligible areas",
+          "body": "A newly drawn map changes which census tracts qualify for tax-advantaged real estate investments starting in 2027."
         }
       ],
-      "my_take_heading": "Normal rates demand realistic buying strategies",
-      "my_take": "Waiting for 3 percent rates is not a strategy; it is a pipeline killer that keeps qualified buyers on the sidelines.",
-      "action_lo": "Educate pipeline clients on historical rate averages to reset expectations around long-term borrowing costs.",
-      "action_realtor": "Reframe property discussions around monthly affordability today rather than speculative future refinancing options.",
-      "cta_question": "How is your team retraining agents to sell homes in a stabilized 6 to 7 percent rate environment?"
+      "my_take_heading": "Rural markets win in tax shift",
+      "my_take": "The 2027 Opportunity Zone update pivots investor advantage from urban infill to rural development.",
+      "action_lo": "Build specialized financing structures tailored to rural Opportunity Zone fund requirements ahead of 2027.",
+      "action_realtor": "Map out local rural Opportunity Zone boundaries to target accredited real estate investors early.",
+      "cta_question": "Are your real estate investor clients preparing for the 2027 Opportunity Zone map redfinitions?"
     },
     {
-      "slug": "how-ai-could-lower-mortgage-rates",
-      "title": "How Artificial Intelligence Could Lower Mortgage Rates",
-      "source": "The Truth About Mortgage",
-      "source_url": "https://www.thetruthaboutmortgage.com/nar-chief-economist-thinks-mortgage-rates-are-topping-out-but-will-come-down-thanks-to-ai/",
-      "cover_text": "How AI could lower future mortgage rates",
-      "caption": "Economic forecasts are highlighting an unexpected catalyst for lower borrowing costs: artificial intelligence. Chief economist Lawrence Yun projects that mortgage rates will come down over time thanks to AI-driven productivity gains that dampen inflation (the rate at which goods and services increase in price). Lower inflation historically leads to reduced Treasury yields, which directly lowers home loan rates. In the underwriting department, AI adoption is already streamlining manual verification, helping files reach clear-to-close (final underwriter approval) much faster. While tech productivity will not bring back 3 percent rates, it provides a realistic structural foundation for lower rates. Mortgage executives should prepare their originations and operations teams to capture market share as technology reshapes productivity.\n\nSource : https://tinyurl.com/2cpp53c9\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #loanofficer",
+      "slug": "classic-fico-mandate-lender-friction",
+      "title": "Classic FICO Mandate Traps Lender Operations",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
+      "cover_text": "Investor FICO rules trap mortgage lenders",
+      "caption": "Secondary market investors are locking lenders into outdated credit scoring models at immense cost. With credit report costs topping $300 per closed loan, lenders are taking a heavy financial hit during a period of falling home sales. Investors still require Classic FICO over newer, potentially more accurate models. Here is what this actually changes when a file hits underwriting: loan files are evaluated on legacy scoring systems that do not incorporate modern trended data, while originators foot the bill. Tech adoption without secondary market approval creates unnecessary fee friction across every pipeline. Is it time for investors to mandate modern credit scores?\n\nSource : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates",
         "#mortgagebroker",
-        "#loanofficer"
+        "#loanofficer",
+        "#housingmarket"
       ],
-      "hook_tag": "Technology Economic Impact",
-      "hook": "AI productivity gains may be the unexpected key to lower borrowing costs.",
-      "what_happened_heading": "Artificial intelligence impacts economic rate projections",
-      "what_happened": "Chief economist Lawrence Yun projected that mortgage rates will eventually come down due to AI. Technological productivity gains are expected to help lower broader economic inflation pressures over time.",
+      "hook_tag": "Credit Reform",
+      "hook": "Investors still demand Classic FICO while credit costs surge.",
+      "what_happened_heading": "Classic FICO requirement drives up lender costs",
+      "what_happened": "Mortgage lenders face credit report fees topping $300 per closed loan as home sales slow down. Investors continue to mandate Classic FICO scores over newer credit scoring models.",
       "breakdown": [
         {
-          "heading": "Productivity suppresses structural inflation",
-          "body": "Artificial intelligence boosts business output and labor efficiency across sectors, helping curb systemic inflation (the rate at which purchasing power falls)."
+          "heading": "Legacy credit models drive expense",
+          "body": "Mandating Classic FICO forces lenders to purchase legacy tri-merge credit reports even as vendor prices rise significantly."
         },
         {
-          "heading": "Lower inflation drives yield compression",
-          "body": "As technology drives inflation down, 10-year Treasury yields adjust lower, creating natural downward pressure on mortgage interest rates."
+          "heading": "Home sales drop magnifies per-loan costs",
+          "body": "Falling transaction volume means total credit vendor expenses are spread across fewer closed loan files."
         },
         {
-          "heading": "Underwriting automation speeds processing",
-          "body": "Here is what this actually changes when a file hits underwriting. AI processing tools reduce turnaround times, allowing underwriters to issue clear-to-close (final approval) faster."
+          "heading": "The underwriter lens on scoring models",
+          "body": "Here is what this actually changes when a file hits underwriting: underwriters remain locked into Classic FICO guidelines, unable to consider modern scoring alternatives that track trended data."
         },
         {
-          "heading": "Long-term rate relief trajectory",
-          "body": "While AI will not trigger dramatic sudden drops, sustained technological efficiency provides a structural pathway toward lower long-term rates."
+          "heading": "Secondary market delays market adaptation",
+          "body": "Investor refusal to accept modern scoring models leaves lenders paying higher costs without gaining better risk assessment tools."
         }
       ],
-      "my_take_heading": "Technology is a long-term economic rate stabilizer",
-      "my_take": "AI is not just a loan processing tool; it is becoming a fundamental macroeconomic force suppressing inflation and borrowing costs.",
-      "action_lo": "Implement automated workflow tools today to lower operational costs ahead of technology-driven rate shifts.",
-      "action_realtor": "Share long-term economic outlooks with investor clients looking for structural rate stabilization trends.",
-      "cta_question": "Is your brokerage leveraging AI to reduce operational overhead while waiting for structural rate drops?"
-    },
-    {
-      "slug": "bond-yields-and-housing-market-shifts",
-      "title": "Why Bond Yields Are Steering Housing Markets",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
-      "cover_text": "Why bond yields steer current housing markets",
-      "caption": "The correlation between bond yields and housing market activity has never been more direct. As bond yields move in tandem with major stock market shifts, home loan pricing reacts in real time. For borrowers navigating tight qualification boundaries, even small yield moves can alter DTI (how much of your income goes to monthly debt payments) and impact final approval. In underwriting, sudden rate spikes during floating periods can transform an approved file into a decline if ratios exceed guidelines. Loan officers who actively monitor 10-year Treasury yield trends can lock borrowers at optimal moments. Real estate agents need originators who understand these bond dynamics to protect contract deadlines and buyer purchasing power.\n\nSource : https://tinyurl.com/2d6fsapq\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #mortgagerates #realestateinvesting",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#mortgagerates",
-        "#realestateinvesting"
-      ],
-      "hook_tag": "Market Dynamics",
-      "hook": "Understanding bond yield swings is crucial for predicting housing affordability shifts.",
-      "what_happened_heading": "Financial market links tighten housing conditions",
-      "what_happened": "Recent financial trends highlight how bond yields are moving in tandem with stock market movements. This close connection directly impacts consumer borrowing power and immediate housing market activity.",
-      "breakdown": [
-        {
-          "heading": "Bond market movements rule rates",
-          "body": "Mortgage rates react immediately to 10-year Treasury yield changes rather than delayed housing transaction data or real estate metrics."
-        },
-        {
-          "heading": "Capital flow drives yield volatility",
-          "body": "Fluctuations in major equities trigger quick shifts into government bonds, creating sharp intraday pricing changes for home loans."
-        },
-        {
-          "heading": "Underwriting impact on approval locks",
-          "body": "Here is what this actually changes when a file hits underwriting. Rapid yield changes can push borrower debt ratio (debt-to-income percentage) over strict limit thresholds during lock periods."
-        },
-        {
-          "heading": "Proactive rate lock management",
-          "body": "Loan originators must anticipate daily yield shifts to protect buyer purchasing power before market movements alter loan parameters."
-        }
-      ],
-      "my_take_heading": "Yield awareness separates top originators from the rest",
-      "my_take": "If you are only looking at housing inventory, you are missing the financial market signals that actually dictate buyer purchasing power.",
-      "action_lo": "Establish automated daily alerts for 10-year Treasury yield movements to protect open pre-approval pipelines.",
-      "action_realtor": "Partner with originators who actively monitor bond yields to lock rates before market turns hurt buyers.",
-      "cta_question": "How are your loan officers communicating daily bond yield volatility to active home shoppers?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "nvidia-stock-drama-mortgage-rates",
-      "title": "Cómo la volatilidad de las acciones tecnológicas afecta las tasas hipotecarias",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
-      "cover_text": "Cómo la tecnología afecta las tasas hipotecarias",
-      "caption": "Las tasas hipotecarias diarias ya no dependen solo de los reportes de inflación. Hoy en día, el mercado de bonos se mueve al mismo ritmo que las grandes acciones de tecnología como Nvidia. Cuando la bolsa cae, los inversionistas se refugian en bonos del Tesoro a 10 años. Esto baja sus rendimientos y abre pequeñas ventanas de oportunidad con tasas más bajas. Para el asesor que evalúa tu caso, estos cambios repentinos significan que tu relación deuda-ingreso (DTI) puede variar en medio del proceso si no aseguras tu tasa a tiempo. Si estás buscando comprar casa, aprovechar los días de volatilidad tecnológica puede ser la clave para conseguir el mejor interés posible.\n\nFuente : https://tinyurl.com/2d6fsapq\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#housingmarket",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Factores del interés",
-      "hook": "La inestabilidad en las acciones tecnológicas ya afecta tus tasas hipotecarias.",
-      "what_happened_heading": "Los cambios bursátiles alteran los bonos",
-      "what_happened": "Los rendimientos de los bonos se están moviendo al ritmo de empresas de inteligencia artificial como Nvidia. Cuando estas acciones caen, el dinero busca refugio en los bonos y cambia el costo de los préstamos.",
-      "breakdown": [
-        {
-          "heading": "La bolsa sacude los bonos",
-          "body": "Cuando caen las acciones tecnológicas, los inversionistas refugian su dinero en bonos del Tesoro a 10 años, lo que hace bajar sus rendimientos."
-        },
-        {
-          "heading": "Los bonos dictan tus tasas",
-          "body": "Las tasas hipotecarias siguen de cerca los bonos del Tesoro a 10 años. Si estos bajan por la incertidumbre bursátil, las tasas para comprar casa se reducen."
-        },
-        {
-          "heading": "El impacto en la aprobación",
-          "body": "Esto cambia las cosas cuando el asesor revisa tu expediente. La inestabilidad exige congelar la tasa (rate lock) rápido para que tus cálculos de deuda no varíen."
-        },
-        {
-          "heading": "Nuevas señales del mercado",
-          "body": "Los analistas ven que las acciones de inteligencia artificial se han convertido en un indicador clave para anticipar los cambios diarios en las tasas hipotecarias."
-        }
-      ],
-      "my_take_heading": "Las ganancias tecnológicas marcan la pauta",
-      "my_take": "No te fijes solo en los datos tradicionales del mercado de bienes raíces. Las subidas y bajadas de las empresas tecnológicas están dictando el costo diario de los préstamos hipotecarios.",
-      "action_lo": "Monitorea los mercados desde temprano para asegurar las mejores tasas antes de que abran las mesas de negociación.",
-      "action_realtor": "Prepara a tus clientes con estrategias para congelar su tasa cuando los reportes tecnológicos sacudan la bolsa.",
-      "cta_question": "¿Tu prestamista vigila la bolsa de valores para amarrar la mejor tasa para tu cliente?"
-    },
-    {
-      "slug": "three-percent-mortgage-rates-never-returning",
-      "title": "Por qué las tasas hipotecarias del 3 por ciento no volverán",
-      "source": "The Truth About Mortgage",
-      "source_url": "https://www.thetruthaboutmortgage.com/nar-chief-economist-thinks-mortgage-rates-are-topping-out-but-will-come-down-thanks-to-ai/",
-      "cover_text": "Por qué las tasas del 3% no volverán",
-      "caption": "La esperanza de ver tasas hipotecarias del 3% ha quedado en el pasado. El economista Lawrence Yun explicó que las tasas actuales están alcanzando su techo y se ubican en promedios históricos normales. No volveremos a ver esos números de emergencia. Cuando el asesor evalúa tu préstamo, revisa tu relación deuda-ingreso (DTI) con el interés del mercado actual. Esperar en silencio a que los intereses bajen a niveles irreales solo hace que pierdas oportunidades de comprar tu casa hoy. Lo mejor es enfocarse en pagos mensuales razonables y estructurar una compra inteligente basada en la realidad financiera de hoy.\n\nFuente : https://tinyurl.com/2cpp53c9\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #homebuying #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#homebuying",
-        "#realestateagent"
-      ],
-      "hook_tag": "Pronóstico de tasas",
-      "hook": "Esperar que vuelvan las tasas de la pandemia está frenando tu compra.",
-      "what_happened_heading": "Las tasas vuelven a su nivel histórico",
-      "what_happened": "El economista principal Lawrence Yun afirmó que las tasas hipotecarias ya tocaron su punto más alto. Sin embargo, advirtió que no volveremos a ver intereses del 3% en mucho tiempo.",
-      "breakdown": [
-        {
-          "heading": "Los niveles actuales son los normales",
-          "body": "Las tasas actuales reflejan el promedios histórico habitual y no una anomalía. Quedarse esperando los números de la pandemia es basarse en una expectativa irreal."
-        },
-        {
-          "heading": "Llegamos al techo de los intereses",
-          "body": "Los expertos creen que las tasas alcanzaron su punto máximo. Se espera que bajen gradualmente y se estabilicen sin llegar a los mínimos de emergencia pasados."
-        },
-        {
-          "heading": "Criterios reales para calificar",
-          "body": "Esto es lo que analiza el asesor al revisar tu solicitud. Tu relación deuda-ingreso (DTI) se calcula con las tasas de hoy, así que debes calificar según tus ingresos reales."
-        },
-        {
-          "heading": "Refinanciar requiere un plan realista",
-          "body": "Comprar una casa confiando en refinanciar muy bajo en el futuro es riesgoso. Si las tasas se mantienen en niveles normales, el presupuesto puede verse muy apretado."
-        }
-      ],
-      "my_take_heading": "Las tasas normales exigen metas reales",
-      "my_take": "Esperar una tasa del 3% no es una estrategia de compra; es un error que deja a compradores bien preparados fuera del mercado actual de vivienda.",
-      "action_lo": "Explica a tus clientes los promedios históricos de interés para ajustar sus expectativas financieras a largo plazo.",
-      "action_realtor": "Enfoca las conversaciones en lo que el comprador puede pagar mensualmente hoy, en lugar de especular con refinanciamientos futuros.",
-      "cta_question": "¿Cómo estás ayudando a tus clientes a prepararse para comprar con las tasas actuales?"
-    },
-    {
-      "slug": "how-ai-could-lower-mortgage-rates",
-      "title": "Cómo la inteligencia artificial podría bajar las tasas hipotecarias",
-      "source": "The Truth About Mortgage",
-      "source_url": "https://www.thetruthaboutmortgage.com/nar-chief-economist-thinks-mortgage-rates-are-topping-out-but-will-come-down-thanks-to-ai/",
-      "cover_text": "Cómo la IA podría bajar las tasas hipotecarias",
-      "caption": "La inteligencia artificial podría convertirse en la gran aliada para bajar el interés de tu hipoteca. Según el economista Lawrence Yun, las ganancias en productividad que aporta la tecnología ayudan a frenar la inflación en la economía general. Cuando la inflación cede, los rendimientos de los bonos bajan y abren paso a intereses hipotecarios más accesibles. Además, durante el proceso del préstamo, la automatización ayuda al asesor a revisar documentos sin demoras, logrando la aprobación final (clear-to-close) mucho más rápido. Aunque no veremos caídas mágicas de un día para otro, la adopción tecnológica crea un camino sólido hacia condiciones de financiamiento más favorables para comprar casa.\n\nFuente : https://tinyurl.com/2cpp53c9\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #loanofficer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#mortgagebroker",
-        "#loanofficer"
-      ],
-      "hook_tag": "Tecnología e impacto económico",
-      "hook": "La productividad de la inteligencia artificial podría ayudar a bajar las tasas.",
-      "what_happened_heading": "La inteligencia artificial y el costo de los préstamos",
-      "what_happened": "El economista Lawrence Yun proyecta que las tasas hipotecarias bajarán gradualmente gracias a la inteligencia artificial. Se espera que la mayor productividad tecnológica ayude a controlar la inflación general con el tiempo.",
-      "breakdown": [
-        {
-          "heading": "Más productividad frena la inflación",
-          "body": "La inteligencia artificial aumenta la eficiencia laboral en las empresas. Esto ayuda a frenar la inflación (el aumento continuo de los precios en la economía)."
-        },
-        {
-          "heading": "Menos inflación ayuda a los bonos",
-          "body": "Cuando la tecnología ayuda a reducir la inflación, los rendimientos de los bonos del Tesoro bajan, lo que empuja hacia abajo las tasas de los préstamos para casa."
-        },
-        {
-          "heading": "Aprobaciones de préstamos más rápidas",
-          "body": "Esto ayuda mucho cuando el asesor revisa tu expediente. Las herramientas digitales aceleran las verificaciones y permiten dar la aprobación final (clear-to-close) en menos tiempo."
-        },
-        {
-          "heading": "Un camino constante hacia tasas menores",
-          "body": "Aunque la tecnología no provocará caídas drásticas de un día para otro, la eficiencia económica ayudará a sostener tasas más bajas a largo plazo."
-        }
-      ],
-      "my_take_heading": "La tecnología es un estabilizador económico",
-      "my_take": "La inteligencia artificial no solo sirve para procesar papeles más rápido. Se está convirtiendo en una fuerza económica que ayuda a controlar la inflación y a reducir los costos para los compradores.",
-      "action_lo": "Adopta herramientas digitales en tu proceso para reducir costos operativos y agilizar los cierres de tus clientes.",
-      "action_realtor": "Muestra a tus inversionistas las perspectivas económicas a largo plazo que beneficiarán la compra de propiedades.",
-      "cta_question": "¿Tu equipo ya está usando herramientas de inteligencia artificial para agilizar el trámite de tu préstamo?"
-    },
-    {
-      "slug": "bond-yields-and-housing-market-shifts",
-      "title": "Por qué los bonos guían el mercado inmobiliario",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/nvidia-drama-housing-market/",
-      "cover_text": "Por qué los bonos guían el mercado inmobiliario",
-      "caption": "La relación entre los bonos del Tesoro y la compra de vivienda es más directa que nunca. Cuando los rendimientos de los bonos cambian por el movimiento de la bolsa, el precio de los préstamos hipotecarios responde en tiempo real. Incluso una pequeña variación en la tasa puede alterar tu relación deuda-ingreso (DTI) y cambiar las condiciones para calificar. Cuando el asesor evalúa tu solicitud, un aumento inesperado antes de congelar tu tasa (rate lock) puede afectar tu trámite. Por eso, contar con un especialista que monitoree el mercado de bonos día a día es fundamental para proteger tu capacidad de compra y cerrar la negociación con tranquilidad.\n\nFuente : https://tinyurl.com/2d6fsapq\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #mortgagerates #realestateinvesting",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#mortgagerates",
-        "#realestateinvesting"
-      ],
-      "hook_tag": "Dinámica del mercado",
-      "hook": "Entender los bonos es clave para saber qué pasará con las tasas.",
-      "what_happened_heading": "El mercado financiero impacta tu compra de casa",
-      "what_happened": "Los rendimientos de los bonos se están moviendo al mismo tiempo que la bolsa de valores. Esta conexión afecta de forma directa tu capacidad para pedir un préstamo y comprar vivienda.",
-      "breakdown": [
-        {
-          "heading": "Los bonos mandan sobre los intereses",
-          "body": "Las tasas hipotecarias reaccionan de inmediato a los cambios en los bonos del Tesoro a 10 años, mucho antes que a los datos de venta de viviendas."
-        },
-        {
-          "heading": "El dinero en movimiento genera cambios",
-          "body": "Los movimientos bruscos en la bolsa hacen que los inversionistas muevan su capital a bonos de gobierno, provocando variaciones de tasas en un mismo día."
-        },
-        {
-          "heading": "Cómo afecta la evaluación del crédito",
-          "body": "Esto es crucial cuando el asesor revisa tu crédito. Un cambio repentino en las tasas puede subir tu relación deuda-ingreso (DTI) y poner en riesgo la aprobación."
-        },
-        {
-          "heading": "Asegurar la tasa a tiempo",
-          "body": "Es necesario anticipar los movimientos diarios de los bonos para proteger tu presupuesto de compra antes de que las fluctuaciones cambien las condiciones del préstamo."
-        }
-      ],
-      "my_take_heading": "Conocer el mercado marca la diferencia",
-      "my_take": "Si solo miras el inventario de casas en venta, te estás perdiendo los movimientos financieros que realmente definen cuánto presupuesto tiene un comprador para su hipoteca.",
-      "action_lo": "Configura alertas diarias sobre los bonos del Tesoro a 10 años para proteger las preaprobaciones de tus clientes.",
-      "action_realtor": "Trabaja con un equipo de préstamos que monitoree los bonos para congelar la tasa de tu comprador antes de que cambie el mercado.",
-      "cta_question": "¿Tu especialista en hipotecas monitorea los bonos diariamente para proteger tu presupuesto de compra?"
+      "my_take_heading": "Secondary market inertia costs lenders daily",
+      "my_take": "Lenders are paying premium prices for outdated credit scores because secondary investors refuse to modernize.",
+      "action_lo": "Audit credit pull workflows to eliminate duplicate reports and unnecessary tri-merge orders.",
+      "action_realtor": "Partner with originators who use soft-pull pre-qualifications to protect client credit profiles and budgets.",
+      "cta_question": "Should secondary market investors mandate immediate adoption of modern credit scoring models?"
     }
   ]
 }
