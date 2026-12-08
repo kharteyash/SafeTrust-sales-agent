@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "home-equity-borrower-liquidity",
-      "title": "Home Equity Won't Make the Next Mortgage Payment",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
-      "cover_text": "Paper equity will not pay monthly mortgages",
-      "caption": "Paper equity will not make next month's mortgage payment. In today's high-rate environment, lenders and servicers are evaluating borrower liquidity right alongside property collateral. Having hundreds of thousands in home equity means very little if a borrower has zero liquid cash reserves when income fluctuates. Here is what this actually changes when a file hits underwriting: strong collateral protects the investor after a default, but liquid cash reserves prevent the default from happening in the first place. Originators must focus on true post-closing liquidity rather than maxing out down payments or cash-out limits. Are your underwriting overlays holding enough post-closing liquid reserves?\n\nSource : https://tinyurl.com/246zlskq\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "slug": "fha-loan-limits-december-timing",
+      "title": "2027 FHA Loan Limits Are Rising. Which December Files Should Wait?",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/2027-fha-loan-limits-rising-december-files-wait",
+      "cover_text": "Stop rushing that December FHA file",
+      "caption": "Closing a December purchase file with an FHA loan? Check your case number timing before your buyer brings extra cash to the closing table. Higher 2027 FHA loan limits are on the way, meaning files straddling the old and new caps could force unexpected down payment changes. As an underwriter, I watched too many borrowers get squeezed because loan officers didn't look ahead at county limit jumps. On a $575,000 purchase, waiting for the new limit can save your buyer over $13,000 in additional cash out of pocket. Read the file carefully, check the case assignment date, and protect your pipeline from avoidable last-minute fallout. Share this with a loan officer who needs to review their December queue right now.\n\nSource : https://tinyurl.com/268dadzn\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #firsttimehomebuyer #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#firsttimehomebuyer",
+        "#loanofficer"
+      ],
+      "hook_tag": "Pipeline Strategy",
+      "hook": "Ordering an FHA case number too early in December could cost your buyer thousands.",
+      "what_happened_heading": "Higher FHA limits change the math",
+      "what_happened": "Higher 2027 FHA loan limits are rolling out across the country. Pulling a case number too early in December means your buyer is stuck under the lower 2026 caps.",
+      "breakdown": [
+        {
+          "heading": "The Texas purchase example",
+          "body": "On a $575,000 home purchase in Harris County, Texas, an FHA buyer putting 3.5% down needs a base loan of $554,875."
+        },
+        {
+          "heading": "Hitting the 2027 cap",
+          "body": "That loan amount fits comfortably under the upcoming 2027 county limit of $556,010, keeping the down payment requirement manageable."
+        },
+        {
+          "heading": "The December penalty trap",
+          "body": "Under the older 2026 limit of $541,287, the buyer has to bring a much larger down payment to close the exact same purchase."
+        },
+        {
+          "heading": "Underwriting cash-to-close math",
+          "body": "The cash difference jumps by $13,588 on this specific file, turning a smooth closing into a frantic scramble for extra funds."
+        }
+      ],
+      "my_take_heading": "Timing is everything in December",
+      "my_take": "If a December file sits right near the county limit line, delay pulling the case number. Saving your borrower $13,000 in cash-to-close is how you earn a customer for life.",
+      "action_lo": "Audit your active December FHA pre-approvals against the 2027 county limits immediately.",
+      "action_realtor": "Ask your lender if your buyer's closing timeline requires waiting for the new loan limits.",
+      "cta_question": "Are you pausing your December FHA case numbers or pushing straight through to closing?"
+    },
+    {
+      "slug": "trump-mortgage-proposal-150-bps",
+      "title": "Proposed ‘Trump Mortgage’ Could Cut Rates by Up to 150 Bps",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/proposed-trump-mortgage-cut-rates-150-bps",
+      "cover_text": "A 1.5% rate cut proposal",
+      "caption": "A former FHA commissioner is pitching the Trump Mortgage, a new proposal designed to slash rates for first-time buyers by up to 150 basis points (hundredths of a percent). While policymakers debate ways to cure housing affordability, originators need to look past the political headlines and examine how capital would actually flow. Every major policy shift creates operational bottlenecks and compliance nightmares for operations teams. Let's break down what this proposal means for your pipeline and whether it will ever make it past the drawing board. Drop your thoughts in the comments below.\n\nSource : https://tinyurl.com/2ydukuzb\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #firsttimehomebuyer #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#firsttimehomebuyer",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Market Policy",
+      "hook": "Can a newly proposed loan program really shave 1.5% off current mortgage rates?",
+      "what_happened_heading": "A new pitch for rate relief",
+      "what_happened": "Former FHA Commissioner Frank Cassidy pitched a Trump Mortgage program targeting first-time homebuyers. The idea aims to reduce mortgage rates by up to 150 basis points.",
+      "breakdown": [
+        {
+          "heading": "Targeting affordability walls",
+          "body": "The proposal focuses squarely on a generation of prospective buyers locked out of homeownership by persistently high rates."
+        },
+        {
+          "heading": "The rate reduction target",
+          "body": "Slicing 150 basis points off market rates requires heavy federal backing or structural subsidy to bridge the capital gap."
+        },
+        {
+          "heading": "Underwriting the subsidy risk",
+          "body": "When government-backed programs offer below-market pricing, underwriting guidelines tighten dramatically to offset default exposure."
+        },
+        {
+          "heading": "Operational execution hurdles",
+          "body": "Turning political proposals into functional secondary market execution takes months of agency rule-making and investor buy-in."
+        }
+      ],
+      "my_take_heading": "Policy headlines rarely equal closing guidelines",
+      "my_take": "Headline-grabbing proposals are great for discussion panels, but don't count on closing loans with them anytime soon. Focus your pipeline on the guidelines that exist today.",
+      "action_lo": "Ignore policy noise and counsel your buyers using current, realistic financing structures.",
+      "action_realtor": "Keep your buyers focused on today's rates rather than waiting for hypothetical government fixes.",
+      "cta_question": "Do you think a targeted rate subsidy program like this could ever gain real traction?"
+    },
+    {
+      "slug": "pending-home-listings-fall-november",
+      "title": "Newly Pending Home Listings Fall 15.6% in November",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/newly-pending-home-listings-fall-156-november",
+      "cover_text": "Pending listings drop 15 percent",
+      "caption": "Fewer homes went under contract in November, pointing straight to a thinner December and January closing pipeline for loan officers and agents. Newly pending listings dropped 15.6% year over year according to Zillow, even as typical monthly principal-and-interest payments eased up. As a former underwriter, a shrinking pending inventory means originators are about to fight over a much smaller pie of fee income. If your pipeline isn't diversified right now, the winter months are going to feel very long. Read on to see what this drop means for your business strategy.\n\nSource : https://tinyurl.com/22m2ojpt\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#realestateagent",
+        "#loanofficer"
+      ],
+      "hook_tag": "Pipeline Health",
+      "hook": "A sharp drop in November pending contracts spells a lean winter for originations.",
+      "what_happened_heading": "Inventory under contract shrinks",
+      "what_happened": "Newly pending home listings fell 15.6% year over year in November according to Zillow data. This decline happened even as monthly principal-and-interest payments eased slightly from October highs.",
+      "breakdown": [
+        {
+          "heading": "The winter closing pipeline",
+          "body": "Pending contracts from November directly dictate what funds and closes across December and January for your branch."
+        },
+        {
+          "heading": "Payment relief didn't help",
+          "body": "Lower typical monthly payments were not enough to draw sidelined buyers back into purchase contracts last month."
+        },
+        {
+          "heading": "Underwriting volume pressure",
+          "body": "Fewer incoming files mean processing and underwriting teams will see reduced workflows heading into the new year."
+        },
+        {
+          "heading": "The broker commission squeeze",
+          "body": "Real estate agents and mortgage brokers must tighten their budgets as transaction volume drops sharply year over year."
+        }
+      ],
+      "my_take_heading": "A thin pipeline exposes weak business models",
+      "my_take": "When pending inventory drops by double digits, loan officers relying solely on purchase volume get exposed. You need past-client retention and refinance prospecting to survive.",
+      "action_lo": "Call every past client who closed in the last three years to discuss equity position and portfolio reviews.",
+      "action_realtor": "Target realistic sellers with price-adjustment strategies to capture the remaining active buyers.",
+      "cta_question": "How are you adjusting your origination strategy to handle the winter slowdown?"
+    },
+    {
+      "slug": "tag-lending-fha-dpa-660-score",
+      "title": "TAG Lending Unveils FHA Down Payment Assistance With 660 Score Floor",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/tag-lending-fha-dpa-660-score",
+      "cover_text": "New FHA down payment assistance",
+      "caption": "TAG Lending, formerly known as Equity Prime Mortgage, just rolled out an FHA down payment and closing cost assistance program with a 660 minimum credit score. The program also features income-limit exceptions tied directly to the borrower's occupation. As a former underwriter, any time down payment assistance (DPA) enters the market with flexible overlays, you have to read the fine print on layered risk. These programs help more buyers cross the finish line, but they require clean compensating factors. Here is what brokers need to know before submitting these files.\n\nSource : https://tinyurl.com/24436t76\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #firsttimehomebuyer #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
+        "#firsttimehomebuyer",
+        "#homebuying"
       ],
-      "hook_tag": "Borrower Liquidity",
-      "hook": "Paper equity looks great until liquidity runs out completely.",
-      "what_happened_heading": "Lenders look beyond house equity",
-      "what_happened": "Lenders and servicers are shifting focus toward borrower liquidity alongside traditional collateral valuation in this high-rate environment. Equity alone can no longer mask weak cash reserves when monthly payments come due.",
+      "hook_tag": "Product Spotlight",
+      "hook": "A wholesale lender launches new FHA down payment assistance with occupational income exceptions.",
+      "what_happened_heading": "New assistance targets buyers",
+      "what_happened": "TAG Lending introduced FHA down payment and closing cost assistance for its broker partners. The program sets a 660 minimum credit score and includes income-limit exceptions based on borrower occupations.",
       "breakdown": [
         {
-          "heading": "Paper equity creates false comfort",
-          "body": "Borrowers may have substantial home equity on paper, but that equity cannot cover monthly mortgage obligations when emergency expenses strike."
+          "heading": "Setting the credit floor",
+          "body": "A 660 credit score requirement keeps the product accessible while filtering out deep subprime credit risk."
         },
         {
-          "heading": "The underwriter view on cash",
-          "body": "Here is what this actually changes when a file hits underwriting: automated underwriting system approvals mean nothing if asset verification reveals zero liquid post-closing reserves."
+          "heading": "Occupational income exceptions",
+          "body": "Waiving standard income limits for specific professions helps teachers, first responders, and nurses qualify for assistance."
         },
         {
-          "heading": "Servicers face default risk",
-          "body": "Servicers are learning that illiquid homeowners default at higher rates, regardless of their loan-to-value ratio."
+          "heading": "Underwriting layered debt",
+          "body": "DPA second liens add combined DTI (debt-to-income ratio) pressure that underwriters must scrutinize carefully on every single file."
         },
         {
-          "heading": "Cash flow beats net worth",
-          "body": "Evaluating debt-to-income (DTI, how much income goes to debt) requires verifying real liquidity, not just property appreciation."
+          "heading": "Wholesale channel expansion",
+          "body": "Wholesale lenders are competing aggressively for purchase business by equipping brokers with specialized niche products."
         }
       ],
-      "my_take_heading": "Equity is collateral, liquidity is survival",
-      "my_take": "Equity keeps the bank safe after foreclosure, but liquidity is the only thing that keeps the borrower out of it.",
-      "action_lo": "Structure cash-out refinances to preserve post-closing liquid reserves rather than maximizing cash payout.",
-      "action_realtor": "Advise buyers to keep liquid reserves intact instead of draining every dollar into down payments.",
-      "cta_question": "Are your underwriting overlays adjusting for borrower post-closing liquidity in this market?"
-    },
-    {
-      "slug": "rising-credit-costs-fico",
-      "title": "Rising Credit Costs Hit Lenders as Investors Stick to Classic FICO",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
-      "cover_text": "Credit costs hit $300 per closed loan",
-      "caption": "Credit report costs are eating into lender profitability at an unsustainable rate. Lenders now report spending over $300 per closed loan on credit reports during a period of falling home sales. The underlying problem is that secondary market investors still require Classic FICO scores rather than newer credit models. Here is what this actually changes when a file hits underwriting: credit standards remain locked in legacy scoring, while lenders absorb massive fee inflation on unclosed files. Operating margins are squeezed between declining sales volume and rising vendor costs. Loan officers must optimize upfront borrower screening to avoid racking up wasted credit report fees. How is your team managing credit pull expenses?\n\nSource : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #mortgagerates",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#mortgagerates"
-      ],
-      "hook_tag": "Lender Margins",
-      "hook": "Rising credit pull costs are draining lender profit margins.",
-      "what_happened_heading": "Credit report expenses skyrocket for lenders",
-      "what_happened": "Lenders now cite costs exceeding $300 per closed loan for credit reports amid falling home sales. Investors continue requiring Classic FICO scores instead of adopting newer credit scoring models.",
-      "breakdown": [
-        {
-          "heading": "Unclosed files multiply credit costs",
-          "body": "Because lenders pay for credit pulls on unclosed applications, lower conversion rates multiply the total credit expense per closed loan."
-        },
-        {
-          "heading": "Investor rules block newer models",
-          "body": "Secondary market investors still require Classic FICO, preventing lenders from utilizing newer credit scoring alternatives that might cost less."
-        },
-        {
-          "heading": "The underwriter perspective on credit",
-          "body": "Here is what this actually changes when a file hits underwriting: underwriters must strictly validate Classic FICO criteria while management absorbs ballooning pre-underwriting credit expenses."
-        },
-        {
-          "heading": "Margin compression reaches tipping point",
-          "body": "Fixed credit report fees hitting $300 per closed loan directly erode lender gain-on-sale (profit earned when selling loans) margins."
-        }
-      ],
-      "my_take_heading": "Legacy credit models tax loan originators",
-      "my_take": "The industry is paying modern tech prices for credit scoring standards established decades ago.",
-      "action_lo": "Screen applicant credit profiles earlier using soft credit pulls before ordering full tri-merge reports.",
-      "action_realtor": "Ensure buyer pre-approvals are fully vetted so credit pulls translate into closed transactions.",
-      "cta_question": "How is your pipeline managing the rising cost of pre-closing credit pulls?"
-    },
-    {
-      "slug": "opportunity-zone-tax-rules-2027",
-      "title": "Opportunity Zone Tax Rules Change in 2027",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-      "cover_text": "Opportunity Zone rules shift in 2027",
-      "caption": "Opportunity Zone rules are set for a major overhaul on January 1, 2027. Wealthy real estate investors face a new regulatory framework that adds a five-year deferral, updated geographic maps, and a larger basis increase for qualifying rural funds. Here is what this actually changes when a file hits underwriting: complex investor deals will require strict verification of tax-advantaged entity structures under updated geographic boundaries. Loan officers and realtors who understand these rural incentives can position themselves as indispensable advisors to high-net-worth clients before the rules take effect. Is your pipeline ready for the shift toward rural investment deals?\n\nSource : https://tinyurl.com/27kwknh4\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateinvesting",
-        "#homebuying",
-        "#realestateagent"
-      ],
-      "hook_tag": "Tax Strategy",
-      "hook": "Tax rule changes in 2027 will reshape investor capital.",
-      "what_happened_heading": "New tax regulations target Opportunity Zone investors",
-      "what_happened": "Opportunity Zone tax rules change on January 1, 2027, introducing a five-year deferral period and updated maps. The new framework also provides a larger basis increase for qualifying rural funds.",
-      "breakdown": [
-        {
-          "heading": "Five year deferral alters timelines",
-          "body": "Starting in 2027, qualifying investors receive a five-year tax deferral, changing capital allocation strategies for real estate deals."
-        },
-        {
-          "heading": "Rural funds gain bigger incentives",
-          "body": "The updated rules feature a larger basis increase specifically targeted at qualifying rural Opportunity Zone funds."
-        },
-        {
-          "heading": "The underwriter view on investor files",
-          "body": "Here is what this actually changes when a file hits underwriting: underwriters analyzing investor cash flows must verify tax structure compliance under the newly designated geographic maps."
-        },
-        {
-          "heading": "Map updates redefine eligible areas",
-          "body": "A newly drawn map changes which census tracts qualify for tax-advantaged real estate investments starting in 2027."
-        }
-      ],
-      "my_take_heading": "Rural markets win in tax shift",
-      "my_take": "The 2027 Opportunity Zone update pivots investor advantage from urban infill to rural development.",
-      "action_lo": "Build specialized financing structures tailored to rural Opportunity Zone fund requirements ahead of 2027.",
-      "action_realtor": "Map out local rural Opportunity Zone boundaries to target accredited real estate investors early.",
-      "cta_question": "Are your real estate investor clients preparing for the 2027 Opportunity Zone map redfinitions?"
-    },
-    {
-      "slug": "classic-fico-mandate-lender-friction",
-      "title": "Classic FICO Mandate Traps Lender Operations",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
-      "cover_text": "Investor FICO rules trap mortgage lenders",
-      "caption": "Secondary market investors are locking lenders into outdated credit scoring models at immense cost. With credit report costs topping $300 per closed loan, lenders are taking a heavy financial hit during a period of falling home sales. Investors still require Classic FICO over newer, potentially more accurate models. Here is what this actually changes when a file hits underwriting: loan files are evaluated on legacy scoring systems that do not incorporate modern trended data, while originators foot the bill. Tech adoption without secondary market approval creates unnecessary fee friction across every pipeline. Is it time for investors to mandate modern credit scores?\n\nSource : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Credit Reform",
-      "hook": "Investors still demand Classic FICO while credit costs surge.",
-      "what_happened_heading": "Classic FICO requirement drives up lender costs",
-      "what_happened": "Mortgage lenders face credit report fees topping $300 per closed loan as home sales slow down. Investors continue to mandate Classic FICO scores over newer credit scoring models.",
-      "breakdown": [
-        {
-          "heading": "Legacy credit models drive expense",
-          "body": "Mandating Classic FICO forces lenders to purchase legacy tri-merge credit reports even as vendor prices rise significantly."
-        },
-        {
-          "heading": "Home sales drop magnifies per-loan costs",
-          "body": "Falling transaction volume means total credit vendor expenses are spread across fewer closed loan files."
-        },
-        {
-          "heading": "The underwriter lens on scoring models",
-          "body": "Here is what this actually changes when a file hits underwriting: underwriters remain locked into Classic FICO guidelines, unable to consider modern scoring alternatives that track trended data."
-        },
-        {
-          "heading": "Secondary market delays market adaptation",
-          "body": "Investor refusal to accept modern scoring models leaves lenders paying higher costs without gaining better risk assessment tools."
-        }
-      ],
-      "my_take_heading": "Secondary market inertia costs lenders daily",
-      "my_take": "Lenders are paying premium prices for outdated credit scores because secondary investors refuse to modernize.",
-      "action_lo": "Audit credit pull workflows to eliminate duplicate reports and unnecessary tri-merge orders.",
-      "action_realtor": "Partner with originators who use soft-pull pre-qualifications to protect client credit profiles and budgets.",
-      "cta_question": "Should secondary market investors mandate immediate adoption of modern credit scoring models?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "home-equity-borrower-liquidity",
-      "title": "El patrimonio en casa no cubre la próxima cuota",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/home-equity-borrower-liquidity/",
-      "cover_text": "El patrimonio en papel no cubre hipotecas mensuales",
-      "caption": "El patrimonio en papel parece bueno hasta que la liquidez se agota. En el entorno de tasas altas, los prestamistas evalúan la liquidez del prestatario junto al valor del inmueble. Tener cientos de miles en equidad no ayuda si no hay efectivo disponible cuando los ingresos fluctúan. Cuando el expediente llega al underwriting, la buena colateral protege al inversor después de un incumplimiento, pero las reservas líquidas evitan que ocurra el incumplimiento. Los originadores deben enfocarse en la liquidez real después del cierre, no en maximizar pagos iniciales o límites de retiro. ¿Tus overlays de underwriting garantizan suficientes reservas líquidas post-cierre?\n\nFuente : https://tinyurl.com/246zlskq\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Liquidez del prestatario",
-      "hook": "El patrimonio en papel parece bueno hasta que la liquidez se agota",
-      "what_happened_heading": "Los prestamistas miran más allá de la equidad",
-      "what_happened": "Los prestamistas y servicers están cambiando su enfoque hacia la liquidez del prestatario junto con la valoración tradicional de colateral en este entorno de altas tasas. La equidad sola ya no oculta reservas de efectivo débiles cuando vencen las cuotas mensuales.",
-      "breakdown": [
-        {
-          "heading": "El patrimonio en papel crea falsa seguridad",
-          "body": "Los prestatarios pueden tener gran equidad en papel, pero esa equidad no cubre las obligaciones mensuales cuando surgen gastos de emergencia."
-        },
-        {
-          "heading": "La visión del asesor sobre el efectivo",
-          "body": "Cuando el expediente llega al underwriting, los sistemas automáticos aprueban nada si la verificación de activos revela cero reservas líquidas post-cierre."
-        },
-        {
-          "heading": "Los servicers enfrentan riesgo de incumplimiento",
-          "body": "Los servicers aprenden que los propietarios sin liquidez incumplen a mayores tasas, sin importar su ratio préstamo-valor."
-        },
-        {
-          "heading": "El flujo de efectivo vence al patrimonio neto",
-          "body": "Evaluar la relación deuda-ingreso (DTI) requiere verificar la liquidez real, no solo la apreciación del inmueble."
-        }
-      ],
-      "my_take_heading": "La equidad es colateral, la liquidez es supervivencia",
-      "my_take": "La equidad protege al banco después de la ejecución, pero la liquidez es lo único que mantiene al prestatario fuera de ella.",
-      "action_lo": "Estructura refinanciamientos de retiro de efectivo para preservar reservas líquidas post-cierre en lugar de maximizar el desembolso.",
-      "action_realtor": "Conseja a los compradores a mantener intactas las reservas líquidas en vez de drenar cada dólar en pagos iniciales.",
-      "cta_question": "¿Tus overlays de underwriting están ajustando la liquidez post-cierre del prestatario en este mercado?"
-    },
-    {
-      "slug": "rising-credit-costs-fico",
-      "title": "Los costos de crédito aumentan para los prestamistas mientras los inversores se aferran al FICO clásico",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
-      "cover_text": "Los costos de crédito alcanzan $300 por préstamo cerrado",
-      "caption": "Los costos de los informes de crédito están erosionando la rentabilidad de los prestamistas a un ritmo insostenible. Ahora gastan más de $300 por préstamo cerrado en informes durante una caída en las ventas de viviendas. El problema subyacente es que los inversores del mercado secundario siguen exigiendo puntajes FICO clásicos en lugar de modelos de crédito más nuevos. Cuando el expediente llega al underwriting, los estándares de crédito permanecen en el modelo legado, mientras los prestamistas absorben la inflación de tarifas en expedientes no cerrados. Los márgenes operativos se comprimen entre la caída de volumen y el aumento de costos de proveedores. Los oficiales de préstamo deben optimizar la preselección del prestatario para evitar cargos innecesarios. ¿Cómo gestiona tu equipo los gastos de extracción de crédito?\n\nFuente : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #mortgagerates",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#mortgagerates"
-      ],
-      "hook_tag": "Márgenes de prestamistas",
-      "hook": "Los crecientes costos de extracción de crédito están drenando los márgenes de los prestamistas",
-      "what_happened_heading": "Los gastos de informes de crédito se disparan para los prestamistas",
-      "what_happened": "Los prestamistas ahora citan costos superiores a $300 por préstamo cerrado para informes de crédito mientras las ventas de viviendas caen. Los inversores continúan requiriendo puntajes FICO clásicos en lugar de adoptar modelos de puntuación más nuevos.",
-      "breakdown": [
-        {
-          "heading": "Los expedientes no cerrados multiplican los costos de crédito",
-          "body": "Al pagar por extracciones de crédito en solicitudes no cerradas, las bajas tasas de conversión multiplican el gasto total por préstamo cerrado."
-        },
-        {
-          "heading": "Las reglas de los inversores bloquean modelos nuevos",
-          "body": "Los inversores del mercado secundario siguen exigiendo FICO clásico, impidiendo que los prestamistas usen alternativas de puntuación más modernas que podrían costar menos."
-        },
-        {
-          "heading": "La perspectiva del asesor sobre el crédito",
-          "body": "Cuando el expediente llega al underwriting, los asesores deben validar estrictamente los criterios FICO clásico mientras la gerencia absorbe los crecientes gastos pre-underwriting."
-        },
-        {
-          "heading": "La compresión de márgenes alcanza punto de inflexión",
-          "body": "Las tarifas fijas de informes de crédito de $300 por préstamo cerrado erosionan directamente los márgenes de ganancia por venta."
-        }
-      ],
-      "my_take_heading": "Los modelos de crédito legados gravan a los originadores",
-      "my_take": "La industria paga precios modernos por estándares de puntuación de crédito establecidos hace décadas.",
-      "action_lo": "Screena los perfiles de crédito de los solicitantes antes usando extracciones suaves antes de solicitar informes completos.",
-      "action_realtor": "Asegura que las preaprobaciones de los compradores estén totalmente verificadas para que las extracciones de crédito se traduzcan en transacciones cerradas.",
-      "cta_question": "¿Cómo gestiona tu pipeline el aumento de costos de extracción de crédito pre-cierre?"
-    },
-    {
-      "slug": "opportunity-zone-tax-rules-2027",
-      "title": "Los cambios en las reglas de impuestos de la Zona de Oportunidad en 2027",
-      "source": "CNBC",
-      "source_url": "https://www.cnbc.com/2026/12/06/opportunity-zone-2027-tax-rules.html",
-      "cover_text": "Las reglas de la Zona de Oportunidad cambian en 2027",
-      "caption": "Las reglas de la Zona de Oportunidad están programadas para una reforma importante el 1 de enero de 2027. Los inversionistas inmobiliarios adinerados enfrentan un nuevo marco regulatorio que añade un aplazamiento de cinco años, mapas geográficos actualizados y un aumento mayor en la base para fondos rurales calificados. Cuando el expediente llega al underwriting, los acuerdos complejos de inversionistas requerirán verificación estricta de estructuras de entidades con ventajas fiscales bajo los límites geográficos actualizados. Los oficiales de préstamo y agentes que comprendan estos incentivos rurales pueden posicionarse como asesores indispensables para clientes de alto patrimonio antes de que las reglas entren en vigor. ¿Tu pipeline está listo para el cambio hacia acuerdos de inversión rural?\n\nFuente : https://tinyurl.com/27kwknh4\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateinvesting",
-        "#homebuying",
-        "#realestateagent"
-      ],
-      "hook_tag": "Estrategia fiscal",
-      "hook": "Los cambios de reglas fiscales en 2027 remodelarán el capital de los inversionistas",
-      "what_happened_heading": "Nuevas regulaciones fiscales apuntan a inversionistas de la Zona de Oportunidad",
-      "what_happened": "Las reglas fiscales de la Zona de Oportunidad cambian el 1 de enero de 2027, introduciendo un aplazamiento de cinco años y mapas actualizados. El nuevo marco también ofrece un aumento mayor en la base para fondos rurales calificados.",
-      "breakdown": [
-        {
-          "heading": "El aplazamiento de cinco años altera los plazos",
-          "body": "A partir de 2027, los inversionistas calificados obtienen un aplazamiento fiscal de cinco años, cambiando las estrategias de asignación de capital para los acuerdos inmobiliarios."
-        },
-        {
-          "heading": "Los fondos rurales obtienen mayores incentivos",
-          "body": "Las nuevas reglas presentan un aumento mayor en la base específicamente dirigido a fondos rurales de la Zona de Oportunidad calificados."
-        },
-        {
-          "heading": "La visión del asesor sobre los expedientes de inversionistas",
-          "body": "Cuando el expediente llega al underwriting, los asesores deben verificar el cumplimiento de la estructura fiscal bajo los nuevos mapas geográficos."
-        },
-        {
-          "heading": "Las actualizaciones de mapa redefinen áreas elegibles",
-          "body": "Un mapa recién dibujado cambia qué tramos censales califican para inversiones inmobiliarias con ventajas fiscales a partir de 2027."
-        }
-      ],
-      "my_take_heading": "Los mercados rurales ganan con el cambio fiscal",
-      "my_take": "La actualización de 2027 de la Zona de Oportunidad desplaza la ventaja de los inversionistas de la ciudad a los desarrollos rurales.",
-      "action_lo": "Construye estructuras de financiamiento especializadas adaptadas a los requisitos de fondos rurales de la Zona de Oportunidad antes de 2027.",
-      "action_realtor": "Mapea los límites locales de la Zona de Oportunidad rural para atraer a inversionistas inmobiliarios acreditados temprano.",
-      "cta_question": "¿Tus clientes inversionistas inmobiliarios están preparando las redefiniciones de mapa de la Zona de Oportunidad 2027?"
-    },
-    {
-      "slug": "classic-fico-mandate-lender-friction",
-      "title": "El mandato de FICO clásico atrapa las operaciones de los prestamistas",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-credit-costs-2027/",
-      "cover_text": "Las reglas de FICO de los inversores atrapan a los prestamistas hipotecarios",
-      "caption": "Los inversores del mercado secundario están atrapando a los prestamistas en modelos de puntuación de crédito obsoletos a un gran costo. Con los costos de informes de crédito superando los $300 por préstamo cerrado, los prestamistas sufren una pesada carga financiera durante una caída en las ventas de viviendas. Los inversores siguen requiriendo FICO clásico sobre modelos más nuevos y potencialmente más precisos. Cuando el expediente llega al underwriting, los archivos de préstamo se evalúan con sistemas de puntuación legados que no incorporan datos modernos, mientras los originadores pagan. La adopción de tecnología sin aprobación del mercado secundario crea fricción innecesaria en todo el pipeline. ¿Es hora de que los inversores exijan puntuaciones de crédito modernas?\n\nFuente : https://tinyurl.com/22vdz6d8\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Reforma de crédito",
-      "hook": "Los inversores siguen exigiendo FICO clásico mientras los costos de crédito aumentan",
-      "what_happened_heading": "El requisito de FICO clásico eleva los costos de los prestamistas",
-      "what_happened": "Los prestamistas hipotecarios enfrentan tarifas de informes de crédito superiores a $300 por préstamo cerrado mientras las ventas de viviendas se ralentizan. Los inversores continúan mandando puntajes FICO clásicos sobre modelos de puntuación más nuevos.",
-      "breakdown": [
-        {
-          "heading": "Los modelos de crédito legados aumentan el gasto",
-          "body": "El mandato de FICO clásico obliga a los prestamistas a comprar informes de crédito tri-merge legados incluso cuando los precios de los proveedores aumentan."
-        },
-        {
-          "heading": "La caída de ventas de viviendas magnifica los costos por préstamo",
-          "body": "La disminución del volumen de transacciones significa que los gastos totales de los proveedores se distribuyen entre menos préstamos cerrados."
-        },
-        {
-          "heading": "La lente del asesor sobre los modelos de puntuación",
-          "body": "Cuando el expediente llega al underwriting, los asesores permanecen bloqueados en las directrices de FICO clásico, sin poder considerar alternativas de puntuación modernas que rastreen datos de tendencia."
-        },
-        {
-          "heading": "El retraso del mercado secundario frena la adaptación",
-          "body": "La negativa de los inversores a aceptar modelos de puntuación modernos deja a los prestamistas pagando costos mayores sin obtener mejores herramientas de evaluación de riesgo."
-        }
-      ],
-      "my_take_heading": "La inercia del mercado secundario cuesta a los prestamistas diariamente",
-      "my_take": "Los prestamistas pagan precios premium por puntuaciones de crédito obsoletas porque los inversores secundarios se niegan a modernizarse.",
-      "action_lo": "Audita los flujos de extracción de crédito para eliminar duplicados y pedidos innecesarios de tri-merge.",
-      "action_realtor": "Asóciate con originadores que usen pre-calificaciones de extracción suave para proteger los perfiles de crédito y presupuestos de los clientes.",
-      "cta_question": "¿Los inversores del mercado secundario deben exigir la adopción inmediata de modelos de puntuación modernos?"
+      "my_take_heading": "Occupational exceptions win purchase business",
+      "my_take": "Tying DPA eligibility to specific professions is a smart playbook for capturing local community buyers. Just make sure your processors verify the employment classification early.",
+      "action_lo": "Reach out to local teachers and first responders to let them know about new occupational DPA options.",
+      "action_realtor": "Partner with loan officers offering occupational assistance programs to unlock pre-approved buyer pools.",
+      "cta_question": "Do occupational exceptions make it easier to qualify your buyers in high-cost areas?"
     }
   ]
 }
