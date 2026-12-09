@@ -168,5 +168,175 @@
       "action_realtor": "Ensure your mortgage partners use compliant automated tools that preserve loan origin integrity and loan approval validity.",
       "cta_question": "Does your lending institution have a formal AI governance policy that satisfies Fannie Mae and Freddie Mac?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "fha-terminates-lender-underwriting-authority",
+      "title": "HUD quita la autoridad de aprobación FHA a tres prestamistas",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/hud-terminates-fha-underwriting-approval-three-lenders-seven-jurisdictions",
+      "cover_text": "HUD le quita la autoridad FHA a tres prestamistas",
+      "caption": "HUD acaba de retirar la autoridad de aprobación directa FHA a tres prestamistas.\n\nLa sanción afecta a siete oficinas regionales, incluyendo mercados clave como Miami, Orlando y Phoenix. Cuando un prestamista pierde este permiso, ya no puede aprobar créditos FHA internamente en esos territorios.\n\nEl verdadero problema ocurre cuando los originadores buscan volumen sin cuidar la calidad de la evaluación. Un alto nivel de incumplimiento de pagos activa auditorías inmediatas. Sin este permiso, los préstamos en trámite se congelan, obligando a transferencias de emergencia y retrasando cierres.\n\nEl cumplimiento estricto y los expedientes limpios no son trámites burocráticos, son tu escudo principal. Si tu prestamista pierde sus licencias, pierdes a tu cliente. Protege tus trámites revisando el historial del prestamista antes de enviar expedientes FHA.\n\nFuente : https://tinyurl.com/28uquegv\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Cumplimiento y crédito",
+      "hook": "HUD retiró la autoridad de aprobación FHA a tres prestamistas en siete regiones.",
+      "what_happened_heading": "La FHA revoca la autoridad de aprobación en mercados clave",
+      "what_happened": "La Administración Federal de la Vivienda canceló la autoridad de aprobación directa para Click n’ Close, Equity Prime Mortgage y Top Flite Financial en siete oficinas regionales. A partir del 23 de noviembre, estos prestamistas ya no pueden aprobar internamente préstamos FHA en esas zonas.",
+      "breakdown": [
+        {
+          "heading": "El poder de aprobación directa no es garantizado",
+          "body": "La aprobación directa permite a los prestamistas autorizar créditos FHA sin revisión previa. Perderla significa que cada expediente requerirá intervención manual de HUD o revisión externa."
+        },
+        {
+          "heading": "El enfoque regional muestra supervisión estricta",
+          "body": "Las cancelaciones afectaron a oficinas en Miami, Orlando y Phoenix. Esto indica que un alto índice de préstamos impagados activó auditorías regulatorias en esos mercados."
+        },
+        {
+          "heading": "Riesgos de recompra y pérdidas operativas",
+          "body": "Los créditos aprobados sin revisión manual ahora se reexaminan para detectar errores en comprobantes de ingresos, falta de avalúos requeridos y problemas de documentación."
+        },
+        {
+          "heading": "El retraso afecta las aprobaciones de compradores",
+          "body": "Los prestamistas sancionados enfrentan un embotellamiento operativo inmediato. Los préstamos FHA pendientes deben transferirse o evaluarse nuevamente, generando retrasos en los cierres de venta."
+        }
+      ],
+      "my_take_heading": "Los fallos de cumplimiento destruyen tu negocio antes que la tasa",
+      "my_take": "Muchos prestamistas buscan volumen, pero la falta de control de calidad destruye tu negocio más rápido que las tasas altas. Si HUD retira la aprobación directa, tu capacidad operativa cae a cero de la noche a la mañana.",
+      "action_lo": "Audita tus préstamos FHA en las zonas afectadas y verifica si tus inversionistas aceptan créditos sin aprobación directa.",
+      "action_realtor": "Pregúntale a tu prestamista aliado si su aprobación directa FHA sigue intacta en tu mercado local.",
+      "cta_question": "¿Crees que algunos prestamistas sacrifican la calidad con tal de mantener su volumen de préstamos?"
+    },
+    {
+      "slug": "wall-street-backs-second-mortgages",
+      "title": "Janus Henderson obtiene $245M para plataforma de segundas hipotecas",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/second-mortgages-get-new-investor-backing-and-year-end-pricing-breaks",
+      "cover_text": "Wall Street invierte millones en segundas hipotecas",
+      "caption": "Wall Street está apostando fuerte por las segundas hipotecas en este mercado.\n\nJanus Henderson Investors reunió $245 millones para comprar segundas hipotecas residenciales junto con un gran prestamista. El capital institucional finalmente se mueve hacia donde está la verdadera necesidad del consumidor.\n\nCon millones de propietarios disfrutando de tasas por debajo del 4%, hacer un refinanciamiento tradicional con extracción de efectivo no tiene sentido. Las segundas hipotecas permiten usar la plusvalía de la casa sin perder la tasa baja original.\n\nDesde la perspectiva del asesor (underwriter), controlar la relación préstamo-valor combinada (CLTV) y las deudas es crucial en estas hipotecas secundarias. Pero para los originadores, contar con este capital significa mejores costos y aprobaciones más fluidas. Adapta tu oferta hoy mismo.\n\nFuente : https://tinyurl.com/283cgwmu\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #realestateinvesting",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#homebuying",
+        "#realestateinvesting"
+      ],
+      "hook_tag": "Mercado de capitales",
+      "hook": "Los inversionistas institucionales financian segundas hipotecas en lugar de refinanciamientos tradicionales.",
+      "what_happened_heading": "Janus Henderson lanza un gran fondo de segundas hipotecas con respaldo institucional",
+      "what_happened": "Janus Henderson Investors obtuvo $245 millones en compromisos iniciales de Guardian Life y otros inversionistas para un nuevo fondo de segundas hipotecas. La plataforma ya se asoció con un importante prestamista hipotecario para adquirir préstamos residenciales.",
+      "breakdown": [
+        {
+          "heading": "El efecto congelación impulsa la extracción de capital",
+          "body": "Los propietarios se niegan a refinanciar sus hipotecas al 3%. Las segundas hipotecas les permiten sacar dinero de su propiedad manteniendo intacta su tasa de interés baja original."
+        },
+        {
+          "heading": "El capital institucional mejora la liquidez del mercado",
+          "body": "La entrada de Wall Street genera liquidez constante en el mercado. Esto reduce el costo del crédito y amplía las opciones de financiamiento para segundas hipotecas no conformes."
+        },
+        {
+          "heading": "Evaluar segundas hipotecas exige analizar el valor total",
+          "body": "Para aprobar estos préstamos, el asesor debe revisar con rigor la relación entre deuda y valor de la propiedad (CLTV), los ingresos y la tasación de la vivienda."
+        },
+        {
+          "heading": "Las ofertas de fin de año aumentan la competencia",
+          "body": "El nuevo capital trae incentivos de precio. Los originadores pueden ofrecer segundas hipotecas cerradas en vez de obligar al cliente a refinanciar con tasas más altas."
+        }
+      ],
+      "my_take_heading": "El refinanciamiento con extracción de efectivo perdió fuerza",
+      "my_take": "Los originadores astutos dejaron de promover refinanciamientos con extracción de dinero. Wall Street está apostando $245 millones a que las segundas hipotecas serán la herramienta principal para usar la plusvalía en los próximos tres años.",
+      "action_lo": "Promueve segundas hipotecas fijas y líneas de crédito con garantía hipotecaria (HELOC) a tus clientes con tasas menores al 4%.",
+      "action_realtor": "Identifica a compradores que quieren conservar su tasa baja actual pero necesitan liquidez para remodelar o mejorar su hogar.",
+      "cta_question": "¿Tu equipo de ventas ya ofrece segundas hipotecas en lugar del refinanciamiento tradicional?"
+    },
+    {
+      "slug": "builder-margin-pressure-mortgage-competition",
+      "title": "Presión en márgenes de constructores redefine competencia hipotecaria hacia 2027",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/builder-margin-pressure-could-reshape-mortgage-competition-2027",
+      "cover_text": "Constructores usan ofertas agresivas para vender casas",
+      "caption": "Los constructores de casas están usando subsidios agresivos de tasa para quedarse con los compradores.\n\nPara mover su inventario, el 68% de los constructores ofrece incentivos de venta y el 46% ha reducido sus precios. Utilizando sus propias empresas financieras, absorben el costo para ofrecer reducciones de tasa de interés que los prestamistas independientes difícilmente pueden igualar.\n\nDesde la evaluación de crédito (underwriting), estas concesiones masivas exigen análisis riguroso. Las aportaciones del vendedor (IPC) deben respetar los límites de las agencias para evitar que las tasaciones de las propiedades se inflen de manera artificial.\n\nPara competir contra el dinero de los constructores necesitas estrategia. En lugar de bajar el precio de las casas usadas, enseña a tus vendedores a financiar reducciones de tasa. Eso equilibra el juego y protege el dinero del vendedor.\n\nFuente : https://tinyurl.com/2bxdezzh\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#realestateagent",
+        "#loanofficer"
+      ],
+      "hook_tag": "Competencia del mercado",
+      "hook": "Los constructores usan subsidios de tasa de interés para ganar clientes.",
+      "what_happened_heading": "Los constructores bajan precios e incentivan ventas al reducirse sus ganancias",
+      "what_happened": "En noviembre, el 68% de los constructores ofreció incentivos de venta y el 46% redujo precios para mover su inventario. Con la reducción de sus márgenes hacia 2027, la competencia entre sus financieras propias y los prestamistas independientes se está intensificando.",
+      "breakdown": [
+        {
+          "heading": "Los subsidios del constructor dominan el financiamiento",
+          "body": "Los constructores usan sus ganancias para reducir temporal o permanentemente las tasas de interés. Los prestamistas independientes batallan para igualar estas ofertas sin registrar pérdidas en la operación."
+        },
+        {
+          "heading": "Las concesiones del vendedor ponen a prueba las reglas",
+          "body": "Los grandes créditos del vendedor pueden superar los límites permitidos de aportaciones de partes interesadas (IPC). El asesor debe verificar estrictamente el valor real de la vivienda."
+        },
+        {
+          "heading": "Las financieras de constructores presionan a los corredores",
+          "body": "Las financieras afiliadas subsidian sus créditos hipotecarios con las ganancias de la construcción. El corredor independiente pierde contratos si no estructura soluciones creativas ante estos subsidios."
+        },
+        {
+          "heading": "La caída de márgenes exige eficiencia en el proceso",
+          "body": "Los constructores no pueden recortar precios para siempre. Al reducirse sus ganancias, sus financieras deben optimizar costos operativos para mantener programas de reducción de tasa rentables."
+        }
+      ],
+      "my_take_heading": "Ya no estás compitiendo únicamente contra otros asesores",
+      "my_take": "Los originadores independientes no pierden clientes frente a otros corredores, los pierden ante los subsidios de los constructores. Si no sabes estructurar reducciones temporales de tasa, no podrás competir en viviendas nuevas.",
+      "action_lo": "Asóciate con agentes inmobiliarios para estructurar reducciones de tasa financiadas por vendedores en viviendas usadas.",
+      "action_realtor": "Aconseja a los vendedores ofrecer créditos para reducir la tasa del comprador en lugar de bajar el precio de venta.",
+      "cta_question": "¿Cómo están compitiendo los prestamistas independientes contra los subsidios de tasa que ofrecen los constructores?"
+    },
+    {
+      "slug": "fannie-freddie-ai-governance-guidance",
+      "title": "GSE emite normas de gobernanza de IA para prestamistas hipotecarios",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-ai-governance-fannie-freddie/",
+      "cover_text": "Fannie y Freddie fijan reglas estrictas para IA",
+      "caption": "Fannie Mae y Freddie Mac enviaron un mensaje claro sobre el uso de inteligencia artificial.\n\nLas agencias aprueban el uso de tecnología, pero exigen una supervisión estricta. Las nuevas guías de Fannie y Freddie dejan al descubierto graves fallas de control en las empresas que usan herramientas automatizadas.\n\nLa realidad en la evaluación de crédito es simple: las herramientas de IA son útiles para analizar planillas de impuestos, pero las decisiones automatizadas sin revisión conllevan riesgo de recompra. Si el algoritmo falla, la responsabilidad recae sobre el prestamista, no sobre el proveedor tecnológico.\n\nLos prestamistas deben establecer protocolos de validación, control de proveedores y privacidad de datos de inmediato. La velocidad automatizada no sirve si genera rechazos en el mercado secundario. Asegura la supervisión humana antes de enviar tus expedientes.\n\nFuente : https://tinyurl.com/2ysjvkz6\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Tecnología y norma",
+      "hook": "Las nuevas reglas de IA de Fannie y Freddie exigen mayor control.",
+      "what_happened_heading": "Las agencias emiten nuevas guías de gestión de riesgo para la inteligencia artificial",
+      "what_happened": "Fannie Mae y Freddie Mac presentaron nuevas directrices para regular el uso de inteligencia artificial en operaciones hipotecarias. Las normas señalan serias faltas de control en las instituciones financieras que adoptan herramientas automatizadas.",
+      "breakdown": [
+        {
+          "heading": "Usar IA sin control genera riesgos de recompra",
+          "body": "Usar IA no auditada para verificar ingresos o documentos genera un grave riesgo. Si el algoritmo comete un error en el cálculo, las agencias exigirán la recompra del préstamo."
+        },
+        {
+          "heading": "Los algoritmos deben cumplir normas de equidad",
+          "body": "Al evaluar un crédito, la tecnología debe ser explicable. El asesor (underwriter) no puede respaldarse en sistemas automatizados sin un registro que demuestre la ausencia de sesgos."
+        },
+        {
+          "heading": "Supervisar a los proveedores de software es vital",
+          "body": "Muchos prestamistas usan software de IA sin entender su funcionamiento interno. Las nuevas reglas responsabilizan al prestamista por las fallas tecnológicas de sus proveedores externos."
+        },
+        {
+          "heading": "Aumenta la exigencia en privacidad de datos",
+          "body": "Ingresar datos financieros confidenciales en modelos de IA no protegidos viola las leyes de privacidad. Las empresas deben garantizar el cifrado y los permisos de acceso requeridos."
+        }
+      ],
+      "my_take_heading": "La IA no quitará tu trabajo, pero las recompras cerrarán tu empresa",
+      "my_take": "Usar inteligencia artificial para acelerar procesos sin un control estricto es un riesgo enorme. Fannie y Freddie jamás aceptarán como excusa que 'la computadora cometió un error' al exigir la recompra de una hipoteca.",
+      "action_lo": "Audita las herramientas automatizadas de tu proceso de preaprobación para asegurar la supervisión de un asesor humano.",
+      "action_realtor": "Asegúrate de que tus aliados hipotecarios utilicen tecnología aprobada que garantice la validez de los préstamos.",
+      "cta_question": "¿Cuenta tu entidad financiera con una política formal de gobernanza de IA aceptada por Fannie y Freddie?"
+    }
   ]
 }
