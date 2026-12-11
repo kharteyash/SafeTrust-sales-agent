@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "fixed-rate-escrow-shocks",
-      "title": "Insurance increases are quietly destroying fixed-rate mortgage stability",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/",
-      "cover_text": "Your fixed mortgage payment isn't actually fixed",
-      "caption": "Think a fixed-rate mortgage guarantees a fixed monthly payment? Think again. Cotality projects that 65% of escrow (an account for taxes and insurance) accounts will face a shortage in 2026. The average shortfall will reach $2,157 per household. While principal and interest stay locked, soaring property insurance premiums force lenders to recalibrate monthly payments to catch up. When a file hits underwriting, we can only qualify buyers on current figures. That means a borrower at a tight DTI (how much income goes to debt) today could be pushed past their financial limit next year. Mortgage pros need to educate clients early about total housing cost volatility. Share your thoughts on how team pipelines are preparing for escrow adjustments.\n\nSource : https://tinyurl.com/2d4crbss\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
+      "slug": "crosscountry-heloc-strategy",
+      "title": "CrossCountry Moves HELOC Battle Closer to Closing Table",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/crosscountry-moves-heloc-battle-closer-closing-table",
+      "cover_text": "Lenders are targeting your post-closing equity",
+      "caption": "CrossCountry Mortgage is changing how lenders handle home equity by launching its Easy Activate HELOC program. Instead of waiting months after closing to solicit home equity lines of credit, the lender uses documentation already gathered for the first mortgage. The catch? Borrowers must take an initial $25,000 draw upon activation. This strategy seals off client retention before third-party equity lenders can intervene. For loan officers, it means the battle to retain borrowers starts right at the closing table, not years down the road. If you do not provide seamless equity solutions during the primary transaction, competitor non-bank lenders will step in and capture your database after funding.\n\nSource : https://tinyurl.com/28c598c5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homeequity",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#homeequity"
+      ],
+      "hook_tag": "HELOC Strategy",
+      "hook": "Second liens are the new battlefield for borrower retention.",
+      "what_happened_heading": "CrossCountry launches instant piggyback HELOC offer",
+      "what_happened": "CrossCountry Mortgage launched its Easy Activate HELOC program to capture second-lien (loans taken out behind a primary mortgage) business right at closing. The program reuses first-mortgage documentation and requires an initial draw of $25,000.",
+      "breakdown": [
+        {
+          "heading": "Mining existing loan files",
+          "body": "Lenders are repurposing verified income and asset documents from the primary mortgage. Reusing documents cuts friction and locks in the borrower before competitors reach them."
+        },
+        {
+          "heading": "The initial draw catch",
+          "body": "Requiring a $25,000 initial draw guarantees immediate interest revenue for the lender. It converts potential home equity into active earning assets on day one."
+        },
+        {
+          "heading": "Underwriting efficiency at work",
+          "body": "Here's what this actually changes when a file hits underwriting: income and credit are already vetted, eliminating double verification work if docs are fresh."
+        },
+        {
+          "heading": "Protecting your client database",
+          "body": "If original originators do not offer home equity options immediately, non-bank competitors will capture those borrowers post-closing."
+        }
+      ],
+      "my_take_heading": "Equity retention happens during origination, not after",
+      "my_take": "Waiting six months to cross-sell home equity is a dead strategy; the fight for second liens now happens before the first mortgage even funds.",
+      "action_lo": "Present home equity options during the initial loan consultation rather than waiting post-closing.",
+      "action_realtor": "Partner with lenders who provide second-lien options so buyers can fund repairs without high-interest credit cards.",
+      "cta_question": "Are you offering second-lien options at closing, or letting competitors capture your client equity?"
+    },
+    {
+      "slug": "fha-delinquencies-surge",
+      "title": "FHA Delinquencies Surge 37 Percent",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/fha-delinquencies-surge-37-credit-pressures-build-2027",
+      "cover_text": "FHA credit stress is hitting underwriting desks",
+      "caption": "FHA mortgage delinquencies have spiked by 37%, and industry-wide mortgage defaults are projected to top 2% in 2027. While FHA loans have helped sustain purchase production, deteriorating payment performance creates serious credit risk across lender portfolios. Expect automated underwriting engines and manual credit reviewers to clamp down on high debt ratios and thin credit profiles. Loan officers must proactively prepare purchase candidates with stronger credit scores and verified financial reserves. Ignoring these early credit signals will lead to sudden turn-downs once strict lender overlays take effect across the industry. Make sure your origination team understands how to structure these files today.\n\nSource : https://tinyurl.com/23q8hpsg\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #firsttimehomebuyer #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#mortgagerates",
-        "#housingmarket",
+        "#firsttimehomebuyer",
         "#loanofficer"
       ],
-      "hook_tag": "Escrow Risk",
-      "hook": "Why fixed-rate borrowers face massive monthly payment shocks in 2026.",
-      "what_happened_heading": "Escrow deficits hit two thirds of borrowers",
-      "what_happened": "Cotality projects 65% of escrow accounts will face a shortage in 2026. The average gap will reach $2,157, forcing higher monthly mortgage payments.",
+      "hook_tag": "Credit Risk",
+      "hook": "Deteriorating FHA performance will trigger stricter loan guidelines soon.",
+      "what_happened_heading": "FHA delinquencies jump as overall defaults rise",
+      "what_happened": "FHA (Federal Housing Administration) mortgage delinquencies have surged 37% as credit pressures build heading into 2027. Total mortgage delinquencies across the industry are now projected to exceed 2% in 2027.",
       "breakdown": [
         {
-          "heading": "Insurance premiums drive the deficit",
-          "body": "Rising property insurance premiums push escrow (an account set up to pay taxes and insurance) into deficit. Lenders must increase monthly collections to cover the gap."
+          "heading": "First-time buyers hit hardest",
+          "body": "Rising consumer debt and inflation are straining lower-down-payment buyers first. FHA portfolios are showing stress before conventional loan books."
         },
         {
-          "heading": "Underwriting calculates current debt only",
-          "body": "Here is what this actually changes when a file hits underwriting: we approve loans on today's taxes and insurance, not tomorrow's projected premium spikes."
+          "heading": "Concentration risk for lenders",
+          "body": "Lenders relying heavily on FHA volume to maintain purchase production now face mounting portfolio credit risk."
         },
         {
-          "heading": "Payment shocks trigger default risks",
-          "body": "A $2,157 shortage creates a double hit. Borrowers must pay the previous shortfall while funding the higher future premium simultaneously."
+          "heading": "Tightening at the approval desk",
+          "body": "Here's what this actually changes when a file hits underwriting: expect overlays (stricter lender rules), tighter DTI (debt-to-income) caps, and mandatory manual underwriting checks."
         },
         {
-          "heading": "Fixed rates do not freeze payments",
-          "body": "Principal and interest stay fixed, but escrow components fluctuate freely. Uninformed borrowers mistake fixed-rate notes for guaranteed fixed monthly obligations."
+          "heading": "Servicing costs will climb",
+          "body": "Higher default rates force lenders to allocate more capital to servicing operations, squeezing overall profit margins."
         }
       ],
-      "my_take_heading": "Escrow resets are the new subprime shock",
-      "my_take": "Borrowers do not default because their interest rate changed; they default because insurance doubled overnight.",
-      "action_lo": "Calculate potential insurance hikes during pre-approval to test borrower budget resiliency.",
-      "action_realtor": "Warn buyers in high-risk zones that initial monthly escrow estimates will likely reset higher.",
-      "cta_question": "Are your loan officers analyzing post-closing escrow sustainability before clear to close?"
+      "my_take_heading": "High purchase volume cannot mask credit risk",
+      "my_take": "Chasing purchase volume by stretching FHA credit limits works fine until defaults spike and underwriting overlays shut the door.",
+      "action_lo": "Structure FHA files with lower debt ratios and stronger compensating factors to avoid automated underwriting rejections.",
+      "action_realtor": "Encourage FHA buyers to maintain post-closing cash reserves rather than maxing out their purchase budget.",
+      "cta_question": "How is your team adjusting FHA qualification standards ahead of rising delinquency projections?"
     },
     {
-      "slug": "lumber-drops-carrying-costs",
-      "title": "Cheap lumber will not lower new home prices",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/lumber-drop-home-prices/",
-      "cover_text": "Why cheap lumber will not lower home prices",
-      "caption": "Headlines celebrate cheaper lumber, but builders know the truth. A 10.9% drop in lumber costs saves roughly $800 per home, but rising interest rates and project delays add over $13,000 in carrying costs per home. Time is literally money in homebuilding. When a file hits underwriting, long build cycles mean extended rate locks, potential appraisal recertifications, and shifting borrower qualifications. An $800 material drop does not give builders room to slash home prices when financing drag is ten times larger. Smart originators must structure financing solutions that protect buyers from timeline delays. How are your builder accounts addressing inventory carrying costs?\n\nSource : https://tinyurl.com/2a7btqx8\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #homebuying",
+      "slug": "nfip-flood-insurance-lapse",
+      "title": "Federal Flood Insurance Program Faces December Lapse",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/138486/nfip-flood-insurance-lapse-december-2026",
+      "cover_text": "Pending flood insurance lapse threatens December closings",
+      "caption": "The National Flood Insurance Program faces a policy lapse after Friday, Dec. 11, 2026, unless Congress takes immediate legislative action. Without reauthorization, the federal program cannot issue new insurance policies or renew existing coverage for property owners. For homes located in special flood hazard areas, this legislative delay creates a complete roadblock at funding. Underwriters will not release a final clear-to-close without a valid, active flood insurance binder in the loan file. Mortgage origination teams and real estate agents must proactively audit their active pipelines, identify affected flood zone properties, and evaluate private flood insurance options before closing dates slip away.\n\nSource : https://tinyurl.com/24n8rb4e\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#housingmarket",
         "#realestateagent",
-        "#homebuying"
-      ],
-      "hook_tag": "Construction Math",
-      "hook": "Why an 11% drop in lumber costs changes almost nothing for buyers.",
-      "what_happened_heading": "Lumber savings get erased by interest",
-      "what_happened": "A 10.9% drop in lumber prices saves roughly $800 per home build. However, high interest rates and construction delays add over $13,000 per property.",
-      "breakdown": [
-        {
-          "heading": "Material drops look good in headlines",
-          "body": "An $800 savings on framing material feels like progress. Yet framing is only one small piece of total vertical construction cost."
-        },
-        {
-          "heading": "Time eats builder margins quickly",
-          "body": "Carrying costs, driven by construction loan interest and cycle delays, stack up fast. Extra months in construction devour material savings."
-        },
-        {
-          "heading": "Underwriting focuses on appraisal timelines",
-          "body": "Here is what this actually changes when a file hits underwriting: extended construction delays force rate lock extensions and updated property appraisals."
-        },
-        {
-          "heading": "End prices reflect financing drag",
-          "body": "Builders cannot lower final list prices when holding costs increase by $13,000. Financing expense outweighs raw material deflation."
-        }
-      ],
-      "my_take_heading": "Speed matters more than raw materials",
-      "my_take": "A builder saving money on lumber while losing money on cycle time is just leaking capital faster.",
-      "action_lo": "Offer extended rate lock options tailored for new construction completion delays.",
-      "action_realtor": "Focus buyer negotiations on builder rate buydowns rather than asking for price cuts.",
-      "cta_question": "How are your builder partners managing extended inventory carrying costs this quarter?"
-    },
-    {
-      "slug": "investor-dscr-lending-surge",
-      "title": "Investor DSCR volume surges while purchase volume plummets",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/mortgage-locks-are-down-30-investor-lending-bucking-trend",
-      "cover_text": "Retail lending fell while investor loans spiked",
-      "caption": "While standard retail mortgage locks fell nearly 30% year over year in November, investor lending is taking off. Investor and DSCR (a loan based on rental property income rather than borrower income) loan volume jumped an estimated 23%. While regular home buyers sit on the sidelines due to high interest rates, real estate investors are actively acquiring cash-flowing assets. When a file hits underwriting, DSCR loans bypass traditional W-2 income verification and focus strictly on property lease revenues and market rent appraisals. Originators who rely solely on primary residences are leaving business on the table. Are you seeing an increase in investor business in your local market?\n\nSource : https://tinyurl.com/2axgz5qg\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateinvesting",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#realestateinvesting"
-      ],
-      "hook_tag": "Pipeline Trends",
-      "hook": "Why investor loan volume is rising while traditional lock volume crashes.",
-      "what_happened_heading": "Investor loans defy the market crash",
-      "what_happened": "Total mortgage rate locks fell nearly 30% year over year in November. Conversely, investor and DSCR loan volume surged by 23%.",
-      "breakdown": [
-        {
-          "heading": "Traditional buyers remain sidelined",
-          "body": "Purchase locks fell 10% as high rates deterred standard homebuyers. Retail purchase pipelines continue to contract across all major markets."
-        },
-        {
-          "heading": "Investors leverage business cash flow",
-          "body": "Investors rely on DSCR (a loan evaluated on rental property cash flow rather than personal tax returns) to expand portfolios despite high interest costs."
-        },
-        {
-          "heading": "Underwriting analyzes lease agreements",
-          "body": "Here is what this actually changes when a file hits underwriting: instead of verifying borrower W-2s, we scrutinize lease terms and appraiser market rent schedules."
-        },
-        {
-          "heading": "Non-QM products sustain LO income",
-          "body": "Loan officers shifting focus toward investor business are offsetting the deep decline in traditional owner-occupied originations."
-        }
-      ],
-      "my_take_heading": "Investor capital replaces sidelined consumers",
-      "my_take": "When consumer buyers step back, professional capital steps in to clear the market.",
-      "action_lo": "Build expertise in DSCR guidelines to diversify away from shrinking retail purchase pipelines.",
-      "action_realtor": "Target real estate investor networks with inventory cash-flow analyses.",
-      "cta_question": "What percentage of your current loan pipeline comes from non-QM investor products?"
-    },
-    {
-      "slug": "uwm-zero-down-dpa-competition",
-      "title": "UWM launches zero-down DPA to target credit-challenged buyers",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/uwm-raises-stakes-competition-zero-down-buyers",
-      "cover_text": "Zero down FHA returns for 600 FICOs",
-      "caption": "Down payment barriers are getting targeted directly. United Wholesale Mortgage introduced two new DPA (down payment assistance) programs, offering an FHA option for credit scores down to 600 with a second mortgage forgivable after three years. Cash to close remains the biggest obstacle for first-time buyers. When a file hits underwriting, secondary financing requires strict compliance with combined LTV (loan amount compared to value) limits and specific program guidelines. While these loans help buyers enter the market without draining savings, originators must carefully evaluate borrower debt capacity. Is your team seeing high demand for zero-down FHA options?\n\nSource : https://tinyurl.com/25ejqn9r\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #loanofficer #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#firsttimehomebuyer",
-        "#loanofficer",
         "#mortgagebroker"
       ],
-      "hook_tag": "Product Expansion",
-      "hook": "Why zero-down FHA programs are returning for lower credit score buyers.",
-      "what_happened_heading": "UWM introduces new zero-down options",
-      "what_happened": "United Wholesale Mortgage launched two down payment assistance options, including an FHA loan down to a 600 minimum credit score. The second mortgage is forgivable after three years.",
+      "hook_tag": "Closing Delay",
+      "hook": "A lapse in federal flood insurance could stall pipeline closings.",
+      "what_happened_heading": "Congress deadline threatens flood policy renewals",
+      "what_happened": "The National Flood Insurance Program (NFIP) cannot write or renew policies after Friday, Dec. 11, 2026, unless Congress passes an extension. House-passed extension legislation remains pending, leaving flood-zone property transactions in jeopardy.",
       "breakdown": [
         {
-          "heading": "Upfront cost remains main barrier",
-          "body": "Buyers continue struggling with cash to close. Second mortgages covering down payments help bypass key savings obstacles for entry-level buyers."
+          "heading": "Statutory authorization rules",
+          "body": "Without active congressional reauthorization, the federal program cannot issue new insurance policies or renew expiring coverage."
         },
         {
-          "heading": "Forgiveness terms add buyer value",
-          "body": "Forgiving the second mortgage after three years lowers long-term debt burdens, provided the borrower stays current on primary mortgage payments."
+          "heading": "Mandatory coverage requirements",
+          "body": "Lenders cannot fund loans on properties located in designated flood zones without verified, active flood insurance coverage."
         },
         {
-          "heading": "Underwriting checks subordinate liens",
-          "body": "Here is what this actually changes when a file hits underwriting: we evaluate combined LTV (loan amount versus home value) and verify DPA program eligibility rules strictly."
+          "heading": "Stopping files at approval",
+          "body": "Here's what this actually changes when a file hits underwriting: underwriters cannot issue a clear-to-close without an active insurance binder in hand."
         },
         {
-          "heading": "Brokers gain leverage against retail",
-          "body": "Independent wholesale brokers get a competitive edge over retail lenders who enforce stricter internal credit score overlays."
+          "heading": "Private market alternatives",
+          "body": "Borrowers may be forced to secure private flood insurance policies, which can carry higher premiums or stricter qualification guidelines."
         }
       ],
-      "my_take_heading": "Down payment assistance creates volume not equity",
-      "my_take": "Zero-down programs do not create wealth on day one; they create market access.",
-      "action_lo": "Market forgivable DPA options to renters who meet income and credit score criteria.",
-      "action_realtor": "Partner with wholesale brokers to market low-upfront-cash buyer strategies.",
-      "cta_question": "Will forgivable second mortgages drive real volume or higher early payment defaults?"
-    }
-  ],
-  "carousels_es": [
+      "my_take_heading": "Policy lapses turn smooth closings into pipeline bottlenecks",
+      "my_take": "Government program lapses are not just political noise; they are operational deadlocks that freeze loan closings instantly.",
+      "action_lo": "Audit all active pipeline files today to identify flood zone properties closing after the authorization deadline.",
+      "action_realtor": "Check flood zone designations early and request flood insurance binders immediately upon contract acceptance.",
+      "cta_question": "Is your team auditing flood zone files to prevent emergency funding delays this month?"
+    },
     {
-      "slug": "fixed-rate-escrow-shocks",
-      "title": "Los aumentos de seguros están destruyendo la estabilidad de los créditos fijos",
+      "slug": "gen-x-retirement-savings-gap",
+      "title": "Gen X Retirement Shortfall Highlights Home Equity Options",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/homeowners-insurance-escrow-payments/",
-      "cover_text": "Tu pago fijo no es realmente fijo",
-      "caption": "¿Crees que un crédito a tasa fija garantiza un pago mensual invariable? No es así. Cotality estima que el 65 % de las cuentas de escrow (para impuestos y seguros) tendrán déficit en 2026. El faltante promedio será de $2,157 por hogar. El capital e intereses siguen fijos, pero el alza de primas de seguros obliga a los prestamistas a ajustar el pago mensual. Cuando el expediente llega al asesor, solo calificamos con los números de hoy. Un comprador con DTI ajustado ahora podría sobrepasar su límite financiero el próximo año. Los profesionales del crédito deben advertir a sus clientes sobre la volatilidad del costo total de la vivienda. Comparte cómo tu equipo está preparando los pipelines para estos ajustes de escrow.\n\nFuente : https://tinyurl.com/2d4crbss\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
+      "source_url": "https://www.housingwire.com/articles/gen-x-retirement-savings-gap/",
+      "cover_text": "Gen X retirement deficits put home equity center stage",
+      "caption": "Only 17% of Generation X survey respondents report saving enough for retirement, while 75% point to rising costs as their main obstacle. With traditional retirement accounts falling short, home equity is emerging as a critical financial lifeline for mature homeowners. Cash-out refinances, home equity lines of credit, and reverse mortgages allow borrowers to convert long-term property appreciation into usable liquid cash. However, underwriting near-retirees requires strict verification of ongoing qualifying income and debt ratios. Mortgage professionals and real estate advisors who help clients safely restructure housing wealth will create long-term client retention and position themselves as trusted financial partners.\n\nSource : https://tinyurl.com/253whzhv\n#SafetrustMortgage #MortgageIntelligenceDaily #homebuying #realestateinvesting #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#housingmarket",
+        "#homebuying",
+        "#realestateinvesting",
         "#loanofficer"
       ],
-      "hook_tag": "Escrow Risk",
-      "hook": "Por qué los prestatarios a tasa fija enfrentarán fuertes choques de pago en 2026.",
-      "what_happened_heading": "Déficits de escrow afectan a dos tercios de los clientes",
-      "what_happened": "Cotality proyecta que el 65 % de las cuentas de escrow tendrán déficit en 2026. El hueco promedio será de $2,157, lo que obligará a subir los pagos mensuales.",
+      "hook_tag": "Equity Strategy",
+      "hook": "Retirement savings gaps are forcing Gen X to tap home equity.",
+      "what_happened_heading": "Survey highlights severe savings shortfall among Gen X",
+      "what_happened": "A new survey reveals that only 17% of Gen X respondents believe they are saving enough for retirement, with 75% citing rising costs as a primary barrier. Industry analysts suggest home equity could serve as a vital lifeline to fill the savings gap.",
       "breakdown": [
         {
-          "heading": "Las primas de seguros generan el déficit",
-          "body": "El aumento de las primas de seguros eleva el escrow (cuenta para impuestos y seguros) a déficit. Los prestamistas deben subir la cobranza mensual para cubrirlo."
+          "heading": "The savings shortfall reality",
+          "body": "Rising everyday living expenses have severely limited Gen X's capacity to build traditional retirement investment accounts."
         },
         {
-          "heading": "El asesor calcula solo la deuda actual",
-          "body": "Esto es lo que cambia al llegar a asesoría: aprobamos con los impuestos y seguros de hoy, no con los incrementos proyectados de mañana."
+          "heading": "Real estate holds the wealth",
+          "body": "While cash savings fall short, long-term homeowners hold substantial unencumbered equity built over decades of home appreciation."
         },
         {
-          "heading": "Choques de pago aumentan el riesgo de incumplimiento",
-          "body": "Un déficit de $2,157 crea doble presión. El comprador debe pagar el faltante anterior y la prima futura más alta al mismo tiempo."
+          "heading": "Underwriting cash-out challenges",
+          "body": "Here's what this actually changes when a file hits underwriting: verifying qualifying income for near-retirees taking cash-out refis requires strict debt ratio checks."
         },
         {
-          "heading": "Las tasas fijas no congelan los pagos",
-          "body": "Capital e intereses quedan fijos, pero los componentes de escrow varían. Los clientes confunden la tasa fija con un pago mensual garantizado."
+          "heading": "Strategic equity extraction",
+          "body": "Borrowers are evaluating cash-out refinances, HELOCs, and reverse mortgages to consolidate high-interest debt and fund retirement needs."
         }
       ],
-      "my_take_heading": "Los reajustes de escrow son la nueva sacudida subprime",
-      "my_take": "Los clientes no incumplen porque cambie su tasa; incumplen porque el seguro se duplicó de la noche a la mañana.",
-      "action_lo": "Calcula posibles subidas de seguros durante la pre‑aprobación para probar la resiliencia del presupuesto del cliente.",
-      "action_realtor": "Advierte a compradores en zonas de alto riesgo que la estimación inicial de escrow probablemente se reajustará al alza.",
-      "cta_question": "¿Tus oficiales de crédito analizan la sostenibilidad del escrow después del cierre antes de autorizar el cierre?"
-    },
-    {
-      "slug": "lumber-drops-carrying-costs",
-      "title": "La madera barata no bajará los precios de casas nuevas",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/lumber-drop-home-prices/",
-      "cover_text": "Por qué la madera barata no reduce precios",
-      "caption": "Los titulares celebran la madera más barata, pero los constructores saben la realidad. Un descenso del 10.9 % en costos de madera ahorra unos $800 por casa, pero el alza de tasas y los retrasos añaden más de $13,000 en costos de mantenimiento por vivienda. En construcción, el tiempo es dinero. Cuando el expediente llega al asesor, los ciclos largos implican extensiones de bloqueo de tasa, recertificaciones de tasación y cambios en la calificación del comprador. Un ahorro de $800 en material no permite a los constructores bajar precios cuando el costo financiero es diez veces mayor. Los originadores deben estructurar soluciones que protejan al comprador de demoras. ¿Cómo están manejando tus cuentas de constructor los costos de inventario?\n\nFuente : https://tinyurl.com/2a7btqx8\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateagent",
-        "#homebuying"
-      ],
-      "hook_tag": "Construction Math",
-      "hook": "Por qué una caída del 11 % en madera cambia casi nada para el comprador.",
-      "what_happened_heading": "Ahorro de madera se anula con intereses",
-      "what_happened": "Una caída del 10.9 % en precios de madera ahorra unos $800 por casa. Sin embargo, altas tasas y retrasos añaden más de $13,000 por propiedad.",
-      "breakdown": [
-        {
-          "heading": "Los ahorros de material lucen bien en los titulares",
-          "body": "Un ahorro de $800 en enmarcado parece progreso, pero el enmarcado es solo una pequeña parte del costo total de construcción."
-        },
-        {
-          "heading": "El tiempo devora rápidamente los márgenes",
-          "body": "Los costos de mantenimiento, impulsados por intereses del préstamo de construcción y demoras, se acumulan rápido. Meses extra comen los ahorros de material."
-        },
-        {
-          "heading": "El asesor se enfoca en los plazos de tasación",
-          "body": "Esto es lo que cambia al llegar a asesoría: retrasos extensos obligan a extender bloqueos de tasa y a actualizar tasaciones de la propiedad."
-        },
-        {
-          "heading": "Los precios finales reflejan el arrastre financiero",
-          "body": "Los constructores no pueden bajar precios de lista cuando los costos de mantenimiento aumentan $13,000. El gasto financiero supera la deflación del material."
-        }
-      ],
-      "my_take_heading": "La velocidad importa más que los materiales",
-      "my_take": "Un constructor que ahorra en madera pero pierde por tiempo está drenando capital más rápido.",
-      "action_lo": "Ofrece opciones de bloqueo de tasa extendido diseñadas para retrasos en la finalización de nuevas construcciones.",
-      "action_realtor": "Enfoca la negociación del comprador en reducciones de tasa del constructor, no en recortes de precio.",
-      "cta_question": "¿Cómo están tus socios constructores gestionando los costos de inventario prolongados este trimestre?"
-    },
-    {
-      "slug": "investor-dscr-lending-surge",
-      "title": "El volumen de préstamos DSCR para inversionistas se dispara mientras caen los de compra",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/mortgage-locks-are-down-30-investor-lending-bucking-trend",
-      "cover_text": "Los préstamos al detalle cayeron, los de inversionista subieron",
-      "caption": "Mientras los bloqueos de hipotecas tradicionales cayeron casi un 30 % año con año en noviembre, los préstamos a inversionistas están en auge. El volumen de préstamos para inversionistas y DSCR (préstamo basado en ingresos de alquiler, no en ingresos del comprador) subió un 23 % estimado. Los compradores tradicionales se quedan al margen por las altas tasas, mientras los inversionistas adquieren activos que generan flujo de efectivo. Cuando el expediente llega al asesor, los préstamos DSCR omiten la verificación tradicional de ingresos W‑2 y se centran en los ingresos de los contratos de alquiler y en las tasaciones de rentas de mercado. Los originadores que solo atienden residencias principales están dejando negocio sobre la mesa. ¿Ves más negocio de inversionista en tu mercado local?\n\nFuente : https://tinyurl.com/2axgz5qg\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateinvesting",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#realestateinvesting"
-      ],
-      "hook_tag": "Pipeline Trends",
-      "hook": "Por qué el volumen de préstamos a inversionistas sube mientras los bloqueos tradicionales se desploman.",
-      "what_happened_heading": "Los préstamos a inversionistas desafían la caída del mercado",
-      "what_happened": "Los bloqueos de tasas hipotecarias totales cayeron casi un 30 % año con año en noviembre. En contraste, el volumen de préstamos a inversionistas y DSCR subió un 23 %.",
-      "breakdown": [
-        {
-          "heading": "Los compradores tradicionales siguen al margen",
-          "body": "Los bloqueos de compra cayeron 10 % porque las altas tasas ahuyentan a los compradores habituales. Los pipelines de compra minorista siguen contrayéndose."
-        },
-        {
-          "heading": "Los inversionistas aprovechan el flujo de efectivo",
-          "body": "Los inversionistas usan DSCR (préstamo evaluado por flujo de alquiler, no por declaraciones personales) para ampliar carteras pese a los altos costos de interés."
-        },
-        {
-          "heading": "El asesor analiza los contratos de alquiler",
-          "body": "Esto es lo que cambia al llegar a asesoría: en vez de verificar W‑2, revisamos los términos de los contratos de alquiler y las tablas de rentas de mercado del tasador."
-        },
-        {
-          "heading": "Los productos Non‑QM sostienen ingresos de los oficiales",
-          "body": "Los oficiales que enfocan su negocio en inversionistas compensan la fuerte caída de originaciones para ocupación propia."
-        }
-      ],
-      "my_take_heading": "El capital inversionista reemplaza a los consumidores relegados",
-      "my_take": "Cuando los compradores consumidores retroceden, el capital profesional entra para mantener el mercado activo.",
-      "action_lo": "Desarrolla expertise en lineamientos DSCR para diversificarte de los pipelines de compra minorista en contracción.",
-      "action_realtor": "Apunta a redes de inversionistas inmobiliarios con análisis de flujo de efectivo de inventario.",
-      "cta_question": "¿Qué porcentaje de tu pipeline actual proviene de productos investor Non‑QM?"
-    },
-    {
-      "slug": "uwm-zero-down-dpa-competition",
-      "title": "UWM lanza DPA sin enganche para compradores con crédito limitado",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/uwm-raises-stakes-competition-zero-down-buyers",
-      "cover_text": "Cero enganche FHA vuelve para puntajes 600",
-      "caption": "Los obstáculos del enganche se están atacando directamente. United Wholesale Mortgage presentó dos nuevos programas DPA (asistencia para el pago inicial), ofreciendo una opción FHA para puntajes de crédito desde 600 con una segunda hipoteca perdonable después de tres años. El efectivo para cerrar sigue siendo la mayor barrera para compradores primerizos. Cuando el expediente llega al asesor, la financiación secundaria exige cumplir estrictamente los límites combinados de LTV y las normas del programa. Aunque estos préstamos facilitan la entrada al mercado sin agotar ahorros, los originadores deben evaluar cuidadosamente la capacidad de deuda del comprador. ¿Tu equipo ve alta demanda de opciones FHA sin enganche?\n\nFuente : https://tinyurl.com/25ejqn9r\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #loanofficer #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#firsttimehomebuyer",
-        "#loanofficer",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Product Expansion",
-      "hook": "Por qué los programas FHA sin enganche regresan para compradores con crédito bajo.",
-      "what_happened_heading": "UWM presenta nuevas opciones sin enganche",
-      "what_happened": "United Wholesale Mortgage lanzó dos opciones DPA, incluida una FHA con puntaje mínimo de 600. La segunda hipoteca se perdona tras tres años.",
-      "breakdown": [
-        {
-          "heading": "El costo inicial sigue siendo la mayor barrera",
-          "body": "Los compradores siguen luchando con el efectivo para cerrar. Las segundas hipotecas que cubren el enganche ayudan a sortear ese obstáculo clave."
-        },
-        {
-          "heading": "Los términos de perdón añaden valor al comprador",
-          "body": "Perdonar la segunda hipoteca después de tres años reduce la carga de deuda a largo plazo, siempre que el cliente mantenga al día el pago principal."
-        },
-        {
-          "heading": "El asesor revisa los gravámenes subordinados",
-          "body": "Esto es lo que cambia al llegar a asesoría: evaluamos el LTV combinado y verificamos estrictamente las reglas de elegibilidad del programa DPA."
-        },
-        {
-          "heading": "Los brokers ganan ventaja sobre el retail",
-          "body": "Los brokers mayoristas independientes obtienen ventaja competitiva frente a prestamistas retail que aplican superposiciones de puntaje más estrictas."
-        }
-      ],
-      "my_take_heading": "La asistencia al pago inicial genera volumen, no patrimonio",
-      "my_take": "Los programas sin enganche no crean riqueza al día, crean acceso al mercado.",
-      "action_lo": "Promociona opciones DPA perdonables a inquilinos que cumplan con ingresos y puntaje de crédito.",
-      "action_realtor": "Alíate con brokers mayoristas para ofrecer estrategias de compra con bajo efectivo inicial.",
-      "cta_question": "¿Los segundos préstamos perdonables generarán volumen real o más incumplimientos tempranos?"
+      "my_take_heading": "Home equity is no longer optional for retirement planning",
+      "my_take": "Gen X isn't just tapping home equity for renovations; they are using real estate wealth to rescue underfunded retirement plans.",
+      "action_lo": "Educate Gen X clients on cash-out refinance and equity line options before they leave the full-time workforce.",
+      "action_realtor": "Position downsizing or equity-up buying strategies for older homeowners looking to reduce monthly housing costs.",
+      "cta_question": "Are you positioning equity extraction strategies for Gen X clients facing retirement gaps?"
     }
   ]
 }
