@@ -168,5 +168,175 @@
       "action_realtor": "Educate clients on bank portfolio products for complex borrower profiles that standard agency underwriting rejects.",
       "cta_question": "Will bank balance sheets reclaim dominant mortgage share from non-banks in 2027?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "flood-insurance-shutdown-risk",
+      "title": "La trampa del cierre gubernamental en tus zonas de inundación",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/flood-insurance-deadline-puts-pending-closings-risk",
+      "cover_text": "Por qué los tratos pendientes en zonas de inundación corren riesgo",
+      "caption": "Un cierre del gobierno bloquea los cierres de hipotecas. Los grupos del sector advierten que alrededor de 1,300 ventas de casa al día dependen del NFIP (National Flood Insurance Program). Cuando la autorización del NFIP caduca, FEMA no puede emitir nuevas pólizas. En la asesoría eso significa un paro total porque no se puede dar un \"clear to close\" sin una cobertura activa. Mientras todos hablan de tasas de interés o empleados federales, el cumplimiento de la propiedad es lo que realmente mata los tratos en la mesa de cierre. Los oficiales de crédito deben revisar hoy sus reportes de pipeline e identificar cada propiedad en zona de inundación. Los agentes inmobiliarios deben ajustar las expectativas de sus clientes sobre fechas de cierre.\n\nFuente : https://tinyurl.com/25fqtk5n\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #housingmarket #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#housingmarket",
+        "#loanofficer"
+      ],
+      "hook_tag": "Pipeline Risk",
+      "hook": "Un cierre del gobierno podría congelar 1,300 ventas de casa cada día.",
+      "what_happened_heading": "El Congreso tiene una fecha límite crítica para el seguro de inundación",
+      "what_happened": "El Congreso debe extender el NFIP (National Flood Insurance Program) antes de que su autorización expire a la medianoche del viernes. Los grupos del sector advierten que unas 1,300 ventas diarias dependen del seguro NFIP para cerrar.",
+      "breakdown": [
+        {
+          "heading": "La brecha de autorización del NFIP",
+          "body": "Si el Congreso deja que el programa caduque, FEMA no podrá emitir ni renovar pólizas de inundación durante el cierre."
+        },
+        {
+          "heading": "El paro total en la asesoría",
+          "body": "Los asesores no pueden dar un \"clear to close\" sin prueba de cobertura activa. Si el NFIP se pausa, el expediente se detiene."
+        },
+        {
+          "heading": "Límites del seguro privado de inundación",
+          "body": "Cambiar a un seguro privado lleva tiempo y suele costar más, lo que afecta el DTI del prestatario."
+        },
+        {
+          "heading": "Amenazas a la expiración de bloqueos de tasa",
+          "body": "Al retrasarse la fecha de cierre, los compradores pueden perder su bloqueo de tasa y pagar cargos de extensión."
+        }
+      ],
+      "my_take_heading": "El seguro de inundación es el asesino silencioso de tratos",
+      "my_take": "Todos temen a las tasas en un cierre, pero son los problemas de cumplimiento, como los bonos NFIP, los que realmente congelan los archivos de \"clear to close\".",
+      "action_lo": "Revisa hoy tu pipeline activo e identifica propiedades que necesiten cobertura NFIP y procura vincularlas de inmediato.",
+      "action_realtor": "Verifica en las divulgaciones del vendedor si la propiedad está en zona de inundación y avisa a los compradores sobre posibles retrasos si el NFIP caduca.",
+      "cta_question": "¿Cómo está manejando tu equipo las fechas de cierre para propiedades en zona de inundación esta semana?"
+    },
+    {
+      "slug": "cfpb-mortgage-servicing-rule-2027",
+      "title": "El giro de $2 mil millones del CFPB en servicería",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/cfpb-eases-servicing-rules-projects-2-billion-annual-industry-savings",
+      "cover_text": "CFPB flexibiliza reglas y ahorra $2 bn",
+      "caption": "El CFPB aprobó una regla de servicería que permite a los servicers ofrecer mitigación de pérdidas (opciones de alivio) aun con solicitudes incompletas. Se estima que este cambio ahorrará más de $2 mil millones al año y evitará 14,000 ejecuciones hipotecarias cada año. Antes, los asesores en departamentos de servicería estaban atrapados esperando cada documento antes de revisar un caso. La velocidad importa más que la perfección documental cuando un préstamo se dirige al incumplimiento. La regla corta la burocracia y permite a los prestamistas conservar valor de servicería mientras mantienen a los propietarios en sus casas.\n\nFuente : https://tinyurl.com/25h3b5d5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #homebuying #realestateinvesting",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#homebuying",
+        "#realestateinvesting"
+      ],
+      "hook_tag": "Servicing Update",
+      "hook": "El CFPB acaba de dar a los servicers una línea de vida de $2 bn al año.",
+      "what_happened_heading": "CFPB simplifica guías de servicería en incumplimiento",
+      "what_happened": "El CFPB aprobó una regla que permite a los servicers ofrecer mitigación de pérdidas con solicitudes incompletas. La agencia estima $2 bn de ahorro anual y 14,000 ejecuciones evitadas al año.",
+      "breakdown": [
+        {
+          "heading": "Eliminando cuellos de botella de papeles",
+          "body": "Antes los servicers tenían que reunir paquetes completos antes de ofrecer ciertos planes, alargando los tiempos de solución."
+        },
+        {
+          "heading": "Asesoría agilizada en mitigación",
+          "body": "Los asesores ahora pueden aprobar alivios dirigidos sin esperar cada talón de pago faltante."
+        },
+        {
+          "heading": "Previniendo ejecuciones innecesarias",
+          "body": "El CFPB proyecta que la regla evitará aproximadamente 14,000 ejecuciones al acelerar la ayuda temprana."
+        },
+        {
+          "heading": "Reducción de costos operativos",
+          "body": "Los servicers gastan mucho menos en recolección de documentos y seguimiento de cumplimiento, ahorrando más de $2 bn al año."
+        }
+      ],
+      "my_take_heading": "Velocidad en mitigación supera la perfección documental",
+      "my_take": "Durante años la rigidez de papeles empujó a prestatarios viables al incumplimiento. Permitir alivio con solicitudes incompletas mantiene familias en casa y corta costos del servicer.",
+      "action_lo": "Informa a tu base de clientes pasados que ahora los servicers tienen opciones más rápidas si enfrentan dificultades financieras.",
+      "action_realtor": "Alíate con propietarios en apuros temprano, sabiendo que los servicers cuentan con herramientas flexibles para evitar ejecuciones rápidas.",
+      "cta_question": "¿Crees que estas nuevas reglas reducirán significativamente tus costos por morosidad el próximo año?"
+    },
+    {
+      "slug": "investor-home-purchases-q3",
+      "title": "Por qué los inversionistas ahora controlan el 33 % de las compras",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/investors-home-purchases-q3-2026/",
+      "cover_text": "Inversionistas compran 33 % de casas en mercado lento",
+      "caption": "Los inversionistas representaron el 33 % de todas las compras de casa, adquiriendo cerca de 326,000 propiedades mientras las ventas totales bajaron un 6 %. La narrativa común dice que los inversionistas superan a las familias comunes. Pero al revisar los datos de asesoría, los compradores minoristas fueron desplazados por tasas altas y requisitos estrictos de DTI. Los inversionistas llenaron el vacío usando efectivo o préstamos DSCR (debt-service coverage ratio) que se enfocan en el flujo de caja de la propiedad, no en los ingresos del comprador. Si quieres crecer tu pipeline en un mercado lento, debes entender la financiación de inversionistas y atender a este segmento resistente.\n\nFuente : https://tinyurl.com/26bhok76\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #housingmarket #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateinvesting",
+        "#housingmarket",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Market Analysis",
+      "hook": "Los inversionistas compraron una de cada tres casas vendidas el último trimestre.",
+      "what_happened_heading": "Inversionistas capturan un tercio de las compras",
+      "what_happened": "Los inversionistas representaron el 33 % de las compras en un mercado lento, adquiriendo cerca de 326,000 casas. Mientras tanto, el volumen total de ventas trimestrales cayó aproximadamente un 6 %.",
+      "breakdown": [
+        {
+          "heading": "Compradores minoristas al margen",
+          "body": "Tasas altas y restricciones de asequibilidad empujaron a los compradores convencionales fuera del mercado, reduciendo ventas en un 6 %."
+        },
+        {
+          "heading": "Aprovechando la realidad de precios",
+          "body": "Los inversionistas ingresaron con capital, comprando casi 326,000 casas mientras los compradores tradicionales luchaban con los pagos mensuales."
+        },
+        {
+          "heading": "Asesoría de productos de flujo de caja",
+          "body": "Los inversionistas usan cada vez más préstamos DSCR, que califican la propiedad por ingresos de alquiler en vez de declaraciones personales."
+        },
+        {
+          "heading": "Cambio en absorción de inventario",
+          "body": "Un tercio del inventario de nivel de entrada desaparece en carteras de alquiler en vez de generar patrimonio de vivienda primaria."
+        }
+      ],
+      "my_take_heading": "Los inversionistas no superan, reemplazan a los compradores tradicionales",
+      "my_take": "Los compradores tradicionales ya no pierden guerras de ofertas; las tasas altas los sacaron del mercado, dejando a los inversionistas como los únicos ofertantes activos.",
+      "action_lo": "Domina los préstamos DSCR y productos para inversionistas y captura participación del mercado de compradores de portafolio inmobiliario.",
+      "action_realtor": "Enfócate en inversionistas locales de pequeño porte mientras los compradores tradicionales siguen limitados por la asequibilidad.",
+      "cta_question": "¿Qué porcentaje de tu pipeline actual proviene de inversionistas inmobiliarios?"
+    },
+    {
+      "slug": "bank-capital-rules-mortgage-competition",
+      "title": "Cómo las nuevas reglas bancarias cambian el poder en el mercado hipotecario",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/new-bank-capital-rules-could-reshape-mortgage-competition",
+      "cover_text": "Nuevas reglas de capital bancario redefinen la competencia",
+      "caption": "Los reguladores federales están relajando los requisitos de capital para bancos que poseen hipotecas residenciales y derechos de servicería. Durante años, los IMB (independent mortgage bankers) dominaban la originación porque regulaciones post‑crisis limitaban a los bancos comerciales. Ahora, menores cargos de capital permiten a los bancos mantener préstamos de portafolio a menor costo, mientras que las líneas de warehouse para no‑bancos no reciben alivio. Desde la perspectiva del asesor, esto significa que los productos de portafolio bancario con guías flexibles serán más agresivos. Los oficiales de crédito de no‑bancos necesitan socios bancarios estratégicos, y los agentes inmobiliarios deben vigilar nuevas opciones de préstamo de portafolio.\n\nFuente : https://tinyurl.com/23egrybj\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#realestateagent"
+      ],
+      "hook_tag": "Industry Shifts",
+      "hook": "Los reguladores federales están allanando el camino para que los bancos comerciales recobren hipotecas.",
+      "what_happened_heading": "Reguladores relajan requisitos de capital para bancos depositarios",
+      "what_happened": "Los reguladores federales están reduciendo los requisitos de capital para préstamos residenciales y servicería en bancos comerciales para impulsar la competencia. Sin embargo, no otorgaron trato preferencial de capital a las líneas de warehouse.",
+      "breakdown": [
+        {
+          "heading": "Nivelando el campo de juego",
+          "body": "Los IMB no‑bancos dominan ahora, pero requisitos de capital más bajos reducen el costo de que los bancos mantengan préstamos."
+        },
+        {
+          "heading": "Retornos de préstamo en balance",
+          "body": "Los bancos pueden sostener préstamos de portafolio más barato, creando productos competitivos que los no‑bancos no pueden igualar."
+        },
+        {
+          "heading": "Presión en líneas de warehouse",
+          "body": "Al no dar trato preferencial a financiamientos de warehouse, los reguladores mantienen costos altos para los no‑bancos que dependen de crédito depositario."
+        },
+        {
+          "heading": "Evolución de estándares de asesoría",
+          "body": "Los bancos pueden flexibilizar guías de portafolio más allá de los overlays rígidos de agencias."
+        }
+      ],
+      "my_take_heading": "Los bancos depositarios se preparan para reconquistar el mercado residencial",
+      "my_take": "Reducir requisitos de capital para hipotecas sin aliviar las líneas de warehouse ataca directamente a los no‑bancos en su fuente de financiamiento.",
+      "action_lo": "Construye relaciones con bancos comunitarios locales para ofrecer soluciones de portafolio que tu plataforma no‑banco no puede cubrir.",
+      "action_realtor": "Educa a tus clientes sobre productos de portafolio bancario para perfiles complejos que la asesoría tradicional rechaza.",
+      "cta_question": "¿Recuperarán los bancos su dominio hipotecario frente a los no‑bancos en 2027?"
+    }
   ]
 }
