@@ -168,5 +168,175 @@
       "action_realtor": "Coordinate closely with lenders to confirm buyer lock status and closing timelines before submitting purchase offers.",
       "cta_question": "Is your operational pipeline ready to handle sudden surges in contract activity?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "pending-sales-three-year-high-context",
+      "title": "Por qué el máximo de ventas pendientes en tres años no es lo que parece",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
+      "cover_text": "Por qué el dato de ventas engaña",
+      "caption": "Las ventas pendientes alcanzaron un máximo de tres años tras una leve baja en las tasas hipotecarias, pero no apresures tus pronósticos.\nCuando miras los expedientes como los analiza un asesor, una baja temporal de tasas no resuelve problemas de fondo como la alta relación deuda-ingreso (DTI) o los precios elevados. Lo que estamos viendo es solo el escape temporal de una demanda acumulada, no un cambio real en el acceso a la vivienda. Los oficiales de préstamo y agentes inmobiliarios astutos deben manejar las expectativas de sus clientes en lugar de perseguir el ruido semanal. Enfócate en mover tu lista de clientes y en estrategias claras de precio, en vez de confiar en los titulares para cerrar préstamos.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #mortgagerates #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#mortgagerates",
+        "#loanofficer"
+      ],
+      "hook_tag": "Realidad del mercado",
+      "hook": "Las ventas pendientes tocaron un máximo en 3 años. No celebres aún.",
+      "what_happened_heading": "Las ventas pendientes semanales alcanzaron un nuevo máximo",
+      "what_happened": "Las ventas pendientes de casas alcanzaron su punto más alto en tres años tras una leve baja en las tasas hipotecarias. Sin embargo, los analistas piden ver este repunte dentro del contexto general y no como un cambio permanente del mercado.",
+      "breakdown": [
+        {
+          "heading": "La estacionalidad distorsiona los picos semanales",
+          "body": "Una sola semana con tasas más bajas impulsa a compradores pausados a firmar al mismo tiempo. Esto crea un pico artificial más que un impulso sostenido."
+        },
+        {
+          "heading": "La realidad al evaluar el crédito",
+          "body": "Al evaluar un préstamo, bajadas breves de tasa no cambian la relación deuda-ingreso (DTI). Las solicitudes siguen fallando si las deudas continúan altas respecto al ingreso."
+        },
+        {
+          "heading": "La sensibilidad a la tasa tiene límites",
+          "body": "Una baja leve regresa a ciertos compradores temporalmente, pero la capacidad real de pago sigue apretada en la mayoría de los mercados principales del país."
+        },
+        {
+          "heading": "El inventario sigue siendo el verdadero cuello de botella",
+          "body": "Aunque suban los contratos pendientes, la falta de casas frena el volumen total de ventas, sin importar los movimientos a corto plazo en las tasas."
+        }
+      ],
+      "my_take_heading": "Las bajas de tasa generan ruido, no tendencias",
+      "my_take": "Una semana de crecimiento en ventas pendientes no es un giro en el mercado. Es solo demanda acumulada reaccionando a un alivio momentáneo.",
+      "action_lo": "Revisa de inmediato a tus clientes preaprobados para identificar a quienes ya califican con esta pequeña baja de tasa.",
+      "action_realtor": "Aconseja a los vendedores poner precios reales en lugar de asumir que regresó una ola masiva de compradores.",
+      "cta_question": "¿Estás viendo un cambio real en el entusiasmo de los compradores en tu mercado esta semana?"
+    },
+    {
+      "slug": "rate-drops-and-underwriting-dti",
+      "title": "Lo que una pequeña baja de tasa realmente hace al evaluar tu crédito",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
+      "cover_text": "Cómo pequeñas bajas de tasa afectan aprobaciones",
+      "caption": "Los titulares destacan un máximo de tres años en ventas pendientes tras una leve baja de tasas, pero los números dicen otra cosa.\nUna pequeña baja de tasa le ahorra al comprador unos pocos dólares al mes, lo cual raras veces cambia su relación deuda-ingreso (DTI) o logra aprobar un expediente ajustado. Este aumento se debe más a la psicología que a una verdadera mejora en la capacidad de compra. Compradores calificados que estaban esperando decidieron dar el paso. Para mantener las ventas en marcha, los oficiales de crédito deben revisar sus preaprobaciones actuales, mientras los agentes inmobiliarios se enfocan en compradores motivados que ya estaban listos para comprar.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #firsttimehomebuyer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#homebuying",
+        "#firsttimehomebuyer"
+      ],
+      "hook_tag": "La visión del asesor",
+      "hook": "Una baja de tasa suena muy bien, ¿pero aprueba tu crédito?",
+      "what_happened_heading": "Las ventas pendientes subieron tras las recientes bajas de tasa",
+      "what_happened": "Las ventas pendientes se dispararon a un máximo de tres años cuando las tasas cayeron ligeramente. Los expertos destacan que evaluar esta tendencia exige analizar los datos reales de los préstamos y no quedarse en los titulares.",
+      "breakdown": [
+        {
+          "heading": "La relación deuda-ingreso casi no cambia",
+          "body": "Una pequeña rebaja en la tasa reduce el pago mensual en muy pocos dólares, lo cual apenas mejora la relación deuda-ingreso (DTI) en casos ajustados."
+        },
+        {
+          "heading": "Las aprobaciones condicionales siguen trabadas",
+          "body": "Como asesor, una baja leve rara vez convierte una solicitud rechazada en aprobada sin que el cliente pague deudas o demuestre más fondos."
+        },
+        {
+          "heading": "Detonantes psicológicos frente a financieros",
+          "body": "El repunte en contratos pendientes es sobre todo psicológico; motiva a compradores listos a actuar, pero no hace viables préstamos que estaban fuera de alcance."
+        },
+        {
+          "heading": "El sistema automático de evaluación mantiene su firmeza",
+          "body": "Los sistemas de evaluación automatizada exigen buen historial de crédito y reservas. Una tasa más baja no garantiza una aprobación automática por sí sola."
+        }
+      ],
+      "my_take_heading": "Las reglas de aprobación no cambian por los titulares",
+      "my_take": "Las pequeñas bajas de tasa animan a compradores calificados a actuar, pero no hacen que solicitudes débiles aprueben mágicamente la evaluación del crédito.",
+      "action_lo": "Vuelve a correr el sistema de aprobación para los clientes que antes estaban al límite.",
+      "action_realtor": "Enfoca tu mercadeo en compradores preaprobados que solo necesitaban un pequeño empujón para hacer una oferta.",
+      "cta_question": "¿Cuántos clientes en tu lista se benefician de verdad con estas pequeñas bajas de tasa?"
+    },
+    {
+      "slug": "seller-expectations-vs-buyer-demand",
+      "title": "No dejes que el pico de ventas engañe a tus vendedores",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
+      "cover_text": "Por qué vendedores no deben subir precios hoy",
+      "caption": "Con las ventas pendientes en su nivel más alto en tres años, muchos vendedores querrán subir sus precios.\nEsa es una trampa peligrosa. Como sabe cualquiera que evalúa créditos hipotecarios, aunque un comprador entusiasmado ofrezca por encima del valor de mercado, la casa debe pasar el avalúo y cumplir el límite de préstamo a valor (LTV). Pequeñas bajas de tasa no aumentan al instante el presupuesto de todos los compradores. Los agentes inmobiliarios y oficiales de crédito deben educar a los vendedores sobre la realidad del mercado, para que fijen precios correctos que permitan vender y no dejen la propiedad estancada.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #housingmarket #realestateinvesting",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#housingmarket",
+        "#realestateinvesting"
+      ],
+      "hook_tag": "Estrategia de precios",
+      "hook": "¿Tentará el pico de ventas a vendedores a subir sus precios hoy?",
+      "what_happened_heading": "Pequeña baja de tasa dispara el repunte de ventas pendientes",
+      "what_happened": "Los datos muestran que las ventas pendientes semanales llegaron a un máximo de tres años tras una pequeña baja de tasas. Los expertos advierten que no se debe interpretar esta ganancia temporal como libertad para subir precios sin control.",
+      "breakdown": [
+        {
+          "heading": "Malinterpretar las señales de demanda a corto plazo",
+          "body": "Los vendedores ven noticias positivas y asumen que pueden subir precios, confundiendo una reacción breve a las tasas con la fortaleza real del mercado."
+        },
+        {
+          "heading": "Los avalúos pondrán el freno de mano",
+          "body": "Al evaluar un crédito, la tasación de la propiedad debe respaldar el precio acordado, sin importar el entusiasmo del comprador o los picos de ventas."
+        },
+        {
+          "heading": "El poder de compra sigue teniendo un límite",
+          "body": "Aun con tasas algo más bajas, los compradores siguen limitados por altos costos de vivienda y presupuestos ajustados en casi todos los rangos."
+        },
+        {
+          "heading": "El mercado absorbe viviendas según su precio",
+          "body": "El aumento en contratos pendientes se concentra en propiedades de precio inicial, mientras que las casas de precio medio y alto se mueven mucho más lento."
+        }
+      ],
+      "my_take_heading": "Los titulares traen euforia, los avalúos traen la realidad",
+      "my_take": "Un récord temporal de ventas pendientes no elimina la sensibilidad al precio de los compradores ni los límites de avalúo que exige el préstamo.",
+      "action_lo": "Trabaja junto a los agentes inmobiliarios para mostrar desgloses de pagos mensuales antes de definir el precio de salida.",
+      "action_realtor": "Explica el contexto real de ventas a los vendedores para evitar precios irreales que terminen en reducciones más adelante.",
+      "cta_question": "¿Tus vendedores intentan subir precios motivados por las noticias recientes del mercado?"
+    },
+    {
+      "slug": "pipeline-strategy-pending-sales-surge",
+      "title": "Cómo aprovechar los aumentos temporales en la demanda de préstamos",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
+      "cover_text": "Convierte repuntes de ventas en cierres reales",
+      "caption": "Que las ventas pendientes logren un máximo en tres años demuestra lo sensibles que son los compradores a la tasa.\nSin embargo, los prospectos solo se convierten en ingresos si tu proceso de trabajo es impecable. Cuando el volumen sube rápido, los tiempos de revisión y aprobación del crédito se pueden alargar, poniendo en riesgo los plazos del contrato y el amarre de la tasa. Tras años evaluando expedientes de préstamo, la velocidad operativa y presentar la documentación completa desde el inicio es lo que separa a los mejores productores del resto. Optimiza tu proceso hoy mismo para asegurar que esas ventas pendientes se transformen en cierres reales.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #mortgagerates",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#mortgagerates"
+      ],
+      "hook_tag": "Gestión de clientes",
+      "hook": "Las ventas pendientes lograron un máximo en 3 años. Aquí tu plan.",
+      "what_happened_heading": "Las ventas pendientes crecen tras la pequeña baja de tasa",
+      "what_happened": "Las tasas hipotecarias bajaron levemente, impulsando las ventas pendientes semanales a su nivel más alto en tres años. Los analistas resaltan que la preparación operativa es mucho más importante que la especulación con las noticias.",
+      "breakdown": [
+        {
+          "heading": "Responder rápido hace ganar la venta",
+          "body": "Cuando las tasas bajan levemente, muchos compradores buscan asesoría al mismo tiempo. Responder de inmediato es la clave para convertir prospectos en clientes."
+        },
+        {
+          "heading": "Los tiempos de evaluación de crédito se alargarán",
+          "body": "Un aumento repentino de contratos puede saturar al departamento de aprobación, demorando el proceso si la documentación no está completa desde el primer día."
+        },
+        {
+          "heading": "La estrategia de amarre de tasa exige disciplina",
+          "body": "Dejar la tasa flotando durante bajas breves puede fallar si las tasas vuelven a subir antes de enviar la solicitud y amarrar el interés."
+        },
+        {
+          "heading": "Protege tu rentabilidad antes de perseguir volumen",
+          "body": "Los picos de trabajo deben gestionarse bien. Las solicitudes incompletas consumen tiempo de tu equipo sin generar cierres ni ingresos adicionales."
+        }
+      ],
+      "my_take_heading": "La rapidez de ejecución define las ganancias del negocio",
+      "my_take": "Los aumentos en ventas pendientes premian a los equipos con procesos rápidos y ordenados, y castigan a quienes demoran en asegurar las tasas.",
+      "action_lo": "Revisa tus solicitudes abiertas para verificar ingresos y activos antes de que venzan los amarres de tasa.",
+      "action_realtor": "Coordina con el prestamista para confirmar el estado de la tasa y los tiempos de cierre antes de enviar una oferta.",
+      "cta_question": "¿Está preparado tu equipo para manejar aumentos repentinos en la firma de contratos?"
+    }
   ]
 }
