@@ -168,5 +168,175 @@
       "action_realtor": "Stay close to your lending partners to ensure your pre-approvals rely on credit models that investors will actually buy.",
       "cta_question": "Do you expect investors to accept multiple credit scoring models smoothly, or will they roll out heavy overlays?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "fha-credit-score-shift",
+      "title": "Por qué el cambio de puntuación de crédito afecta más a la FHA de lo que crees",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/fha-credit-score-shift/",
+      "cover_text": "Cambio de puntuación FHA pronto",
+      "caption": "La transición a nuevos modelos de puntuación se viene a poner un dolor de cabeza enorme a los prestamistas. La FHA permite Classic FICO, VantageScore 4.0 o 10T desde el 1 de enero de 2027, pero la FHFA apunta a usar 10T a gran escala en septiembre de 2028. Esta brecha de tiempo obliga a los prestamistas a soportar dos sistemas de puntuación diferentes al mismo tiempo, rompiendo la lógica de procesamiento. Veamos qué significa realmente para tu flujo de trabajo.\n\nFuente : https://tinyurl.com/2d5f4967\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #firsttimehomebuyer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#mortgagebroker",
+        "#firsttimehomebuyer"
+      ],
+      "hook_tag": "Cambio de modelo",
+      "hook": "El cronograma de puntuación FHA está a punto de crear caos absoluto",
+      "what_happened_heading": "La FHA adelanta la fecha",
+      "what_happened": "La FHA permite Classic FICO, VantageScore 4.0 o 10T desde el 1 de enero de 2027. Mientras tanto, la FHFA apunta a usar 10T a gran escala en septiembre de 2028.",
+      "breakdown": [
+        {
+          "heading": "Desfase de cronograma",
+          "body": "La FHA te da una fecha límite 2027 y los préstamos convencionales siguen en 2028. Tus equipos de procesamiento tendrán que vivir en dos mundos de crédito distintos."
+        },
+        {
+          "heading": "Perfil de riesgo en underwriting",
+          "body": "Esto cambia lo que sucede cuando un expediente llega al underwriting: los modelos alternativos mostrarán perfiles de riesgo totalmente distintos para prestatarios marginales."
+        },
+        {
+          "heading": "Retraso en integración de software",
+          "body": "Tus sistemas de originación y underwriting automatizado necesitarán actualizaciones masivas para manejar varios marcos de puntuación sin fallar."
+        },
+        {
+          "heading": "Confusión del prestatario aumenta",
+          "body": "Los consumidores verán puntuaciones muy distintas entre su solicitud FHA y las opciones convencionales. Explicar esto pondrá a prueba a cada oficial de préstamos."
+        }
+      ],
+      "my_take_heading": "La trampa del doble estándar",
+      "my_take": "Operar dos líneas de tiempo de puntuación al mismo tiempo es un impuesto operativo que los prestamistas no pueden permitirse.",
+      "action_lo": "Comienza a educar a tus socios de referencia sobre cómo estos cambios de modelo de puntuación alterarán los límites de calificación de los prestatarios.",
+      "action_realtor": "Prepara a tus compradores para posibles variaciones de puntuación entre diferentes productos de préstamo a medida que se acerque la transición.",
+      "cta_question": "¿Cómo planea tu equipo de operaciones manejar la brecha de cronograma de puntuación 2027 versus 2028?"
+    },
+    {
+      "slug": "uwm-brokerx-licensing-prep",
+      "title": "Cómo el programa de preparación de licencias BrokerX de UWM puede ayudar a los dueños de corredurías a crecer",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/uwm-brokerx-licensing-prep/",
+      "cover_text": "Escalar una correduría es más difícil",
+      "caption": "El canal mayorista busca talento nuevo y los grandes jugadores están construyendo sus propios pipelines para resolver el problema. A través de iniciativas como el programa de preparación de licencias BrokerX de UWM, la industria intenta fabricar nuevo talento hipotecario desde cero. Pero obtener la licencia es solo el primer obstáculo. El verdadero reto es sobrevivir los primeros doce meses como nuevo oficial de préstamos sin ahogarse en costos de cumplimiento y originación. Veamos qué significa realmente este impulso de talento para tu P y L.\n\nFuente : https://tinyurl.com/258qpxde\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Crecimiento de canal",
+      "hook": "Los programas de licencias inundarán el mercado con nuevos oficiales, pero ¿sobrevivirán?",
+      "what_happened_heading": "UWM aborda la cadena de talento",
+      "what_happened": "United Wholesale Mortgage está abordando el crecimiento de canal a través de conversaciones ejecutivas enfocadas en dueños de corredurías construyendo y escalando sus negocios.",
+      "breakdown": [
+        {
+          "heading": "Parte superior del embudo",
+          "body": "Los programas de preparación de licencias eliminan la barrera de entrada para personas nuevas que quieren entrar al sector hipotecario."
+        },
+        {
+          "heading": "Realidad de underwriting",
+          "body": "Esto cambia lo que sucede cuando un expediente llega al underwriting: los nuevos oficiales presentan expedientes desordenados e incompletos que agotan tiempo y paciencia del asesor."
+        },
+        {
+          "heading": "Realidades de costos fijos",
+          "body": "Escalar una correduría no es solo sobre personal. Los costos fijos devoran tus márgenes si tus nuevos reclutas no cierran rápido."
+        },
+        {
+          "heading": "Brechas de entrenamiento expuestas",
+          "body": "Pasar el examen es fácil. Aprender los matices de las directrices y los cálculos de DTI requiere mentoría real."
+        }
+      ],
+      "my_take_heading": "La producción cura la incorporación",
+      "my_take": "Una licencia es solo un permiso para aprender. La verdadera prueba es si tu correduría puede sobrevivir al retraso de entrenamiento.",
+      "action_lo": "Si diriges un equipo, crea una lista de verificación estructurada de 30 días para que los nuevos reclutas no se detengan en el procesamiento.",
+      "action_realtor": "Pregunta a tus socios de correduría sobre sus pipelines de entrenamiento para saber que tus tratos no terminarán con un novato.",
+      "cta_question": "¿Están las tiendas de propietarios de corredurías haciendo lo suficiente para mentorear a los nuevos licenciatarios después de sus primeros diez cierres?"
+    },
+    {
+      "slug": "granular-housing-data-2027",
+      "title": "Por qué tu plan de negocio 2027 necesita datos de vivienda más granular",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/granular-housing-data-2027/",
+      "cover_text": "Los datos nacionales te mienten",
+      "caption": "Si sigues operando tu negocio con titulares nacionales de vivienda, estás volando a ciegas. Los datos de HousingWire revelan cómo el inventario, precios y ventas pendientes varían drásticamente dentro de una sola área metropolitana, demostrando que el mercado inmobiliario es hiperlocal. Un mercado que parece muerto en papel puede tener bolsillos de demanda intensa a solo tres códigos postales. Oficiales de préstamos de alto nivel y agentes de alto rendimiento deben dejar de mirar tendencias amplias y empezar a segmentar datos por bloques de vecindario. Veamos por qué los microdatos son la única forma de sobrevivir en el mercado actual.\n\nFuente : https://tinyurl.com/28cny6fq\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#realestateagent",
+        "#homebuying"
+      ],
+      "hook_tag": "Estrategia de datos",
+      "hook": "Los números nacionales son inútiles cuando cada vecindario cuenta una historia distinta",
+      "what_happened_heading": "Datos metro revelan divisiones ocultas",
+      "what_happened": "Los datos de HousingWire revelan cómo el inventario, precios y ventas pendientes varían dentro de una sola área metropolitana y por qué esas diferencias importan.",
+      "breakdown": [
+        {
+          "heading": "Ilusión macro",
+          "body": "Los promedios nacionales suavizan los picos y valles. Tu mercado objetivo puede estar en auge mientras la ciudad vecina está plana."
+        },
+        {
+          "heading": "Riesgo local en underwriting",
+          "body": "Esto cambia lo que sucede cuando un expediente llega al underwriting: los tasadores dependen fuertemente de comparables hiperlocales porque los límites amplios fallan."
+        },
+        {
+          "heading": "ROI de marketing dirigido",
+          "body": "Deja de gastar en códigos postales con bajo giro. Enfoca tu capital donde las ventas pendientes realmente suben."
+        },
+        {
+          "heading": "Propuesta de valor del agente",
+          "body": "Los agentes que traen datos de inventario hiperlocal a las presentaciones ganan clientes cansados de consejos genéricos."
+        }
+      ],
+      "my_take_heading": "Micromercados dictan márgenes",
+      "my_take": "Los datos amplios son para periodistas. Los microdatos son lo que usan los mejores productores para imprimir cheques de comisión.",
+      "action_lo": "Audita tu lista de objetivos geográficos y elimina cualquier código postal con giro de inventario plano durante dos trimestres.",
+      "action_realtor": "Obtén datos de ventas pendientes hiperlocales para tu área de trabajo antes de tu próxima cita de listado.",
+      "cta_question": "¿Cuál es la desconexión más grande que ves entre las noticias nacionales de vivienda y tu mercado local?"
+    },
+    {
+      "slug": "fha-credit-score-shift-strategy",
+      "title": "Por qué el cambio de puntuación de crédito afecta más a la FHA de lo que crees (Parte 2)",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/fha-credit-score-shift/",
+      "cover_text": "Las reglas de préstamo FHA cambian bajo tus pies",
+      "caption": "Volvamos a revisar el cambio de puntuación FHA porque el mercado está perdiendo por completo los efectos en el precio y ejecución de los préstamos. Con la FHA permitiendo Classic FICO, VantageScore 4.0 o 10T desde el 1 de enero de 2027, y la FHFA apuntando a usar 10T a gran escala en septiembre de 2028, los escritorios de mercado secundario enfrentan complejidad sin precedentes. Los inversores valorarán el riesgo de manera diferente según el modelo de crédito que use el prestatario. Si tu plataforma de originación no enruta estos archivos limpiamente, perderás puntos base en cada entrega. Veamos qué significa esto para tus márgenes de flujo.\n\nFuente : https://tinyurl.com/2d5f4967\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#housingmarket",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Mercados secundarios",
+      "hook": "Los mercados secundarios valorarán los préstamos FHA de forma distinta según el modelo de crédito",
+      "what_happened_heading": "La flexibilidad de puntuación aporta complejidad",
+      "what_happened": "La FHA permite Classic FICO, VantageScore 4.0 o 10T desde el 1 de enero de 2027, mientras la FHFA apunta a usar 10T a gran escala en septiembre de 2028.",
+      "breakdown": [
+        {
+          "heading": "Directrices de entrega de inversores",
+          "body": "Los agregadores e inversores emitirán sus propias superposiciones sobre qué modelos de crédito aceptan para la compra en el mercado secundario."
+        },
+        {
+          "heading": "Riesgo de ejecución de underwriting",
+          "body": "Esto cambia lo que sucede cuando un expediente llega al underwriting: el underwriting manual aumentará si los motores automáticos malinterpretan puntuaciones alternativas."
+        },
+        {
+          "heading": "Riesgos de compresión de margen",
+          "body": "Si tu motor de precios cotiza una tasa basada en un modelo optimizado que el inversor rechaza, tu tienda se queda con la recompra."
+        },
+        {
+          "heading": "Cumplimiento de bloqueo",
+          "body": "Los escritorios de bloqueo necesitarán protocolos de validación estrictos para asegurar que el modelo usado en el precio coincida con la presentación final de underwriting."
+        }
+      ],
+      "my_take_heading": "El cuello de botella del escritorio secundario",
+      "my_take": "La opción de puntuación suena amigable al prestatario, pero es una pesadilla operativa para la ejecución del mercado secundario.",
+      "action_lo": "Consulta ahora con tus prestamistas y inversores para saber qué modelos de crédito apoyarán el primer día.",
+      "action_realtor": "Mantente cerca de tus socios de préstamo para asegurar que tus preaprobaciones usen modelos que los inversores realmente compren.",
+      "cta_question": "¿Esperas que los inversores acepten múltiples modelos de puntuación sin problemas o implementarán fuertes superposiciones?"
+    }
   ]
 }
