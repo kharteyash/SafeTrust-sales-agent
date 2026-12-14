@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "pending-sales-three-year-high-context",
-      "title": "Why Pending Sales Hitting a Three-Year High Isn't What It Seems",
+      "slug": "fha-credit-score-shift",
+      "title": "Why the credit score shift hits FHA harder than the market thinks",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "Why pending sales data is deceiving",
-      "caption": "Pending sales data just hit a three-year high after a minor dip in mortgage rates, but don't start rewriting your quarterly forecast just yet. When you look at files through an underwriting lens, temporary rate drops don't fix underlying qualification constraints like elevated DTI (how much income goes to debt) or high home prices. What we are seeing is simply a temporary release of pent-up buyer demand, not a structural shift in housing affordability. Smart loan officers and realtors need to manage client expectations rather than chasing short-term weekly noise. Focus on pipeline execution and clear pricing strategies rather than relying on headlines to close loans.\n\nSource : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #mortgagerates #loanofficer",
+      "source_url": "https://www.housingwire.com/articles/fha-credit-score-shift/",
+      "cover_text": "FHA credit score change is coming fast.",
+      "caption": "The upcoming transition to new credit scoring models is about to create a massive operational headache for lenders. While the Federal Housing Administration allows Classic FICO, VantageScore 4.0 or 10T starting January 1, 2027, the Federal Housing Finance Agency is targeting broad 10T use in September 2028. This timeline gap means lenders are going to be forced to support completely different scoring systems across government and conventional loans at the same time. If you run operations, this dual standard is going to break your processing logic before it fixes anything. Let us look at what this actually means for your pipeline.\n\nSource : https://tinyurl.com/2d5f4967\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #firsttimehomebuyer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#housingmarket",
         "#mortgagerates",
-        "#loanofficer"
-      ],
-      "hook_tag": "Market Reality",
-      "hook": "Pending sales just hit a 3-year high. Don't celebrate just yet.",
-      "what_happened_heading": "Weekly pending home sales hit a new high",
-      "what_happened": "Weekly pending home sales data reached a three-year high following a minor drop in mortgage rates. However, industry analysts caution that this spike must be viewed within broader context rather than as a permanent market shift.",
-      "breakdown": [
-        {
-          "heading": "Seasonality skews weekly spikes",
-          "body": "A single week of rate relief often pushes sidelined buyers to contract simultaneously, creating an artificial surge rather than sustained demand momentum."
-        },
-        {
-          "heading": "Underwriting pipeline reality",
-          "body": "In underwriting, brief rate drops don't change core qualification metrics like DTI (how much income goes to debt). Files still fail when debt obligations remain high relative to income."
-        },
-        {
-          "heading": "Rate sensitivity has limits",
-          "body": "A minor drop in rates brings marginal buyers back temporarily, but total affordability remains stretched across most major national housing markets."
-        },
-        {
-          "heading": "Inventory remains the real bottleneck",
-          "body": "Even with pending contracts ticking up, inventory constraints continue to cap overall transaction volume regardless of short-term rate movements."
-        }
-      ],
-      "my_take_heading": "Rate dips trigger noise, not trend shifts",
-      "my_take": "A single week of pending sales growth is not a market turnaround. It is simply pent-up demand reacting to momentary relief.",
-      "action_lo": "Audit your pre-approved pipeline immediately to identify buyers who qualify on minor rate dips.",
-      "action_realtor": "Advise sellers to price realistically rather than assuming a massive flood of buyers has returned.",
-      "cta_question": "Are you seeing actual buyer momentum shift in your local market this week?"
-    },
-    {
-      "slug": "rate-drops-and-underwriting-dti",
-      "title": "What Minor Rate Dips Actually Do inside Underwriting",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "How small rate drops affect loan approvals",
-      "caption": "Headlines are highlighting a three-year high in weekly pending home sales following a slight dip in mortgage rates. But inside the underwriting room, the math tells a quieter story. A minor rate reduction saves a borrower a few dollars a month—rarely enough to dramatically shift their DTI (how much income goes to debt) or push a marginal file into clear-to-close status. This uptick is driven by psychology, not newfound affordability. Qualified buyers who were waiting on the sidelines jumped on the opportunity. To keep deals moving, loan officers must re-examine existing pre-approvals while realtors focus on motivated, ready buyers who were already on the edge of purchasing.\n\nSource : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #firsttimehomebuyer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
         "#mortgagebroker",
-        "#homebuying",
         "#firsttimehomebuyer"
       ],
-      "hook_tag": "Underwriter Lens",
-      "hook": "A minor rate drop looks great, but what about underwriting?",
-      "what_happened_heading": "Pending sales rose after recent rate declines",
-      "what_happened": "Pending home sales surged to a three-year high as rates experienced a small decline. Experts emphasize that evaluating this trend requires analyzing underlying loan data rather than headline numbers.",
+      "hook_tag": "Credit Model Shift",
+      "hook": "The FHA credit score timeline is about to create absolute operational chaos.",
+      "what_happened_heading": "FHA moves ahead of the timeline",
+      "what_happened": "FHA allows Classic FICO, VantageScore 4.0 or 10T from January 1, 2027. Meanwhile, FHFA targets broad 10T use in September 2028.",
       "breakdown": [
         {
-          "heading": "DTI ratios barely move",
-          "body": "A small decrease in mortgage rates lowers a monthly payment by tens of dollars, barely improving DTI (how much income goes to debt) for tight files."
+          "heading": "The timeline mismatch",
+          "body": "FHA gives you a 2027 deadline while conventional loans follow in 2028. Your processing teams will have to live in two different credit worlds."
         },
         {
-          "heading": "Conditional approvals stay locked",
-          "body": "As an underwriter, a minor rate drop rarely converts a rejected file into a clear-to-close without additional borrower debt reduction or asset verification."
+          "heading": "Underwriting the risk profile",
+          "body": "Here is what this actually changes when a file hits underwriting: alternative scoring models will surface completely different risk profiles for marginal borrowers."
         },
         {
-          "heading": "Psychological vs financial triggers",
-          "body": "The spike in pending contracts is largely psychological, motivating ready buyers to act rather than making unapproachable loans suddenly viable."
+          "heading": "The software integration lag",
+          "body": "Your loan origination systems and automated underwriting systems will need massive updates to handle multiple scoring frameworks simultaneously without crashing."
         },
         {
-          "heading": "Automated underwriting stays strict",
-          "body": "Automated underwriting systems still demand strong credit profiles and reserves, meaning lower rates do not automatically guarantee automated approval."
+          "heading": "Borrower confusion spikes",
+          "body": "Consumers are going to see wildly different scores between their FHA application and conventional options. Explaining this discrepancy will test every loan officer."
         }
       ],
-      "my_take_heading": "Underwriting guidelines do not soften for headlines",
-      "my_take": "Small rate drops motivate existing qualified buyers to act, but they do not make unqualified borrowers magically pass underwriting.",
-      "action_lo": "Run updated automated underwriting findings for pre-approvals that previously sat just on the edge.",
-      "action_realtor": "Focus marketing on pre-qualified buyers who were waiting for a psychological push to make an offer.",
-      "cta_question": "How many pre-approvals in your pipeline actually benefit financially from minor rate drops?"
+      "my_take_heading": "The dual-standard trap",
+      "my_take": "Operating two different credit score timelines at once is an operational tax lenders cannot afford.",
+      "action_lo": "Start educating your referral partners on how these credit model changes will alter borrower qualification limits.",
+      "action_realtor": "Prepare your buyers for potential score variations between different loan products as the transition nears.",
+      "cta_question": "How is your operations team planning to handle the 2027 versus 2028 credit score timeline gap?"
     },
     {
-      "slug": "seller-expectations-vs-buyer-demand",
-      "title": "Don't Let Pending Sales Spikes Mislead Your Home Sellers",
+      "slug": "uwm-brokerx-licensing-prep",
+      "title": "How UWM’s BrokerX licensing prep program can help broker owners build and scale their business",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "Why home sellers shouldn't overprice now",
-      "caption": "With weekly pending home sales reaching a three-year high after a minor rate drop, sellers might feel empowered to push asking prices higher. That is a dangerous trap. As anyone who has sat in an underwriter's chair knows, an eager buyer offering above market value still has to pass an appraisal inspection and meet strict LTV (loan-to-value ratio, or how much is borrowed versus home value) limits. Minor rate dips do not instantly expand buyer purchasing power across all price points. Realtors and loan officers must educate sellers on market realities so homes are priced to sell rather than sitting stagnant on the market.\n\nSource : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #housingmarket #realestateinvesting",
+      "source_url": "https://www.housingwire.com/articles/uwm-brokerx-licensing-prep/",
+      "cover_text": "Scaling a mortgage brokerage is getting harder.",
+      "caption": "The wholesale channel is hunting for fresh talent, and big players are building their own pipelines to solve the problem. Through initiatives like UWM's BrokerX licensing prep program discussed by Mat Ishbia, the industry is trying to manufacture new mortgage talent from scratch. But getting a license is only the first hurdle. The real challenge is surviving the first twelve months as a new loan officer without drowning in compliance and origination costs. Let us look at what this talent push really means for your P and L.\n\nSource : https://tinyurl.com/258qpxde\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#realestateagent",
-        "#housingmarket",
-        "#realestateinvesting"
-      ],
-      "hook_tag": "Pricing Strategy",
-      "hook": "Will pending sales highs tempt sellers to overprice listings today?",
-      "what_happened_heading": "Small rate drop triggers weekly pending sales surge",
-      "what_happened": "Housing data shows weekly pending home sales hit a three-year high following a slight rate pull-back. Industry experts warn against interpreting this short-term gain as unrestricted pricing power.",
-      "breakdown": [
-        {
-          "heading": "Misreading short-term demand signals",
-          "body": "Sellers often see positive sales headlines and assume they can raise listing prices, misinterpreting a brief rate reaction as broad market strength."
-        },
-        {
-          "heading": "Appraisal contingencies will hit back",
-          "body": "In underwriting, property appraisals must support the contract price regardless of buyer excitement or short-term pending sales spikes."
-        },
-        {
-          "heading": "Buyer purchasing power remains capped",
-          "body": "Even with lower rates, buyers remain constrained by high housing costs and tight monthly budgets across most price tiers."
-        },
-        {
-          "heading": "Inventory absorption varies by tier",
-          "body": "High pending contract counts are concentrated in specific entry-level price points, while mid-to-upper tiers see much slower buyer response."
-        }
-      ],
-      "my_take_heading": "Headlines create seller euphoria, appraisals bring reality",
-      "my_take": "A temporary pending sales record does not eliminate buyer price sensitivity or loan appraisal constraints.",
-      "action_lo": "Partner with realtors to provide detailed monthly payment breakdowns for potential listings before pricing decisions occur.",
-      "action_realtor": "Use pending sales context to prevent sellers from setting unrealistic listing prices that result in price cuts later.",
-      "cta_question": "Are your sellers trying to raise prices based on recent positive housing market headlines?"
-    },
-    {
-      "slug": "pipeline-strategy-pending-sales-surge",
-      "title": "How Loan Officers Should Leverage Temporary Demand Surges",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "Turning pending sales spikes into closed loans",
-      "caption": "The news that pending home sales hit a three-year high after a small rate drop proves how sensitive buyers are to rate movements. But converted leads only become revenue if your pipeline management is flawless. When volume spikes rapidly, underwriting processing times can easily stretch, risking contract deadlines and rate lock expirations. Having spent years reviewing loan files from both the sales floor and underwriting desk, operational speed and complete upfront documentation are what actually separate top producers from the rest during market shifts. Optimize your workflow now to ensure these pending sales turn into closed loans.\n\nSource : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #mortgagerates",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
         "#mortgagebroker",
-        "#mortgagerates"
+        "#loanofficer",
+        "#housingmarket"
       ],
-      "hook_tag": "Pipeline Execution",
-      "hook": "Pending sales hit a 3-year high. Here is your action plan.",
-      "what_happened_heading": "Data shows pending sales peak on minor rate dip",
-      "what_happened": "Mortgage rates saw a small decline, prompting weekly pending home sales to reach a three-year peak. Analysts highlight the importance of operational readiness over headline speculation.",
+      "hook_tag": "Channel Growth",
+      "hook": "Licensing programs will flood the market with new loan officers, but can they survive?",
+      "what_happened_heading": "UWM tackles the talent pipeline",
+      "what_happened": "United Wholesale Mortgage is addressing channel growth through executive conversations focused on broker owners building and scaling their businesses.",
       "breakdown": [
         {
-          "heading": "Speed to contact wins the surge",
-          "body": "When rates drop slightly, sidelined buyers reach out all at once, making immediate loan officer response time the key factor in converting leads."
+          "heading": "The top of the funnel",
+          "body": "Licensing prep programs remove the barrier to entry for brand new people wanting to enter the mortgage space."
         },
         {
-          "heading": "Underwriting turn times will stretch",
-          "body": "Sudden surges in contract volume can clog underwriting queues, leading to potential turn-time delays if documentation is not complete upfront."
+          "heading": "The underwriting reality",
+          "body": "Here is what this actually changes when a file hits underwriting: new loan officers submit messy, incomplete files that drain underwriter time and patience."
         },
         {
-          "heading": "Lock strategy requires discipline",
-          "body": "Floating a rate during brief market pullbacks can backfire if rates bounce back up before full loan submission and lock execution."
+          "heading": "Brokerage overhead realities",
+          "body": "Scaling a brokerage is not just about headcount. Fixed costs eat your margins alive if your new recruits do not close fast."
         },
         {
-          "heading": "P&L protection over volume chase",
-          "body": "High transaction spikes must be managed efficiently; messy applications consume loan officer capacity without increasing net closed loan volume."
+          "heading": "Training gaps exposed",
+          "body": "Passing the test is easy. Learning guideline nuances and DTI (how much of your income goes to debt) calculations takes real mentorship."
         }
       ],
-      "my_take_heading": "Execution in market spikes determines pipeline profitability",
-      "my_take": "Surges in pending sales reward teams with tight operations and penalize those with slow lock workflows.",
-      "action_lo": "Audit open applications to ensure all income and asset documents are fully verified before rate locks expire.",
-      "action_realtor": "Coordinate closely with lenders to confirm buyer lock status and closing timelines before submitting purchase offers.",
-      "cta_question": "Is your operational pipeline ready to handle sudden surges in contract activity?"
-    }
-  ],
-  "carousels_es": [
+      "my_take_heading": "Production cures all onboarding",
+      "my_take": "A license is just a permit to learn. The real test is whether your brokerage can survive the training lag.",
+      "action_lo": "If you run a team, build a structured 30-day file submission checklist so new recruits do not stall in processing.",
+      "action_realtor": "Ask your broker partners about their training pipelines so you know your deals will not land with a rookie.",
+      "cta_question": "Are broker-owned shops doing enough to mentor new licensees past their first ten closed loans?"
+    },
     {
-      "slug": "pending-sales-three-year-high-context",
-      "title": "Por qué el máximo de ventas pendientes en tres años no es lo que parece",
+      "slug": "granular-housing-data-2027",
+      "title": "Why your 2027 business plan needs more granular housing data",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "Por qué el dato de ventas engaña",
-      "caption": "Las ventas pendientes alcanzaron un máximo de tres años tras una leve baja en las tasas hipotecarias, pero no apresures tus pronósticos.\nCuando miras los expedientes como los analiza un asesor, una baja temporal de tasas no resuelve problemas de fondo como la alta relación deuda-ingreso (DTI) o los precios elevados. Lo que estamos viendo es solo el escape temporal de una demanda acumulada, no un cambio real en el acceso a la vivienda. Los oficiales de préstamo y agentes inmobiliarios astutos deben manejar las expectativas de sus clientes en lugar de perseguir el ruido semanal. Enfócate en mover tu lista de clientes y en estrategias claras de precio, en vez de confiar en los titulares para cerrar préstamos.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #mortgagerates #loanofficer",
+      "source_url": "https://www.housingwire.com/articles/granular-housing-data-2027/",
+      "cover_text": "National housing data is lying to you.",
+      "caption": "If you are still running your business based on national housing headlines, you are flying blind. HousingWire Data reveals how inventory, pricing, and pending sales vary wildly within a single metro area, proving that real estate is hyper-local. A market that looks dead on paper might have pockets of intense buyer demand just three zip codes over. High-level loan officers and top-producing realtors need to stop looking at broad market trends and start slicing data by neighborhood blocks. Let us break down why micro-data is the only way to survive the current market.\n\nSource : https://tinyurl.com/28cny6fq\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#housingmarket",
+        "#realestateagent",
+        "#homebuying"
+      ],
+      "hook_tag": "Data Strategy",
+      "hook": "National housing numbers are useless when every neighborhood tells a completely different story.",
+      "what_happened_heading": "Metro data reveals hidden divides",
+      "what_happened": "HousingWire Data reveals how inventory, pricing, and pending sales vary within a single metro and why those differences matter.",
+      "breakdown": [
+        {
+          "heading": "The macro illusion",
+          "body": "National averages smooth out the highs and lows. Your specific target market might be booming while the neighboring city is flat."
+        },
+        {
+          "heading": "Underwriting local property risk",
+          "body": "Here is what this actually changes when a file hits underwriting: appraisers are leaning heavily on hyper-local comps because broad neighborhood boundaries fail."
+        },
+        {
+          "heading": "Targeted marketing ROI",
+          "body": "Stop spending marketing dollars on zip codes with low turnover. Focus your capital where pending sales are actually moving upward."
+        },
+        {
+          "heading": "Realtor value proposition",
+          "body": "Realtors who bring hyper-local inventory data to listing presentations win the clients who are tired of generic market advice."
+        }
+      ],
+      "my_take_heading": "Micro-markets dictate margins",
+      "my_take": "Broad housing data is for journalists. Micro-data is what top producers use to print commission checks.",
+      "action_lo": "Audit your geographic target list and cut any zip code where inventory turnover has been flat for two quarters.",
+      "action_realtor": "Pull hyper-local pending sales data for your specific farm area before your next listing appointment.",
+      "cta_question": "What is the biggest disconnect you see between national housing news and your local market?"
+    },
+    {
+      "slug": "fha-credit-score-shift-strategy",
+      "title": "Why the credit score shift hits FHA harder than the market thinks (Part 2)",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/fha-credit-score-shift/",
+      "cover_text": "FHA lending rules are shifting under your feet.",
+      "caption": "Let us revisit the FHA credit score shift because the market is completely missing the ripple effects on loan pricing and execution. With FHA allowing Classic FICO, VantageScore 4.0 or 10T starting January 1, 2027, and FHFA targeting broad 10T use in September 2028, secondary market desks are facing unprecedented complexity. Investors will price risk differently depending on which credit model a borrower uses. If your origination platform cannot cleanly route these files, you will lose basis points on every single delivery. Let us examine what this means for your pipeline margins.\n\nSource : https://tinyurl.com/2d5f4967\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
         "#mortgagerates",
-        "#loanofficer"
-      ],
-      "hook_tag": "Realidad del mercado",
-      "hook": "Las ventas pendientes tocaron un máximo en 3 años. No celebres aún.",
-      "what_happened_heading": "Las ventas pendientes semanales alcanzaron un nuevo máximo",
-      "what_happened": "Las ventas pendientes de casas alcanzaron su punto más alto en tres años tras una leve baja en las tasas hipotecarias. Sin embargo, los analistas piden ver este repunte dentro del contexto general y no como un cambio permanente del mercado.",
-      "breakdown": [
-        {
-          "heading": "La estacionalidad distorsiona los picos semanales",
-          "body": "Una sola semana con tasas más bajas impulsa a compradores pausados a firmar al mismo tiempo. Esto crea un pico artificial más que un impulso sostenido."
-        },
-        {
-          "heading": "La realidad al evaluar el crédito",
-          "body": "Al evaluar un préstamo, bajadas breves de tasa no cambian la relación deuda-ingreso (DTI). Las solicitudes siguen fallando si las deudas continúan altas respecto al ingreso."
-        },
-        {
-          "heading": "La sensibilidad a la tasa tiene límites",
-          "body": "Una baja leve regresa a ciertos compradores temporalmente, pero la capacidad real de pago sigue apretada en la mayoría de los mercados principales del país."
-        },
-        {
-          "heading": "El inventario sigue siendo el verdadero cuello de botella",
-          "body": "Aunque suban los contratos pendientes, la falta de casas frena el volumen total de ventas, sin importar los movimientos a corto plazo en las tasas."
-        }
-      ],
-      "my_take_heading": "Las bajas de tasa generan ruido, no tendencias",
-      "my_take": "Una semana de crecimiento en ventas pendientes no es un giro en el mercado. Es solo demanda acumulada reaccionando a un alivio momentáneo.",
-      "action_lo": "Revisa de inmediato a tus clientes preaprobados para identificar a quienes ya califican con esta pequeña baja de tasa.",
-      "action_realtor": "Aconseja a los vendedores poner precios reales en lugar de asumir que regresó una ola masiva de compradores.",
-      "cta_question": "¿Estás viendo un cambio real en el entusiasmo de los compradores en tu mercado esta semana?"
-    },
-    {
-      "slug": "rate-drops-and-underwriting-dti",
-      "title": "Lo que una pequeña baja de tasa realmente hace al evaluar tu crédito",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "Cómo pequeñas bajas de tasa afectan aprobaciones",
-      "caption": "Los titulares destacan un máximo de tres años en ventas pendientes tras una leve baja de tasas, pero los números dicen otra cosa.\nUna pequeña baja de tasa le ahorra al comprador unos pocos dólares al mes, lo cual raras veces cambia su relación deuda-ingreso (DTI) o logra aprobar un expediente ajustado. Este aumento se debe más a la psicología que a una verdadera mejora en la capacidad de compra. Compradores calificados que estaban esperando decidieron dar el paso. Para mantener las ventas en marcha, los oficiales de crédito deben revisar sus preaprobaciones actuales, mientras los agentes inmobiliarios se enfocan en compradores motivados que ya estaban listos para comprar.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #firsttimehomebuyer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#homebuying",
-        "#firsttimehomebuyer"
-      ],
-      "hook_tag": "La visión del asesor",
-      "hook": "Una baja de tasa suena muy bien, ¿pero aprueba tu crédito?",
-      "what_happened_heading": "Las ventas pendientes subieron tras las recientes bajas de tasa",
-      "what_happened": "Las ventas pendientes se dispararon a un máximo de tres años cuando las tasas cayeron ligeramente. Los expertos destacan que evaluar esta tendencia exige analizar los datos reales de los préstamos y no quedarse en los titulares.",
-      "breakdown": [
-        {
-          "heading": "La relación deuda-ingreso casi no cambia",
-          "body": "Una pequeña rebaja en la tasa reduce el pago mensual en muy pocos dólares, lo cual apenas mejora la relación deuda-ingreso (DTI) en casos ajustados."
-        },
-        {
-          "heading": "Las aprobaciones condicionales siguen trabadas",
-          "body": "Como asesor, una baja leve rara vez convierte una solicitud rechazada en aprobada sin que el cliente pague deudas o demuestre más fondos."
-        },
-        {
-          "heading": "Detonantes psicológicos frente a financieros",
-          "body": "El repunte en contratos pendientes es sobre todo psicológico; motiva a compradores listos a actuar, pero no hace viables préstamos que estaban fuera de alcance."
-        },
-        {
-          "heading": "El sistema automático de evaluación mantiene su firmeza",
-          "body": "Los sistemas de evaluación automatizada exigen buen historial de crédito y reservas. Una tasa más baja no garantiza una aprobación automática por sí sola."
-        }
-      ],
-      "my_take_heading": "Las reglas de aprobación no cambian por los titulares",
-      "my_take": "Las pequeñas bajas de tasa animan a compradores calificados a actuar, pero no hacen que solicitudes débiles aprueben mágicamente la evaluación del crédito.",
-      "action_lo": "Vuelve a correr el sistema de aprobación para los clientes que antes estaban al límite.",
-      "action_realtor": "Enfoca tu mercadeo en compradores preaprobados que solo necesitaban un pequeño empujón para hacer una oferta.",
-      "cta_question": "¿Cuántos clientes en tu lista se benefician de verdad con estas pequeñas bajas de tasa?"
-    },
-    {
-      "slug": "seller-expectations-vs-buyer-demand",
-      "title": "No dejes que el pico de ventas engañe a tus vendedores",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "Por qué vendedores no deben subir precios hoy",
-      "caption": "Con las ventas pendientes en su nivel más alto en tres años, muchos vendedores querrán subir sus precios.\nEsa es una trampa peligrosa. Como sabe cualquiera que evalúa créditos hipotecarios, aunque un comprador entusiasmado ofrezca por encima del valor de mercado, la casa debe pasar el avalúo y cumplir el límite de préstamo a valor (LTV). Pequeñas bajas de tasa no aumentan al instante el presupuesto de todos los compradores. Los agentes inmobiliarios y oficiales de crédito deben educar a los vendedores sobre la realidad del mercado, para que fijen precios correctos que permitan vender y no dejen la propiedad estancada.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #housingmarket #realestateinvesting",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateagent",
         "#housingmarket",
-        "#realestateinvesting"
+        "#mortgagebroker"
       ],
-      "hook_tag": "Estrategia de precios",
-      "hook": "¿Tentará el pico de ventas a vendedores a subir sus precios hoy?",
-      "what_happened_heading": "Pequeña baja de tasa dispara el repunte de ventas pendientes",
-      "what_happened": "Los datos muestran que las ventas pendientes semanales llegaron a un máximo de tres años tras una pequeña baja de tasas. Los expertos advierten que no se debe interpretar esta ganancia temporal como libertad para subir precios sin control.",
+      "hook_tag": "Secondary Markets",
+      "hook": "Secondary markets will price FHA loans differently based on which credit model you choose.",
+      "what_happened_heading": "Credit scoring flexibility brings complexity",
+      "what_happened": "FHA allows Classic FICO, VantageScore 4.0 or 10T from January 1, 2027, while FHFA targets broad 10T use in September 2028.",
       "breakdown": [
         {
-          "heading": "Malinterpretar las señales de demanda a corto plazo",
-          "body": "Los vendedores ven noticias positivas y asumen que pueden subir precios, confundiendo una reacción breve a las tasas con la fortaleza real del mercado."
+          "heading": "Investor delivery guidelines",
+          "body": "Aggregators and investors will issue their own overlays regarding which credit models they accept for secondary market purchase."
         },
         {
-          "heading": "Los avalúos pondrán el freno de mano",
-          "body": "Al evaluar un crédito, la tasación de la propiedad debe respaldar el precio acordado, sin importar el entusiasmo del comprador o los picos de ventas."
+          "heading": "Underwriting execution risk",
+          "body": "Here is what this actually changes when a file hits underwriting: manual underwriting will spike if automated engines misinterpret alternative credit scores."
         },
         {
-          "heading": "El poder de compra sigue teniendo un límite",
-          "body": "Aun con tasas algo más bajas, los compradores siguen limitados por altos costos de vivienda y presupuestos ajustados en casi todos los rangos."
+          "heading": "Margin compression risks",
+          "body": "If your pricing engine quotes a rate based on an optimized score model that your investor rejects, your shop eats the buy-back."
         },
         {
-          "heading": "El mercado absorbe viviendas según su precio",
-          "body": "El aumento en contratos pendientes se concentra en propiedades de precio inicial, mientras que las casas de precio medio y alto se mueven mucho más lento."
+          "heading": "Lock desk compliance",
+          "body": "Lock desks will need strict validation protocols to ensure the credit model used at pricing matches the final underwriting submission."
         }
       ],
-      "my_take_heading": "Los titulares traen euforia, los avalúos traen la realidad",
-      "my_take": "Un récord temporal de ventas pendientes no elimina la sensibilidad al precio de los compradores ni los límites de avalúo que exige el préstamo.",
-      "action_lo": "Trabaja junto a los agentes inmobiliarios para mostrar desgloses de pagos mensuales antes de definir el precio de salida.",
-      "action_realtor": "Explica el contexto real de ventas a los vendedores para evitar precios irreales que terminen en reducciones más adelante.",
-      "cta_question": "¿Tus vendedores intentan subir precios motivados por las noticias recientes del mercado?"
-    },
-    {
-      "slug": "pipeline-strategy-pending-sales-surge",
-      "title": "Cómo aprovechar los aumentos temporales en la demanda de préstamos",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-rates-pending-sales-high/",
-      "cover_text": "Convierte repuntes de ventas en cierres reales",
-      "caption": "Que las ventas pendientes logren un máximo en tres años demuestra lo sensibles que son los compradores a la tasa.\nSin embargo, los prospectos solo se convierten en ingresos si tu proceso de trabajo es impecable. Cuando el volumen sube rápido, los tiempos de revisión y aprobación del crédito se pueden alargar, poniendo en riesgo los plazos del contrato y el amarre de la tasa. Tras años evaluando expedientes de préstamo, la velocidad operativa y presentar la documentación completa desde el inicio es lo que separa a los mejores productores del resto. Optimiza tu proceso hoy mismo para asegurar que esas ventas pendientes se transformen en cierres reales.\n\nFuente : https://tinyurl.com/22xfucs4\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #mortgagerates",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#mortgagerates"
-      ],
-      "hook_tag": "Gestión de clientes",
-      "hook": "Las ventas pendientes lograron un máximo en 3 años. Aquí tu plan.",
-      "what_happened_heading": "Las ventas pendientes crecen tras la pequeña baja de tasa",
-      "what_happened": "Las tasas hipotecarias bajaron levemente, impulsando las ventas pendientes semanales a su nivel más alto en tres años. Los analistas resaltan que la preparación operativa es mucho más importante que la especulación con las noticias.",
-      "breakdown": [
-        {
-          "heading": "Responder rápido hace ganar la venta",
-          "body": "Cuando las tasas bajan levemente, muchos compradores buscan asesoría al mismo tiempo. Responder de inmediato es la clave para convertir prospectos en clientes."
-        },
-        {
-          "heading": "Los tiempos de evaluación de crédito se alargarán",
-          "body": "Un aumento repentino de contratos puede saturar al departamento de aprobación, demorando el proceso si la documentación no está completa desde el primer día."
-        },
-        {
-          "heading": "La estrategia de amarre de tasa exige disciplina",
-          "body": "Dejar la tasa flotando durante bajas breves puede fallar si las tasas vuelven a subir antes de enviar la solicitud y amarrar el interés."
-        },
-        {
-          "heading": "Protege tu rentabilidad antes de perseguir volumen",
-          "body": "Los picos de trabajo deben gestionarse bien. Las solicitudes incompletas consumen tiempo de tu equipo sin generar cierres ni ingresos adicionales."
-        }
-      ],
-      "my_take_heading": "La rapidez de ejecución define las ganancias del negocio",
-      "my_take": "Los aumentos en ventas pendientes premian a los equipos con procesos rápidos y ordenados, y castigan a quienes demoran en asegurar las tasas.",
-      "action_lo": "Revisa tus solicitudes abiertas para verificar ingresos y activos antes de que venzan los amarres de tasa.",
-      "action_realtor": "Coordina con el prestamista para confirmar el estado de la tasa y los tiempos de cierre antes de enviar una oferta.",
-      "cta_question": "¿Está preparado tu equipo para manejar aumentos repentinos en la firma de contratos?"
+      "my_take_heading": "The secondary desk bottleneck",
+      "my_take": "Credit score optionality sounds borrower-friendly, but it is an operational nightmare for secondary market execution.",
+      "action_lo": "Check with your warehouse lenders and investors now to see which credit models they plan to support on day one.",
+      "action_realtor": "Stay close to your lending partners to ensure your pre-approvals rely on credit models that investors will actually buy.",
+      "cta_question": "Do you expect investors to accept multiple credit scoring models smoothly, or will they roll out heavy overlays?"
     }
   ]
 }
