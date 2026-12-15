@@ -168,5 +168,175 @@
       "action_realtor": "Document written client consent and explicit financial justification before listing any property outside the public MLS (multiple listing service).",
       "cta_question": "Are private listing networks protecting seller privacy or simply restricting fair market competition?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "second-lien-home-equity-peak-2007",
+      "title": "Los retiros de segunda hipoteca alcanzan 31,1 B USD en el tercer trimestre",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/second-lien-home-equity-withdrawals-hit-311-billion-highest-2007",
+      "cover_text": "Segunda hipoteca marca récord de 19 años",
+      "caption": "Los retiros de segunda hipoteca llegaron a 31,1 B USD en el tercer trimestre, el punto más alto desde 2007. Los refinanciamientos con salida de efectivo cayeron un 5 % a 24,3 B USD porque los propietarios no quieren perder las bajas tasas de la hipoteca principal. Los mercados de capital están interviniendo con fuerza para financiar hipotecas fijas de segunda y líneas de crédito con garantía hipotecaria (HELOC). Los prestamistas ofrecen productos de equidad justo después de cerrar la hipoteca principal para asegurar la retención del prestatario. Si esperas un auge de salida de efectivo, estás perdiendo el flujo real de equidad.\n\nFuente : https://tinyurl.com/2c32c5pw\n#SafetrustMortgage #MortgageIntelligenceDaily #homeequity #mortgagebroker #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#homeequity",
+        "#mortgagebroker",
+        "#loanofficer"
+      ],
+      "hook_tag": "Estrategia de Equidad",
+      "hook": "Los propietarios están sacando equidad sin renunciar a las bajas tasas de la hipoteca principal.",
+      "what_happened_heading": "Segunda hipoteca supera a los refinanciamientos con salida de efectivo",
+      "what_happened": "Los retiros de segunda hipoteca alcanzaron 31,1 B USD, el mayor volumen desde finales de 2007. Mientras tanto, el volumen de refinanciamientos con salida de efectivo cayó un 5 % a 24,3 B USD, pues los prestatarios protegen las bajas tasas de la hipoteca principal.",
+      "breakdown": [
+        {
+          "heading": "Bloqueo de tasa cambia la mecánica de salida de efectivo",
+          "body": "Los prestatarios no quieren reemplazar hipotecas de 3 % por tasas más altas. Las segundas hipotecas y HELOCs les permiten extraer equidad sin tocar la tasa principal."
+        },
+        {
+          "heading": "Enfoque de suscripción pasa a la apalancamiento combinado",
+          "body": "Cuando el expediente llega a suscripción, evaluamos el CLTV (valor total del préstamo sobre el valor de la propiedad) y los pagos de HELOC indexados."
+        },
+        {
+          "heading": "Wall Street compra deuda secundaria",
+          "body": "Los mercados de capital aumentan la liquidez para estos préstamos. Rocket Mortgage respaldó recientemente una securitización de segunda hipoteca de 549,4 M USD, demostrando la demanda institucional de papel de segunda hipoteca fija."
+        },
+        {
+          "heading": "Venta cruzada justo después del cierre",
+          "body": "Los prestamistas ya no esperan años para volver a contactar al prestatario. Algunos ya ofrecen opciones HELOC a clientes elegibles poco después de cerrar la hipoteca principal."
+        }
+      ],
+      "my_take_heading": "Los refinanciamientos con salida de efectivo ya no son la herramienta principal de equidad",
+      "my_take": "Extraer equidad ya no se trata de refinanciar el préstamo principal. El campo de batalla se ha trasladado a la retención de segundas hipotecas respaldada por financiamiento secundario piggyback.",
+      "action_lo": "Revisa tu base de datos de cierres anteriores para identificar propietarios con alta equidad que necesiten consolidación de deuda mediante segundas hipotecas.",
+      "action_realtor": "Ofrece revisiones de equidad a clientes anteriores que quieran remodelar o comprar propiedades de inversión sin vender su residencia principal.",
+      "cta_question": "¿Tu pipeline está preparado para competir en segundas hipotecas o sigues confiando en refinanciamientos con salida de efectivo?"
+    },
+    {
+      "slug": "dscr-qualification-myths-investor-decline",
+      "title": "Los inversores se equivocan sobre la calificación DSCR en 2026",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/dscr-qualification-myths-2026/",
+      "cover_text": "Los tratos DSCR están fallando en suscripción",
+      "caption": "Las compras de inversores cayeron un 10 % interanual, con 36 000 hogares menos comprados por inversores en el tercer trimestre. Aunque los inversores siguen representando casi uno de cada tres compras, los tratos DSCR (ratio de cobertura de servicio de deuda, ingresos por alquiler dividido por gasto mensual de vivienda) están fallando. Tasas cerca del 7,21 % combinadas con el aumento de seguros de propiedad y cuotas de HOA (asociación de propietarios) están destruyendo los ratios de flujo de caja. Los suscriptores rechazan expedientes donde los comparables de alquiler parecen buenos pero los gastos rompen el ratio de cobertura.\n\nFuente : https://tinyurl.com/26e597vj\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #mortgages #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateinvesting",
+        "#mortgages",
+        "#realestateagent"
+      ],
+      "hook_tag": "Préstamo a Inversores",
+      "hook": "Un fuerte ingreso por alquiler ya no garantiza aprobaciones de hipotecas DSCR.",
+      "what_happened_heading": "La compra de inversores cae mientras las reglas de calificación se endurecen",
+      "what_happened": "Los inversores compraron 36 000 hogares menos en el tercer trimestre respecto al año anterior. Tasas cercanas al 7,21 %, junto con el aumento de seguros y cuotas HOA, están arruinando los tratos DSCR (ratio de cobertura de servicio de deuda).",
+      "breakdown": [
+        {
+          "heading": "Los ingresos brutos de alquiler ocultan costos reales",
+          "body": "Los inversores piensan que los alquileres fuertes facilitan aprobaciones. Pero el seguro de propiedad y las cuotas HOA están drenando el flujo de caja antes de que la matemática de calificación siquiera comience."
+        },
+        {
+          "heading": "Suscripción revisa la cobertura total de deuda",
+          "body": "Cuando el expediente llega a suscripción, dividimos el ingreso bruto por PITIA (principal, intereses, impuestos, seguros y cuotas de asociación) para cumplir con los objetivos de cobertura."
+        },
+        {
+          "heading": "Pruebas de estrés de tasa matan el apalancamiento marginal",
+          "body": "Tasas cercanas al 7,21 % significan que los pagos mensuales de la hipoteca absorben una mayor parte del ingreso por alquiler. Incluso un alquiler ligeramente menor puede bajar el ratio DSCR por debajo de los umbrales requeridos."
+        },
+        {
+          "heading": "Participación de mercado crece a pesar de menor volumen",
+          "body": "Aunque el volumen total de compras de inversores cayó un 10 %, siguen representando casi uno de cada tres compras porque el mercado total se redujo aún más."
+        }
+      ],
+      "my_take_heading": "Los métricas de flujo de caja importan más que los comparables de alquiler",
+      "my_take": "Los comparables de alquiler por sí solos no salvan tratos de inversores en un entorno de altos costos. Los seguros, las comisiones de escrow y las cuotas HOA son ahora los verdaderos asesinos de la suscripción.",
+      "action_lo": "Calcula seguros de propiedad y cuotas HOA en los métricas DSCR antes de emitir preaprobaciones a inversores inmobiliarios.",
+      "action_realtor": "Verifica cotizaciones de seguros y costos HOA en listados de inversión antes de redactar ofertas de compra con clientes inversores.",
+      "cta_question": "¿Cuántos de tus tratos con inversores se ven afectados por sorpresas de escrow en la suscripción?"
+    },
+    {
+      "slug": "lo-residual-pay-compensation-shift",
+      "title": "Los prestamistas introducen programas de pago residual para oficiales de préstamos",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-lo-residual-income-programs/",
+      "cover_text": "La compensación de los oficiales de préstamos cambia permanentemente",
+      "caption": "Los prestamistas están lanzando programas de pago residual que vinculan la compensación de los oficiales de préstamos con ingresos de servicio continuo, retención de clientes y desempeño a largo plazo. En lugar de pagar solo una comisión por cierre, los prestamistas comparten el flujo de caja de los derechos de servicio de hipoteca (MSR). Esto alinea a los originadores con la calidad del préstamo y la retención a largo plazo del prestatario. Cuando los originadores se preocupan por la retención de servicio, la calidad del expediente mejora y la rotación de prestatarios cae significativamente en toda la organización.\n\nFuente : https://tinyurl.com/2xqvpne4\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#housingmarket"
+      ],
+      "hook_tag": "Compensación de Oficiales de Préstamos",
+      "hook": "Las comisiones una sola vez están dando paso a modelos de ingresos residuales continuos.",
+      "what_happened_heading": "Los prestamistas vinculan la compensación al desempeño a largo plazo del portafolio",
+      "what_happened": "Los prestamistas hipotecarios están implementando programas de pago residual que conectan la compensación de los oficiales de préstamos directamente con ingresos de servicio y retención de clientes. Estas iniciativas premian la calidad del préstamo y la estabilidad del portafolio a largo plazo en lugar de solo el volumen de cierres.",
+      "breakdown": [
+        {
+          "heading": "Cambio de volumen inmediato a retención",
+          "body": "Los modelos tradicionales de comisión impulsan la generación de volumen. El pago residual alinea a los oficiales con la retención de MSR a largo plazo."
+        },
+        {
+          "heading": "Calidad sobre volumen rápido",
+          "body": "Cuando el expediente llega a suscripción, los oficiales se enfocan en la calificación sostenible del prestatario en lugar de empujar expedientes riesgosos que podrían pagarse temprano o incumplir."
+        },
+        {
+          "heading": "La retención del portafolio detiene la rotación de prestatarios",
+          "body": "Pagar a los originadores por ingresos residuales fomenta el seguimiento activo. Los oficiales ayudan a retener a los prestatarios cuando las tasas bajan o cuando los clientes buscan productos de equidad."
+        },
+        {
+          "heading": "La estabilidad de la margen ejecutiva mejora",
+          "body": "Los prestamistas reducen los costos de adquisición de clientes al mantener a los prestatarios en casa. Las participaciones de flujo de servicio crean ingresos constantes durante caídas de volumen del mercado."
+        }
+      ],
+      "my_take_heading": "Los modelos de origenación transaccional están quedando obsoletos",
+      "my_take": "Pagar a los originadores solo por volumen crea incentivos desalineados. El pago residual alinea al oficial de préstamo, al suscriptor y al servicer en torno al valor permanente del prestatario.",
+      "action_lo": "Estructura tu estrategia de base de datos en torno a la gestión de portafolio a largo plazo en lugar de tratar a los clientes cerrados como transacciones terminadas.",
+      "action_realtor": "Asóciate con oficiales de préstamo que tengan estrategias profundas de retención de clientes para asegurar que tus compradores compartidos reciban asesoría financiera a largo plazo.",
+      "cta_question": "¿Los programas de compensación residual reemplazarán los modelos tradicionales de comisión por préstamo en los bancos hipotecarios independientes?"
+    },
+    {
+      "slug": "california-dre-private-listing-scrutiny",
+      "title": "El regulador de California señala riesgos en redes de listados privados",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/dre-scrutiny-private-listing-networks/",
+      "cover_text": "Los reguladores apuntan a las redes de listados fuera del mercado",
+      "caption": "El Departamento de Bienes Raíces de California está examinando a los agentes que usan redes de listados privados y listados de bolsillo. Los reguladores afirman que los licenciatarios deben demostrar que el marketing restringido sirvió el mejor interés del cliente, mientras revelan los impactos en el precio de venta y la competencia. Cuando las propiedades se venden fuera del mercado, los suscriptores enfrentan problemas de verificación de tasación debido a la falta de comparables públicos. Las agencias que dependen de listados fuera del mercado deben auditar sus prácticas de cumplimiento de inmediato.\n\nFuente : https://tinyurl.com/26lxks5b\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #homebuying #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#homebuying",
+        "#housingmarket"
+      ],
+      "hook_tag": "Riesgo Regulatorio",
+      "hook": "Las redes de bienes raíces fuera del mercado están bajo intenso escrutinio regulatorio.",
+      "what_happened_heading": "El regulador de California desafía el marketing de inventario privado",
+      "what_happened": "El Departamento de Bienes Raíces de California advirtió que los agentes que usan redes de listados privados deben demostrar que el marketing fuera del mercado beneficia directamente a sus clientes. Los reguladores exigen divulgaciones claras sobre cómo la exposición restringida afecta los precios finales y la competencia del mercado.",
+      "breakdown": [
+        {
+          "heading": "Los listados fuera del mercado enfrentan auditorías de cumplimiento",
+          "body": "Los listados de bolsillo y las redes privadas limitan el acceso de compradores. Los reguladores argumentan que la exposición restringida a menudo perjudica a los vendedores al reducir las oportunidades de puja competitiva."
+        },
+        {
+          "heading": "Los deberes fiduciarios se aplican estrictamente",
+          "body": "Los licenciatarios deben documentar que mantener una casa fuera del mercado sirvió el mejor interés del vendedor, en lugar de generar comisiones dobles para el agente de listado."
+        },
+        {
+          "heading": "Impacto en financiamiento y tasaciones",
+          "body": "Cuando el expediente llega a suscripción, las ventas fuera del mercado carecen de comparables abiertos, lo que dificulta la revisión de tasaciones y la verificación de valor."
+        },
+        {
+          "heading": "La urgencia de preaprobación cambia",
+          "body": "Los compradores dependen de acceso claro a inventario abierto. Suprimir listados públicos crea fricción de valoración, complicando la gestión de riesgo de tasación para prestamistas y corredores."
+        }
+      ],
+      "my_take_heading": "Las redes de listados fuera del mercado conllevan gran responsabilidad legal",
+      "my_take": "Mantener el inventario en redes privadas bajo la apariencia de privacidad del vendedor crea una gran responsabilidad legal. Si no puedes demostrar que la exclusión del mercado abierto benefició al cliente, se acercan las sanciones regulatorias.",
+      "action_lo": "Prepara preaprobaciones con verificaciones rigurosas de valoración comparable cuando manejes contratos de compra originados de redes de listados privados.",
+      "action_realtor": "Documenta el consentimiento escrito del cliente y la justificación financiera explícita antes de listar cualquier propiedad fuera del MLS público.",
+      "cta_question": "¿Las redes de listados privados protegen la privacidad del vendedor o simplemente restringen la competencia de mercado?"
+    }
   ]
 }
