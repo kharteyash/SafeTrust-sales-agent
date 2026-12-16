@@ -168,5 +168,175 @@
       "action_realtor": "Adjust pricing strategies to match ultra-low transaction velocity in your local ZIP code.",
       "cta_question": "Are you relying on market recovery for 2027 growth, or taking share from competitors?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "ice-opens-encompass-to-custom-ai",
+      "title": "ICE abre sus plataformas hipotecarias a herramientas de IA personalizadas",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/",
+      "cover_text": "La IA entra hoy a tu sistema hipotecario",
+      "caption": "ICE ahora permite conectar herramientas de IA personalizadas directamente en Encompass y MSP. Esto cambia por completo la estrategia tecnologica en nuestra industria. Los prestamistas que dependan de programas basicos se van a quedar atras frente a los que crean procesos a su medida.\n\nEsto es lo que cambia cuando un expediente llega a evaluacion: sistemas automatizados revisaran los documentos antes de que un asesor procese el prestamo. Eso elimina condiciones y acelera los tiempos de entrega. Pero si el algoritmo comete un error, el riesgo legal cae por completo sobre el prestamista.\n\nEl programa comercial comun ya no da ventaja competitiva. Ganaran los prestamistas que usen conectores de datos para cerrar prestamos en dias y no en semanas.\n\nFuente : https://tinyurl.com/26hvnszw\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagelending #loanofficer #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagelending",
+        "#loanofficer",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Estrategia tecnologica",
+      "hook": "Abrir Encompass a la IA cambiara la evaluacion de prestamos de inmediato.",
+      "what_happened_heading": "ICE abre su plataforma a la inteligencia artificial personalizada",
+      "what_happened": "ICE Mortgage Technology abrio sus sistemas Encompass y MSP a las herramientas de IA desarrolladas por sus clientes. La empresa esta probando estos conectores con prestamistas seleccionados antes de su lanzamiento general.",
+      "breakdown": [
+        {
+          "heading": "Las plataformas tradicionales flexibilizan su control",
+          "body": "Los prestamistas ya pueden conectar sus propios algoritmos directamente en Encompass, la plataforma principal para procesar prestamos hipotecarios."
+        },
+        {
+          "heading": "La velocidad favorece a la tecnologia propia",
+          "body": "La automatizacion comun ya no da ventaja. Quienes desarrollan herramientas propias tienen acceso en tiempo real a los expedientes de prestamo."
+        },
+        {
+          "heading": "La revision se hara en tiempo real",
+          "body": "Al llegar el expediente, asistentes virtuales corregiran errores de documentacion antes de que un asesor abra la carpeta del cliente."
+        },
+        {
+          "heading": "El riesgo normativo recae en el prestamista",
+          "body": "Si tu IA personalizada malinterpreta el sistema de evaluacion automatica, la responsabilidad legal sera tuya y no de ICE."
+        }
+      ],
+      "my_take_heading": "La estrategia propia reemplaza a los programas comunes",
+      "my_take": "El software hipotecario basico ya no basta. La verdadera competencia ahora es ver quien construye algoritmos propios sobre la base de ICE para reducir el tiempo de evaluacion a la mitad.",
+      "action_lo": "Revisa tus tareas manuales para identificar cuales puedes automatizar hoy mismo.",
+      "action_realtor": "Trabaja con prestamistas que usen tecnologia propia para lograr cierres mas rapidos.",
+      "cta_question": "¿Estas creando tus propias herramientas de IA o sigues esperando actualizaciones comerciales?"
+    },
+    {
+      "slug": "equityprotect-deed-fraud-paper",
+      "title": "Limites de las alertas contra fraude de escrituras al descubierto",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/equityprotect-deed-fraud-prevention/",
+      "cover_text": "Las alertas de titulo no detienen el fraude",
+      "caption": "Los servicios de monitoreo de escrituras se venden como proteccion total, pero un nuevo informe revela sus fallas. Las alertas del condado te avisan cuando la escritura falsa ya se registro y el delito ocurrio.\n\nCon 9,359 denuncias ante el FBI y $173.6 millones en perdidas en 2024, las alertas reactivas no bastan.\n\nEsto cambia las cosas cuando el expediente llega a evaluacion: un asesor no puede confiar en busquedas de titulo basicas o alertas posteriores en casas pagadas. Necesitamos verificar la identidad antes de desembolsar el dinero, especialmente en propiedades sin hipoteca activa.\n\nSi no aseguras el titulo antes de mover los fondos, tu negocio queda totalmente expuesto.\n\nFuente : https://tinyurl.com/2b3sfb2l\n#SafetrustMortgage #MortgageIntelligenceDaily #realestate #mortgagebroker #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestate",
+        "#mortgagebroker",
+        "#homebuying"
+      ],
+      "hook_tag": "Riesgo de fraude",
+      "hook": "Las alertas del condado te avisan cuando ya te robaron tu propiedad.",
+      "what_happened_heading": "Informe expone las limitaciones de las alertas contra fraude",
+      "what_happened": "EquityProtect publico un informe que demuestra los limites de los servicios de monitoreo de escrituras del condado. El reporte destaca 9,359 denuncias ante el FBI y $173.6 millones en perdidas por fraude inmobiliario en 2024.",
+      "breakdown": [
+        {
+          "heading": "Las alertas gratuitas solo notifican transacciones completadas",
+          "body": "Las alertas del condado avisan al dueño despues de que se registra la transferencia fraudulenta en los registros publicos, no antes del cierre."
+        },
+        {
+          "heading": "Las perdidas por fraude alcanzaron niveles historicos",
+          "body": "Datos del FBI de 2024 muestran 9,359 denuncias registradas con perdidas por $173.6 millones en el sector inmobiliario de todo el pais."
+        },
+        {
+          "heading": "Verificar el titulo exige revisiones mas profundas",
+          "body": "Esto es lo que cambia al evaluar un caso: un asesor no puede depender de alertas del condado para confirmar la propiedad antes del cierre."
+        },
+        {
+          "heading": "El cierre requiere una prevencion activa",
+          "body": "Los prestamistas necesitan herramientas para verificar la identidad antes de desembolsar el dinero, en lugar de rastrear titulos despues del cierre."
+        }
+      ],
+      "my_take_heading": "Las notificaciones no son una proteccion real contra el fraude",
+      "my_take": "El monitoreo de escrituras es como una alarma que suena cuando la casa ya se quemo. La proteccion real exige verificar la identidad antes de entregar los fondos, no despues del registro.",
+      "action_lo": "Exige verificacion de identidad de multiples pasos en refinanciamientos y casas pagadas.",
+      "action_realtor": "Advierte a clientes con casas totalmente pagadas sobre engaños de suplantacion antes de listar.",
+      "cta_question": "¿Tu equipo verifica la identidad del propietario antes de autorizar el cierre o despues?"
+    },
+    {
+      "slug": "non-qm-grows-as-basel-iii-approaches",
+      "title": "Las tasas hipotecarias bajan de 7.5% mientras crece el mercado Non-QM",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-rates-non-qm-basel-iii/",
+      "cover_text": "Non-QM sube aunque las tasas sigan altas",
+      "caption": "Las tasas cayeron por debajo de 7.5%, pero el volumen de prestamos tradicionales no aumento. En su lugar, los prestamos no calificados o Non-QM (non-qualifying mortgage) estan cubriendo la demanda.\n\nCon los cambios de Basilea III (normas internacionales de reserva bancaria) previstos para 2028, los bancos comerciales se preparan para un giro importante en el manejo del riesgo hipotecario.\n\nEsto cambia la evaluacion de prestamos: un asesor hoy pasa mas tiempo analizando 12 meses de estados de cuenta y flujo de caja que formas W-2 tradicionales.\n\nSi esperas que regrese el volumen de prestamos convencionales, te estas perdiendo la oportunidad actual. Domina los productos no conformes antes de que los grandes bancos regresen.\n\nFuente : https://tinyurl.com/2ajnja28\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #loanofficer #realestateinvesting",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#loanofficer",
+        "#realestateinvesting"
+      ],
+      "hook_tag": "Estrategia Non-QM",
+      "hook": "Nuevas reglas bancarias cambiaran la competencia en prestamos no conformes para 2028.",
+      "what_happened_heading": "Las tasas hipotecarias bajan mientras cambian las regulaciones",
+      "what_happened": "Las tasas de prestamos conformes cayeron por debajo de 7.5%, pero el volumen de solicitudes se mantuvo plano. Mientras tanto, los prestamistas de productos no calificados o Non-QM se expandieron mientras los bancos se preparan para Basilea III en 2028.",
+      "breakdown": [
+        {
+          "heading": "La demanda conforme continua estancada",
+          "body": "La pequeña baja en las tasas por debajo de 7.5% no fue suficiente para impulsar las solicitudes de prestamos tradicionales en la industria."
+        },
+        {
+          "heading": "El mercado Non-QM atrae a independientes",
+          "body": "Los prestamistas usan productos Non-QM para atender a clientes que no cumplen las pautas estrictas de las agencias (Fannie Mae y Freddie Mac)."
+        },
+        {
+          "heading": "Las reservas bancarias cambiaran en 2028",
+          "body": "La flexibilizacion de Basilea III (normas internacionales de reserva bancaria) en 2028 modificara como los bancos comerciales mantienen activos hipotecarios en su balance."
+        },
+        {
+          "heading": "La revision manual impulsa las aprobaciones",
+          "body": "Al evaluar cada caso, la revision de estados de cuenta bancarios reemplaza la verificacion W-2 tradicional en un numero creciente de aprobaciones."
+        }
+      ],
+      "my_take_heading": "Los bancos comerciales recuperaran el mercado Non-QM",
+      "my_take": "Hoy los prestamistas independientes dominan el mercado Non-QM, pero la flexibilizacion de capital en 2028 permitira que los grandes bancos vuelvan a competir con fuerza en prestamos no conformes.",
+      "action_lo": "Especializate en prestamos Non-QM con estados de cuenta para captar trabajadores independientes.",
+      "action_realtor": "Busca dueños de negocio cuyos impuestos no reflejen sus ingresos reales usando productos Non-QM.",
+      "cta_question": "¿Tu negocio depende del volumen tradicional o los prestamos Non-QM ya dominan tu trabajo?"
+    },
+    {
+      "slug": "housing-recession-deepens-november-sales",
+      "title": "La recesion inmobiliaria se profundiza tras la caida de ventas en noviembre",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/housing-recession-deepens-what-los-need-prepare-2027",
+      "cover_text": "La recesion exige ganar cuota de mercado",
+      "caption": "La venta de casas usadas cayo un 14.7% interanual en noviembre a un ritmo anual de 3.49 millones. Es el nivel mas bajo registrado desde julio de 2010.\n\nLa recesion inmobiliaria es una realidad y la demanda natural no regresara para salvar a nadie en 2027.\n\nEsto cambia el trabajo de evaluacion: habra un control de credito estricto y cero margen de error. Con poco volumen de prestamos, las entidades no pueden arriesgarse a recomprar expediente alguno.\n\nSi tu estrategia depende de que el mercado se recupere, estas en problemas. Crecer el proximo año exige arrebatar los clientes directamente a tu competencia local.\n\nFuente : https://tinyurl.com/24bvxuuh\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #loanofficer #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#loanofficer",
+        "#realestateagent"
+      ],
+      "hook_tag": "Estrategia de mercado",
+      "hook": "Ventas en minimos de 16 años obligan a ganar mercado a competidores.",
+      "what_happened_heading": "Existente venta de casas cae a su nivel mas bajo en 16 años",
+      "what_happened": "La venta de casas usadas cayo un 14.7% interanual en noviembre a una tasa anual ajustada de 3.49 millones, el nivel mas bajo desde julio de 2010. Economistas confirman que la recesion hipotecaria hara que la produccion de 2027 dependa de ganar cuota de mercado.",
+      "breakdown": [
+        {
+          "heading": "El volumen de transacciones cae a niveles historicos",
+          "body": "El ritmo anual de 3.49 millones de viviendas representa la menor velocidad de transacciones registrada en el mercado desde julio de 2010."
+        },
+        {
+          "heading": "Crecer depende totalmente de captar mercado",
+          "body": "El volumen total no crecera en 2027, lo que significa que el crecimiento del prestamista vendra directamente de arrebatar mercado a competidores."
+        },
+        {
+          "heading": "Las excepciones exigen documentacion impecable",
+          "body": "Esto cambia la evaluacion de expedientes: un asesor no tolerara documentacion descuidada cuando cae el volumen de operaciones y se reducen las ganancias."
+        },
+        {
+          "heading": "La capacidad operativa debe adaptarse al mercado",
+          "body": "Los prestamistas no pueden esperar que la demanda natural salve sus metas financieras trimestrales en un mercado que sigue reduciendose."
+        }
+      ],
+      "my_take_heading": "El crecimiento natural del mercado no salvara tus expedientes",
+      "my_take": "No puedes esperar a que bajen las tasas para aumentar tus expedientes. En un mercado de 3.49 millones de ventas, tu crecimiento en 2027 proviene 100% de lo que le quites a tu competidor.",
+      "action_lo": "Identifica a tus 20 mejores agentes inmobiliarios locales y detecta que prestamistas estan perdiendo su negocio.",
+      "action_realtor": "Ajusta tus estrategias de precio a la baja velocidad de ventas en tu codigo postal.",
+      "cta_question": "¿Dependes de la recuperacion del mercado para 2027 o le estas quitando clientes a la competencia?"
+    }
   ]
 }
