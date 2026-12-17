@@ -168,5 +168,175 @@
       "action_realtor": "Confirm your preferred loan originators maintain back-end operational support during major corporate transitions.",
       "cta_question": "Will mega-team acquisitions become the primary driver of retail lender survival through 2027?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "refi-dollar-volume-plunge",
+      "title": "El volumen de refinanciamientos cae un 70% interanual",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/refinance-dollar-volume-plunges-70-year-ago",
+      "cover_text": "El volumen de refi cayó 70 % este año",
+      "caption": "El volumen de refinanciamientos cayó un 70 % interanual, pero la historia real es el tamaño del préstamo. Las solicitudes bajaron 56,2 %, mientras que el tamaño medio del préstamo de refinanciamiento cayó de $384 000 a $262 900. Cuando los montos de los préstamos caen más rápido que las solicitudes, significa que los refinanciamientos de tasa y plazo están muertos y la consolidación de deuda ha tomado el control. Los propietarios renuncian a las bajas tasas solo cuando la deuda de consumo los obliga. Desde la perspectiva del asesor, procesar un préstamo más pequeño requiere el mismo esfuerzo y verificaciones de cumplimiento, lo que reduce los márgenes operativos. Los prestamistas no pueden esperar a que las tasas bajen para arreglar el volumen. Deben adaptarse a manejar tamaños de préstamo más pequeños de forma rentable ahora.\n\nFuente : https://tinyurl.com/246p5a9w\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#mortgagebroker",
+        "#loanofficer"
+      ],
+      "hook_tag": "Análisis de mercado",
+      "hook": "El volumen de refi no solo se redujo, los préstamos promedio colapsaron por completo.",
+      "what_happened_heading": "Los dólares de refi sufren un colapso masivo interanual",
+      "what_happened": "El volumen de dólares de refi cayó un 70 % interanual para la semana que termina el 11 de diciembre, superando la caída del 56,2 % en las solicitudes totales. El monto medio solicitado cayó de $384 000 a $262 900 en ese mismo período.",
+      "breakdown": [
+        {
+          "heading": "Los tamaños de préstamo se están reduciendo rápido",
+          "body": "La caída del 70 % en dólares superó la disminución de solicitudes porque los prestatarios están tomando préstamos más pequeños. Los refinanciamientos de tasa y plazo de alto saldo casi desaparecieron del pipeline."
+        },
+        {
+          "heading": "La consolidación de deuda domina",
+          "body": "Los montos promedio más pequeños indican que los solicitantes actuales están sacando equidad por necesidad. Los prestatarios sacrifican bajas tasas solo para saldar deudas de consumo de mayor interés."
+        },
+        {
+          "heading": "Realidad a nivel de archivo de asesor",
+          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: montos menores reducen los ingresos por archivo, mientras que los pagos de salida requieren documentación de deuda a ingreso más rigurosa."
+        },
+        {
+          "heading": "Costos operativos fijos dañan beneficios",
+          "body": "Procesar un préstamo de $262 900 cuesta a los prestamistas el mismo overhead operativo que un préstamo de $384 000. Los márgenes se comprimen rápido cuando volumen y tamaño caen juntos."
+        }
+      ],
+      "my_take_heading": "Por qué la estrategia tradicional de refi está rota",
+      "my_take": "Los pipelines de refi ya no se impulsan por caídas de tasas, sino por la supervivencia de salidas de efectivo. La fijación de precios por archivo debe reestructurarse para balances promedio más bajos.",
+      "action_lo": "Enfoca el mensaje de venta en ahorros de consolidación de deuda, no en comparaciones de tasa hipotecaria.",
+      "action_realtor": "Apunta a propietarios con estrés de deuda que necesitan reducir su carga mensual total.",
+      "cta_question": "¿Cómo está ajustando tu organización las originaciones para seguir siendo rentable con montos promedio más pequeños?"
+    },
+    {
+      "slug": "va-residual-income-underwriting",
+      "title": "Por qué el ingreso residual VA supera el DTI estándar",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
+      "cover_text": "Por qué las pautas de ratio de deuda están fallando a los compradores",
+      "caption": "Con la proyección de la MBA de tasas de 30 años por encima del 7 % hasta 2027 y las morosidades graves subiendo al 1,60 %, los ratios de underwriting estándar muestran sus fallas. El DTI tradicional (cuánto ingreso va a la deuda) ignora costos de vida, tamaño familiar y impuestos. El underwriting de VA lo descubrió hace décadas al enfocarse en el ingreso residual (efectivo restante después de pagar todas las facturas). Como asesor, veo archivos de alto DTI aprobados que dejan a las familias sin recursos, mientras que los prestatarios con flujo de efectivo sólido son rechazados. Si las altas tasas se quedan, los prestamistas deben mirar más allá del DTI para proteger sus pipelines y a sus prestatarios.\n\nFuente : https://tinyurl.com/25y6zp4x\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#homebuying",
+        "#housingmarket"
+      ],
+      "hook_tag": "Estrategia de underwriting",
+      "hook": "Las altas tasas hipotecarias revelan por qué los ratios DTI estándar pierden el riesgo real del prestatario.",
+      "what_happened_heading": "Las altas tasas empujan las morosidades graves al alza",
+      "what_happened": "La MBA proyecta que las tasas hipotecarias de 30 años permanecerán por encima del 7 % hasta 2027. Mientras tanto, la morosidad grave subió al 1,60 % en el tercer trimestre de 2026.",
+      "breakdown": [
+        {
+          "heading": "El estándar de ratio DTI falla",
+          "body": "El DTI tradicional (cuánto ingreso va a la deuda) mide la deuda contra el ingreso bruto. Ignora completamente el tamaño familiar, la carga fiscal local y los gastos cotidianos reales."
+        },
+        {
+          "heading": "Ventaja de flujo de efectivo VA",
+          "body": "Los préstamos VA evalúan el ingreso residual (efectivo neto mensual después de pagar todas las facturas e impuestos). Este benchmark de flujo de efectivo real mide el ingreso discrecional con mayor precisión."
+        },
+        {
+          "heading": "Realidad a nivel de archivo de asesor",
+          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: los archivos de alto DTI fallan el underwriting automatizado, pero los cálculos de ingreso residual prueban si el flujo de efectivo familiar realmente funciona."
+        },
+        {
+          "heading": "Altas tasas requieren mejor matemática",
+          "body": "Con tasas por encima del 7 % hasta 2027, los prestatarios cualificados en papel fallan en la vida real. Enfocarse en el flujo de efectivo residual real previene el incumplimiento temprano a medida que la carga de deuda aumenta."
+        }
+      ],
+      "my_take_heading": "El DTI es una medida perezosa",
+      "my_take": "Los límites estándar de deuda a ingreso ocultan el estrés familiar. El flujo de efectivo, no los ratios brutos, determina si un propietario mantiene su casa cuando las tasas se mantienen altas.",
+      "action_lo": "Calcula el flujo de efectivo residual neto antes de preaprobar archivos de ingresos ajustados al límite DTI máximo.",
+      "action_realtor": "Educa a los compradores sobre los costos netos mensuales reales en lugar de confiar solo en ratios de deuda amplios.",
+      "cta_question": "¿Debería el underwriting convencional adoptar los estándares de ingreso residual VA para combatir las morosidades graves crecientes?"
+    },
+    {
+      "slug": "uwm-one-day-heloc",
+      "title": "UWM lanza HELOCs de un día en la carrera de corredores",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/uwm-adds-one-day-heloc-closings-lenders-race-home-equity-business",
+      "cover_text": "La carrera por la equidad de la casa se vuelve de un día",
+      "caption": "UWM acaba de lanzar HELOCs instantáneos con cierres en un día junto con nuevos productos HELOC de primer gravamen. Cuando el volumen de compras tradicionales disminuye, la equidad de la casa se convierte en el campo de batalla. Un HELOC (línea de crédito contra la equidad sin tocar la tasa principal) permite a los propietarios acceder a efectivo sin renunciar a las tasas hipotecarias del 3 %. Desde la perspectiva del asesor, los tiempos de respuesta de un día ponen una presión inmensa en las valoraciones automáticas de propiedad y la verificación rápida de títulos. Los corredores independientes ahora tienen las herramientas para vencer a las fintechs en velocidad mientras protegen las hipotecas de bajo interés existentes.\n\nFuente : https://tinyurl.com/2dbzl8aa\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#homebuying"
+      ],
+      "hook_tag": "Lanzamiento de producto",
+      "hook": "Los prestamistas mayoristas compiten para convertir la equidad de la casa en efectivo instantáneo.",
+      "what_happened_heading": "UWM presenta productos HELOC centrados en velocidad",
+      "what_happened": "United Wholesale Mortgage lanzó HELOCs instantáneos con aprobaciones digitales y cierres en un día. También introdujeron HELOCs de primer gravamen con periodos de retiro de 3 y 5 años para propietarios sin deuda.",
+      "breakdown": [
+        {
+          "heading": "Los corredores apuntan a la equidad bloqueada",
+          "body": "Con los mercados de compra restringidos, los grandes prestamistas se están enfocando directamente en líneas de crédito contra la equidad (HELOCs, préstamos que permiten a los propietarios pedir prestado contra la equidad sin reemplazar la hipoteca principal)."
+        },
+        {
+          "heading": "La velocidad se vuelve diferenciador",
+          "body": "Ofrecer ventanas de cierre de un día permite a los corredores independientes competir directamente con fintechs rápidas y compañías de préstamos personales."
+        },
+        {
+          "heading": "Realidad a nivel de archivo de asesor",
+          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: las valoraciones digitales automatizadas reemplazan las tasaciones completas, impulsando la validación de títulos y las verificaciones de fraude a tiempos ultra rápidos."
+        },
+        {
+          "heading": "Aprovechando propiedades claras y libres",
+          "body": "Las opciones de HELOC de primer gravamen apuntan específicamente a propietarios que poseen totalmente sus casas, dando a los prestamistas una nueva vía de volumen sin tocar las bajas tasas bloqueadas."
+        }
+      ],
+      "my_take_heading": "Los HELOCs reemplazan los refi de salida de efectivo",
+      "my_take": "La velocidad es la nueva tasa. Los prestamistas que no cierran productos de equidad en días perderán el acceso a la equidad de los propietarios bloqueada.",
+      "action_lo": "Añade ofertas instantáneas de equidad a las campañas de marketing a clientes anteriores para capturar el negocio de extracción de equidad.",
+      "action_realtor": "Asóciate con LOs en opciones de equidad para clientes que buscan renovar en lugar de vender.",
+      "cta_question": "¿Pueden los productos HELOC TPO rápidos compensar la caída de volúmenes tradicionales de compra y refinanciamiento en 2027?"
+    },
+    {
+      "slug": "movement-churchill-team-acquisition",
+      "title": "Movement Mortgage adquiere 65 sucursales Churchill",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/movement-lands-65-branch-churchill-team-eyes-3-billion-annual-production",
+      "cover_text": "Movement agrega equipo hipotecario de 3 mil millones",
+      "caption": "Movement Mortgage acaba de incorporar a 210 profesionales en 65 sucursales de Churchill Mortgage, agregando aproximadamente $3 billion en producción anual. En el mercado actual, crecer el volumen de préstamos orgánicamente es brutal. Los prestamistas agresivos están consolidando escala al adquirir canales de distribución establecidos y redes de referencia. Operar bajo un modelo co-branded permite a los originadores mantener la confianza local mientras ganan poder operativo. Al haber visto migraciones operativas desde el lado de underwriting, integrar 210 oficiales de préstamos sin ralentizar los tiempos de respuesta es la prueba real. La supervivencia minorista en 2027 pertenece a plataformas que escalan inteligentemente.\n\nFuente : https://tinyurl.com/269bmebz\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#realestateagent"
+      ],
+      "hook_tag": "Consolidación de la industria",
+      "hook": "Los prestamistas ya no construyen volumen orgánicamente; compran canales de distribución establecidos",
+      "what_happened_heading": "Movement Mortgage expande su huella minorista significativamente",
+      "what_happened": "Movement Mortgage añadió aproximadamente 210 profesionales hipotecarios en 65 sucursales de Churchill Mortgage. La transición se proyecta que añada $3 billion en volumen anual de préstamos bajo una estructura minorista co-branded.",
+      "breakdown": [
+        {
+          "heading": "La escala exige volumen instantáneo",
+          "body": "En un mercado ajustado, la contratación orgánica de LOs es demasiado lenta. Comprar equipos minoristas establecidos aporta volumen de red de referencia instantáneo para impulsar las plataformas de prestamistas."
+        },
+        {
+          "heading": "El co-branding preserva lealtad",
+          "body": "Operar como Churchill Mortgage impulsado por Movement Mortgage conserva décadas de equity de marca local mientras aprovecha la escala operativa de Movement."
+        },
+        {
+          "heading": "Realidad a nivel de archivo de asesor",
+          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: incorporar 210 originadores de un día prueba la capacidad de underwriting, requiriendo estandarización estricta en nuevas sucursales regionales."
+        },
+        {
+          "heading": "La consolidación minorista acelera",
+          "body": "Los bancos hipotecarios independientes de tamaño medio deben lograr una escala masiva o asociarse con gigantes de plataforma para sobrevivir a los márgenes cada vez más estrechos."
+        }
+      ],
+      "my_take_heading": "La distribución supera las originaciones",
+      "my_take": "La consolidación ya no se trata de recortar costos, sino de adquirir relaciones de agentes probadas y distribución local de mercado.",
+      "action_lo": "Aprovecha la escala operativa de la empresa matriz para proteger tus relaciones de co-branding y de referencia local.",
+      "action_realtor": "Confirma que los originadores preferidos mantengan soporte operativo tras grandes transiciones corporativas.",
+      "cta_question": "¿Se convertirán las adquisiciones de mega equipos en el principal motor de supervivencia de los prestamistas minoristas hasta 2027?"
+    }
   ]
 }
