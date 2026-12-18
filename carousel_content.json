@@ -1,12 +1,96 @@
 {
   "carousels": [
     {
-      "slug": "refi-dollar-volume-plunge",
-      "title": "Refinance Dollar Volume Plunges 70% Year-Over-Year",
+      "slug": "usda-zero-down-adu-financing",
+      "title": "USDA Opens Zero-Down Loans to Income-Producing ADUs",
       "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/refinance-dollar-volume-plunges-70-year-ago",
-      "cover_text": "Refi volume crashed 70 percent this year",
-      "caption": "Refinance dollar volume crashed 70% year over year, but the real story is loan size. Applications dropped 56.2%, while the average requested refinance loan size plunged from $384,000 to $262,900. When loan amounts drop faster than app counts, it means rate-and-term refinances are dead and debt consolidation has taken over. Homeowners are giving up low rates only when consumer debt forces their hand. From an underwriting perspective, processing a smaller loan requires the exact same effort and compliance checks, which eats up operational margins. Lenders cannot wait for rate cuts to fix volume. They must adapt to managing smaller loan sizes profitably right now.\n\nSource : https://tinyurl.com/246p5a9w\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #loanofficer",
+      "source_url": "https://nationalmortgageprofessional.com/news/usda-expands-zero-down-financing-homes-rental-adus",
+      "cover_text": "Zero down payment meets rental income",
+      "caption": "The USDA just handed rural buyers a massive opportunity starting December 28. For years, buyers looking at homes with income-producing ADUs (accessory dwelling units) were locked out of zero-down USDA (United States Department of Agriculture) financing. That restriction is officially gone. Now, buyers can purchase single-family homes with rental units using 100 percent financing. From an underwriting perspective, this shifts how we evaluate property eligibility and appraisal setup on rural multi-use lots. Loan officers and realtors who know their local USDA eligibility maps can unlock entirely new inventory for cash-strapped buyers needing rental offset.\n\nSource : https://tinyurl.com/26olxotj\n#SafetrustMortgage #MortgageIntelligenceDaily #homebuying #realestateinvesting #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#homebuying",
+        "#realestateinvesting",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Rural Housing Rule",
+      "hook": "Rural buyers can now buy multi-unit potential with zero money down.",
+      "what_happened_heading": "USDA removes long-standing ban on rental units",
+      "what_happened": "Starting December 28, the USDA allows zero-down home loans on properties with income-producing accessory dwelling units (ADUs). This expands financing options for rural buyers purchasing properties with rental potential.",
+      "breakdown": [
+        {
+          "heading": "A major shift for rural buyers",
+          "body": "USDA (United States Department of Agriculture) loans previously banned properties with rental units. That rule killed deals on properties with detached guest houses or garage apartments."
+        },
+        {
+          "heading": "Unlocking extra cash flow",
+          "body": "Borrowers can now buy single-family homes containing one or more income-producing ADUs. This opens up house-hacking opportunities in eligible rural zones."
+        },
+        {
+          "heading": "What underwriters look for on these files",
+          "body": "Here's what this actually changes when a file hits underwriting: underwriter guidelines will scrutinize whether the property remains primarily residential while verifying rental income rules."
+        },
+        {
+          "heading": "Expanding access without cash down",
+          "body": "Buyers no longer need conventional 15% to 20% down payments just to purchase a home that features an income-producing unit."
+        }
+      ],
+      "my_take_heading": "The real play for suburban-edge markets",
+      "my_take": "Zero-down financing for rental-capable homes changes the math for entry-level buyers facing high monthly payments.",
+      "action_lo": "Audit your local USDA-eligible boundary maps for properties with guest houses or accessory units.",
+      "action_realtor": "Target listings with detached units in USDA zones to market as zero-down income generators.",
+      "cta_question": "Will this USDA update drive more first-time buyers toward rural fringe markets?"
+    },
+    {
+      "slug": "builder-price-cuts-december",
+      "title": "Builders Slash Prices 7 Percent as Confidence Plunges",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/139034/builder-price-cuts-december-2026",
+      "cover_text": "Builders are finally slashing home listing prices",
+      "caption": "Builders are finally giving up on relying solely on rate buydowns. In December, homebuilders cut prices by 7% on average—the biggest drop in four years—as sentiment hit a low not seen since 2012. When a file hits underwriting, these outright price reductions ripple through the appraisal process, pushing down neighborhood comps (comparable sales) and impacting appraisal values across recent builds. For agents and loan officers, this means it is time to re-evaluate clients who walked away from new builds earlier this year. The negotiating leverage has clearly flipped.\n\nSource : https://tinyurl.com/23rk36xw\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #homebuying #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#homebuying",
+        "#loanofficer"
+      ],
+      "hook_tag": "New Construction",
+      "hook": "Builders are pivoting from interest rate buydowns to direct price cuts.",
+      "what_happened_heading": "Homebuilder sentiment falls as price cuts deepen",
+      "what_happened": "Builders slashed home prices by an average of 7% in December, representing the largest drop in four years. At the same time, builder confidence dropped to its lowest level since 2012.",
+      "breakdown": [
+        {
+          "heading": "Concessions are no longer enough",
+          "body": "Temporary rate buydowns stopped pulling buyers off the fence. Builders are now forced to trim baseline sticker prices to move sitting inventory."
+        },
+        {
+          "heading": "Confidence hits a 12-year low",
+          "body": "Builder sentiment collapsed to levels not seen since 2012 as buyer demand pulled back late in the year."
+        },
+        {
+          "heading": "The underwriter view on builder cuts",
+          "body": "Here's what this actually changes when a file hits underwriting: lower sales prices pull down neighborhood comps (comparable sales), affecting appraisals across entire master-planned communities."
+        },
+        {
+          "heading": "Leverage flips back to buyers",
+          "body": "Buyers negotiating on new construction have more room to push on baseline pricing rather than settling for upgrade credits."
+        }
+      ],
+      "my_take_heading": "Direct price cuts signal shifting developer math",
+      "my_take": "When builders drop sticker prices by 7%, they admit interest rate incentives are no longer covering for oversupplied price points.",
+      "action_lo": "Re-underwrite pre-approved clients for new construction homes with updated, lower purchase prices.",
+      "action_realtor": "Negotiate baseline price cuts first before discussing builder financing incentives or closing cost credits.",
+      "cta_question": "Are price cuts enough to re-engage buyers, or do rates need to pull back further?"
+    },
+    {
+      "slug": "rate-locked-equity-tapped-second-liens",
+      "title": "$12.6 Trillion in Home Equity Is Locked Behind Low Rates",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/139036/rate-locked-home-equity-q3-2026",
+      "cover_text": "How to unlock $12.6 trillion in equity",
+      "caption": "Homeowners are sitting on $12.6 trillion in accessible equity, but nearly 96% of that wealth is locked behind mortgage rates lower than today's market. Re-writing a 3% first mortgage to pull out cash makes zero financial sense. When a file hits underwriting, adding a second mortgage or HELOC (home equity line of credit) means evaluating layered debt and watching DTI (debt-to-income ratio) closely. Loan officers who pivot from full cash-out refis to second-lien strategies will win the equity extraction game while protecting their clients' rock-bottom primary rates.\n\nSource : https://tinyurl.com/25gl74v7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
@@ -14,329 +98,75 @@
         "#mortgagebroker",
         "#loanofficer"
       ],
-      "hook_tag": "Market Analysis",
-      "hook": "Refinance volume didn't just shrink, average loan sizes completely collapsed.",
-      "what_happened_heading": "Refinance dollars experience massive year-over-year crash",
-      "what_happened": "Refinance dollar volume dropped 70% year over year for the week ending December 11, outstripping the 56.2% decline in total applications. The average requested refinance loan amount fell from $384,000 down to $262,900 over that same period.",
+      "hook_tag": "Equity Strategy",
+      "hook": "Cash-out refinances are obsolete for nearly 96% of equity holders.",
+      "what_happened_heading": "Homeowners hold massive equity locked in low rates",
+      "what_happened": "Homeowners hold a record $12.6 trillion in accessible equity, but nearly 96% of it is tied to mortgages below current rates. Replacing low first-mortgage rates makes traditional cash-out refinances impractical for most owners.",
       "breakdown": [
         {
-          "heading": "Loan sizes are shrinking fast",
-          "body": "The 70% dollar drop outpaced application declines because borrowers are taking out smaller loans. High-balance rate-and-term refinances have almost completely disappeared from the pipeline."
+          "heading": "The rate-lock reality",
+          "body": "Homeowners sit on record equity but refuse to touch their 3% or 4% primary mortgage rates."
         },
         {
-          "heading": "Debt consolidation takes over",
-          "body": "Smaller average loan amounts signal that current applicants are tapping equity out of necessity. Borrowers are sacrificing low rates only to clear higher-interest consumer debt."
+          "heading": "The rise of second liens",
+          "body": "HELOCs (home equity lines of credit) and standalone second mortgages have become the primary tools to extract equity without resetting the first rate."
         },
         {
-          "heading": "Underwriting file level reality",
-          "body": "Here's what this actually changes when a file hits underwriting: lower loan amounts tighten lender revenue per file, while cash-out payoffs require heavier debt-to-income documentation."
+          "heading": "Underwriting layered debt risk",
+          "body": "Here's what this actually changes when a file hits underwriting: dual mortgage payments push DTI (debt-to-income ratio) higher, requiring strict verification of second-lien terms."
         },
         {
-          "heading": "Fixed operational costs hurt profits",
-          "body": "Processing a $262,900 loan costs lenders the same operational overhead as a $384,000 loan. Profit margins compress fast when volume and loan size drop together."
+          "heading": "Preserving legacy low rates",
+          "body": "Borrowers preserve low interest expense on their main balance while accessing needed cash for home improvements or debt consolidation."
         }
       ],
-      "my_take_heading": "Why traditional refi strategy is broken",
-      "my_take": "Refinance pipelines are no longer driven by rate drops, but by cash-out survival. Lenders pricing per file must restructure for lower average loan balances.",
-      "action_lo": "Focus pitch messaging on debt consolidation savings rather than mortgage rate comparisons.",
-      "action_realtor": "Target debt-stressed homeowners who need to downsize to manage total monthly obligation burdens.",
-      "cta_question": "How is your organization adjusting originations to remain profitable on smaller average loan amounts?"
+      "my_take_heading": "Second liens are the new primary product",
+      "my_take": "First-mortgage refi volume is capped until rates drop, making second liens the core debt management strategy for homeowners.",
+      "action_lo": "Pitch standalone second mortgages and HELOCs to your past client database holding sub-4% rates.",
+      "action_realtor": "Show homeowners how tapping equity via second liens can finance home renovations prior to listing.",
+      "cta_question": "How heavily is your originations team leaning into second-lien products heading into next year?"
     },
     {
-      "slug": "va-residual-income-underwriting",
-      "title": "Why VA Residual Income Outperforms Standard DTI",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
-      "cover_text": "Why debt ratio guidelines are failing buyers",
-      "caption": "With the MBA projecting 30-year rates above 7% through 2027 and serious delinquencies climbing to 1.60%, standard underwriting ratios are showing their flaws. Traditional DTI (how much income goes to debt) ignores living costs, family size, and taxes. VA underwriting figured this out decades ago by focusing on residual income (cash left after paying all bills). As an underwriter, I see high-DTI files get approved that leave families broke, while solid cash-flow borrowers get turned away. If high rates are here to stay, lenders must look beyond DTI to protect their pipelines and their borrowers.\n\nSource : https://tinyurl.com/25y6zp4x\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#homebuying",
-        "#housingmarket"
-      ],
-      "hook_tag": "Underwriting Strategy",
-      "hook": "High mortgage rates expose why standard DTI ratios miss real borrower risk.",
-      "what_happened_heading": "Higher rates push serious delinquencies higher",
-      "what_happened": "The MBA projects 30-year mortgage rates will remain above 7% through 2027. Meanwhile, serious mortgage delinquency rose to 1.60% in the third quarter of 2026.",
-      "breakdown": [
-        {
-          "heading": "DTI ratio standard falls short",
-          "body": "Traditional DTI (how much income goes to debt) measures debt against gross income. It completely ignores family size, local tax burdens, and actual everyday living expenses."
-        },
-        {
-          "heading": "The VA cash flow advantage",
-          "body": "VA loans evaluate residual income (net monthly cash left after paying all bills and taxes). This real cash flow benchmark measures discretionary income far more accurately."
-        },
-        {
-          "heading": "Underwriting file level reality",
-          "body": "Here's what this actually changes when a file hits underwriting: high-DTI files fail standard automated underwriting, yet residual income calculations prove whether family cash flow actually works."
-        },
-        {
-          "heading": "Higher rates require better math",
-          "body": "With rates above 7% through 2027, paper-qualified borrowers fail in real life. Focusing on true residual cash flow prevents early payment default as debt burdens rise."
-        }
-      ],
-      "my_take_heading": "DTI is a lazy measurement",
-      "my_take": "Standard debt-to-income limits hide household stress. Cash flow, not raw ratios, determines whether a homeowner keeps their house when rates stay high.",
-      "action_lo": "Calculate borrower net residual cash flow before pre-approving tight income files at top DTI limits.",
-      "action_realtor": "Educate buyers on true monthly net out-of-pocket costs instead of relying solely on broad debt ratios.",
-      "cta_question": "Should conventional underwriting adopt VA residual income standards to combat rising serious delinquencies?"
-    },
-    {
-      "slug": "uwm-one-day-heloc",
-      "title": "UWM Launches One-Day HELOCs in Broker Race",
+      "slug": "non-qm-tops-2027-growth",
+      "title": "Half of Mortgage Pros See Non-QM as Main Growth Engine",
       "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/uwm-adds-one-day-heloc-closings-lenders-race-home-equity-business",
-      "cover_text": "The race for home equity turns one-day",
-      "caption": "UWM just launched Instant HELOCs with one-day closings alongside new First-Lien HELOC products. When traditional purchase volume slows, tapping home equity becomes the battleground. A HELOC (borrowing against home equity without touching your main rate) lets homeowners access cash without giving up 3% mortgage rates. From an underwriting perspective, one-day turn times put immense pressure on automated property valuations and rapid title verification. Independent brokers now have the tools to beat fintechs on speed while protecting their clients' existing low-rate mortgages.\n\nSource : https://tinyurl.com/2dbzl8aa\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homebuying",
+      "source_url": "https://nationalmortgageprofessional.com/news/non-qm-tops-2027-growth-expectations-referrals-remain-priority",
+      "cover_text": "Non-QM takes center stage for market growth",
+      "caption": "Non-QM (non-qualified mortgage) is no longer a niche product line. A survey of 600 mortgage pros found nearly 49.3% view Non-QM as the single biggest growth driver—outpacing other products by nearly four times. But having Non-QM on your rate sheet isn't enough. When a file hits underwriting, analyzing 12 or 24 months of bank statements demands a completely different skill set than reading W-2s (wage statement forms) or tax returns. Originators who master these guidelines and educate realtors on self-employed options will capture market share that traditional lenders leave behind.\n\nSource : https://tinyurl.com/2atwc28u\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #realestateagent",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#mortgagebroker",
         "#loanofficer",
-        "#homebuying"
-      ],
-      "hook_tag": "Product Launch",
-      "hook": "Wholesale lenders are racing to turn home equity into instant liquid cash.",
-      "what_happened_heading": "UWM introduces speed-focused HELOC products",
-      "what_happened": "United Wholesale Mortgage launched Instant HELOCs featuring digital approvals and one-day closing capabilities. They also introduced First-Lien HELOCs with 3-year and 5-year draw periods for debt-free homeowners.",
-      "breakdown": [
-        {
-          "heading": "Brokers target locked equity",
-          "body": "With purchase markets constrained, major lenders are pivoting directly to home equity lines of credit (HELOCs, loans letting homeowners borrow against equity without replacing primary mortgages)."
-        },
-        {
-          "heading": "Speed becomes the differentiator",
-          "body": "Offering one-day closing windows allows independent mortgage brokers to compete directly against fast fintech lenders and personal loan companies."
-        },
-        {
-          "heading": "Underwriting file level reality",
-          "body": "Here's what this actually changes when a file hits underwriting: automated digital valuations replace full appraisals, pushing title validation and fraud checks into ultra-fast turn times."
-        },
-        {
-          "heading": "Tapping clear-and-free properties",
-          "body": "First-lien HELOC options specifically target homeowners who fully own their homes, giving lenders a fresh avenue for volume without touching locked low rates."
-        }
-      ],
-      "my_take_heading": "HELOCs are replacing cash-out refis",
-      "my_take": "Speed is the new rate. Lenders who cannot close home equity products in days will lose access to locked-in homeowner equity.",
-      "action_lo": "Add instant home equity offerings to past-client marketing campaigns to capture equity extraction business.",
-      "action_realtor": "Partner with LOs on equity options for clients looking to renovate rather than sell.",
-      "cta_question": "Can fast TPO HELOC products offset declining traditional purchase and refinance volumes in 2027?"
-    },
-    {
-      "slug": "movement-churchill-team-acquisition",
-      "title": "Movement Mortgage Acquires 65 Churchill Branches",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/movement-lands-65-branch-churchill-team-eyes-3-billion-annual-production",
-      "cover_text": "Movement adds 3 billion dollar mortgage team",
-      "caption": "Movement Mortgage just landed 210 pros across 65 branches from Churchill Mortgage, adding an estimated $3 billion in annual production. In today's market, growing loan volume organically is brutal. Aggressive lenders are consolidating scale by acquiring established distribution channels and referral networks. Operating under a co-branded model allows originators to keep local trust while gaining operational power. Having seen operational migrations from the underwriting side, integrating 210 loan officers without slowing down turn times is the real test. Retail survival in 2027 belongs to platforms that scale smart.\n\nSource : https://tinyurl.com/269bmebz\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
         "#realestateagent"
       ],
-      "hook_tag": "Industry Consolidation",
-      "hook": "Lenders aren't building volume organically anymore; they are buying established distribution.",
-      "what_happened_heading": "Movement Mortgage expands retail footprint significantly",
-      "what_happened": "Movement Mortgage added approximately 210 mortgage professionals across 65 branch locations from Churchill Mortgage. The transition is projected to add $3 billion in annual loan volume under a cobranded retail structure.",
+      "hook_tag": "Product Shift",
+      "hook": "Half the mortgage industry expects Non-QM to drive volume next year.",
+      "what_happened_heading": "Industry survey highlights Non-QM product momentum",
+      "what_happened": "A survey of 600 mortgage professionals revealed 49.3% expect Non-QM (non-qualified mortgage) to yield the highest growth in 2027. Despite product focus, pros still cite referral relationships as their top business driver.",
       "breakdown": [
         {
-          "heading": "Scale demands instant volume",
-          "body": "In a tight market, organic LO recruitment is too slow. Buying established retail teams brings instant referral network volume to fuel lender platforms."
+          "heading": "Almost four times other products",
+          "body": "Nearly half of surveyed originators chose Non-QM over conventional or government loans for growth potential."
         },
         {
-          "heading": "Cobranding preserves loyalty",
-          "body": "Operating as Churchill Mortgage powered by Movement Mortgage preserves decades of local brand equity while leveraging Movement's back-end operational scale."
+          "heading": "Serving self-employed borrowers",
+          "body": "Non-QM fills the gap for self-employed and non-traditional buyers who fail standard W-2 (wage statement form) income verification guidelines."
         },
         {
-          "heading": "Underwriting file level reality",
-          "body": "Here's what this actually changes when a file hits underwriting: onboarding 210 originators overnight tests underwriting capacity, requiring strict standardization across new regional branches."
+          "heading": "Underwriting bank statements vs tax returns",
+          "body": "Here's what this actually changes when a file hits underwriting: bank statement income analysis requires calculating gross revenue expenses rather than reviewing standard tax schedules."
         },
         {
-          "heading": "Retail consolidation accelerates",
-          "body": "Mid-sized independent mortgage bankers must either achieve massive scale or partner with platform giants to survive thinning margin environments."
+          "heading": "Relationships remain the real engine",
+          "body": "Product offerings mean nothing without strong referral partners who understand how to structure non-agency deals."
         }
       ],
-      "my_take_heading": "Distribution trumps originations",
-      "my_take": "Consolidation isn't about cutting costs anymore; it's about acquiring proven realtor relationships and local market distribution.",
-      "action_lo": "Leverage parent-company operational scale to protect your local co-branding and referral network relationships.",
-      "action_realtor": "Confirm your preferred loan originators maintain back-end operational support during major corporate transitions.",
-      "cta_question": "Will mega-team acquisitions become the primary driver of retail lender survival through 2027?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "refi-dollar-volume-plunge",
-      "title": "El volumen de refinanciamientos cae un 70% interanual",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/refinance-dollar-volume-plunges-70-year-ago",
-      "cover_text": "El volumen de refi cayó 70 % este año",
-      "caption": "El volumen de refinanciamientos cayó un 70 % interanual, pero la historia real es el tamaño del préstamo. Las solicitudes bajaron 56,2 %, mientras que el tamaño medio del préstamo de refinanciamiento cayó de $384 000 a $262 900. Cuando los montos de los préstamos caen más rápido que las solicitudes, significa que los refinanciamientos de tasa y plazo están muertos y la consolidación de deuda ha tomado el control. Los propietarios renuncian a las bajas tasas solo cuando la deuda de consumo los obliga. Desde la perspectiva del asesor, procesar un préstamo más pequeño requiere el mismo esfuerzo y verificaciones de cumplimiento, lo que reduce los márgenes operativos. Los prestamistas no pueden esperar a que las tasas bajen para arreglar el volumen. Deben adaptarse a manejar tamaños de préstamo más pequeños de forma rentable ahora.\n\nFuente : https://tinyurl.com/246p5a9w\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #mortgagebroker #loanofficer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#mortgagebroker",
-        "#loanofficer"
-      ],
-      "hook_tag": "Análisis de mercado",
-      "hook": "El volumen de refi no solo se redujo, los préstamos promedio colapsaron por completo.",
-      "what_happened_heading": "Los dólares de refi sufren un colapso masivo interanual",
-      "what_happened": "El volumen de dólares de refi cayó un 70 % interanual para la semana que termina el 11 de diciembre, superando la caída del 56,2 % en las solicitudes totales. El monto medio solicitado cayó de $384 000 a $262 900 en ese mismo período.",
-      "breakdown": [
-        {
-          "heading": "Los tamaños de préstamo se están reduciendo rápido",
-          "body": "La caída del 70 % en dólares superó la disminución de solicitudes porque los prestatarios están tomando préstamos más pequeños. Los refinanciamientos de tasa y plazo de alto saldo casi desaparecieron del pipeline."
-        },
-        {
-          "heading": "La consolidación de deuda domina",
-          "body": "Los montos promedio más pequeños indican que los solicitantes actuales están sacando equidad por necesidad. Los prestatarios sacrifican bajas tasas solo para saldar deudas de consumo de mayor interés."
-        },
-        {
-          "heading": "Realidad a nivel de archivo de asesor",
-          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: montos menores reducen los ingresos por archivo, mientras que los pagos de salida requieren documentación de deuda a ingreso más rigurosa."
-        },
-        {
-          "heading": "Costos operativos fijos dañan beneficios",
-          "body": "Procesar un préstamo de $262 900 cuesta a los prestamistas el mismo overhead operativo que un préstamo de $384 000. Los márgenes se comprimen rápido cuando volumen y tamaño caen juntos."
-        }
-      ],
-      "my_take_heading": "Por qué la estrategia tradicional de refi está rota",
-      "my_take": "Los pipelines de refi ya no se impulsan por caídas de tasas, sino por la supervivencia de salidas de efectivo. La fijación de precios por archivo debe reestructurarse para balances promedio más bajos.",
-      "action_lo": "Enfoca el mensaje de venta en ahorros de consolidación de deuda, no en comparaciones de tasa hipotecaria.",
-      "action_realtor": "Apunta a propietarios con estrés de deuda que necesitan reducir su carga mensual total.",
-      "cta_question": "¿Cómo está ajustando tu organización las originaciones para seguir siendo rentable con montos promedio más pequeños?"
-    },
-    {
-      "slug": "va-residual-income-underwriting",
-      "title": "Por qué el ingreso residual VA supera el DTI estándar",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/va-residual-income-cash-flow/",
-      "cover_text": "Por qué las pautas de ratio de deuda están fallando a los compradores",
-      "caption": "Con la proyección de la MBA de tasas de 30 años por encima del 7 % hasta 2027 y las morosidades graves subiendo al 1,60 %, los ratios de underwriting estándar muestran sus fallas. El DTI tradicional (cuánto ingreso va a la deuda) ignora costos de vida, tamaño familiar y impuestos. El underwriting de VA lo descubrió hace décadas al enfocarse en el ingreso residual (efectivo restante después de pagar todas las facturas). Como asesor, veo archivos de alto DTI aprobados que dejan a las familias sin recursos, mientras que los prestatarios con flujo de efectivo sólido son rechazados. Si las altas tasas se quedan, los prestamistas deben mirar más allá del DTI para proteger sus pipelines y a sus prestatarios.\n\nFuente : https://tinyurl.com/25y6zp4x\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#homebuying",
-        "#housingmarket"
-      ],
-      "hook_tag": "Estrategia de underwriting",
-      "hook": "Las altas tasas hipotecarias revelan por qué los ratios DTI estándar pierden el riesgo real del prestatario.",
-      "what_happened_heading": "Las altas tasas empujan las morosidades graves al alza",
-      "what_happened": "La MBA proyecta que las tasas hipotecarias de 30 años permanecerán por encima del 7 % hasta 2027. Mientras tanto, la morosidad grave subió al 1,60 % en el tercer trimestre de 2026.",
-      "breakdown": [
-        {
-          "heading": "El estándar de ratio DTI falla",
-          "body": "El DTI tradicional (cuánto ingreso va a la deuda) mide la deuda contra el ingreso bruto. Ignora completamente el tamaño familiar, la carga fiscal local y los gastos cotidianos reales."
-        },
-        {
-          "heading": "Ventaja de flujo de efectivo VA",
-          "body": "Los préstamos VA evalúan el ingreso residual (efectivo neto mensual después de pagar todas las facturas e impuestos). Este benchmark de flujo de efectivo real mide el ingreso discrecional con mayor precisión."
-        },
-        {
-          "heading": "Realidad a nivel de archivo de asesor",
-          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: los archivos de alto DTI fallan el underwriting automatizado, pero los cálculos de ingreso residual prueban si el flujo de efectivo familiar realmente funciona."
-        },
-        {
-          "heading": "Altas tasas requieren mejor matemática",
-          "body": "Con tasas por encima del 7 % hasta 2027, los prestatarios cualificados en papel fallan en la vida real. Enfocarse en el flujo de efectivo residual real previene el incumplimiento temprano a medida que la carga de deuda aumenta."
-        }
-      ],
-      "my_take_heading": "El DTI es una medida perezosa",
-      "my_take": "Los límites estándar de deuda a ingreso ocultan el estrés familiar. El flujo de efectivo, no los ratios brutos, determina si un propietario mantiene su casa cuando las tasas se mantienen altas.",
-      "action_lo": "Calcula el flujo de efectivo residual neto antes de preaprobar archivos de ingresos ajustados al límite DTI máximo.",
-      "action_realtor": "Educa a los compradores sobre los costos netos mensuales reales en lugar de confiar solo en ratios de deuda amplios.",
-      "cta_question": "¿Debería el underwriting convencional adoptar los estándares de ingreso residual VA para combatir las morosidades graves crecientes?"
-    },
-    {
-      "slug": "uwm-one-day-heloc",
-      "title": "UWM lanza HELOCs de un día en la carrera de corredores",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/uwm-adds-one-day-heloc-closings-lenders-race-home-equity-business",
-      "cover_text": "La carrera por la equidad de la casa se vuelve de un día",
-      "caption": "UWM acaba de lanzar HELOCs instantáneos con cierres en un día junto con nuevos productos HELOC de primer gravamen. Cuando el volumen de compras tradicionales disminuye, la equidad de la casa se convierte en el campo de batalla. Un HELOC (línea de crédito contra la equidad sin tocar la tasa principal) permite a los propietarios acceder a efectivo sin renunciar a las tasas hipotecarias del 3 %. Desde la perspectiva del asesor, los tiempos de respuesta de un día ponen una presión inmensa en las valoraciones automáticas de propiedad y la verificación rápida de títulos. Los corredores independientes ahora tienen las herramientas para vencer a las fintechs en velocidad mientras protegen las hipotecas de bajo interés existentes.\n\nFuente : https://tinyurl.com/2dbzl8aa\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#homebuying"
-      ],
-      "hook_tag": "Lanzamiento de producto",
-      "hook": "Los prestamistas mayoristas compiten para convertir la equidad de la casa en efectivo instantáneo.",
-      "what_happened_heading": "UWM presenta productos HELOC centrados en velocidad",
-      "what_happened": "United Wholesale Mortgage lanzó HELOCs instantáneos con aprobaciones digitales y cierres en un día. También introdujeron HELOCs de primer gravamen con periodos de retiro de 3 y 5 años para propietarios sin deuda.",
-      "breakdown": [
-        {
-          "heading": "Los corredores apuntan a la equidad bloqueada",
-          "body": "Con los mercados de compra restringidos, los grandes prestamistas se están enfocando directamente en líneas de crédito contra la equidad (HELOCs, préstamos que permiten a los propietarios pedir prestado contra la equidad sin reemplazar la hipoteca principal)."
-        },
-        {
-          "heading": "La velocidad se vuelve diferenciador",
-          "body": "Ofrecer ventanas de cierre de un día permite a los corredores independientes competir directamente con fintechs rápidas y compañías de préstamos personales."
-        },
-        {
-          "heading": "Realidad a nivel de archivo de asesor",
-          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: las valoraciones digitales automatizadas reemplazan las tasaciones completas, impulsando la validación de títulos y las verificaciones de fraude a tiempos ultra rápidos."
-        },
-        {
-          "heading": "Aprovechando propiedades claras y libres",
-          "body": "Las opciones de HELOC de primer gravamen apuntan específicamente a propietarios que poseen totalmente sus casas, dando a los prestamistas una nueva vía de volumen sin tocar las bajas tasas bloqueadas."
-        }
-      ],
-      "my_take_heading": "Los HELOCs reemplazan los refi de salida de efectivo",
-      "my_take": "La velocidad es la nueva tasa. Los prestamistas que no cierran productos de equidad en días perderán el acceso a la equidad de los propietarios bloqueada.",
-      "action_lo": "Añade ofertas instantáneas de equidad a las campañas de marketing a clientes anteriores para capturar el negocio de extracción de equidad.",
-      "action_realtor": "Asóciate con LOs en opciones de equidad para clientes que buscan renovar en lugar de vender.",
-      "cta_question": "¿Pueden los productos HELOC TPO rápidos compensar la caída de volúmenes tradicionales de compra y refinanciamiento en 2027?"
-    },
-    {
-      "slug": "movement-churchill-team-acquisition",
-      "title": "Movement Mortgage adquiere 65 sucursales Churchill",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/movement-lands-65-branch-churchill-team-eyes-3-billion-annual-production",
-      "cover_text": "Movement agrega equipo hipotecario de 3 mil millones",
-      "caption": "Movement Mortgage acaba de incorporar a 210 profesionales en 65 sucursales de Churchill Mortgage, agregando aproximadamente $3 billion en producción anual. En el mercado actual, crecer el volumen de préstamos orgánicamente es brutal. Los prestamistas agresivos están consolidando escala al adquirir canales de distribución establecidos y redes de referencia. Operar bajo un modelo co-branded permite a los originadores mantener la confianza local mientras ganan poder operativo. Al haber visto migraciones operativas desde el lado de underwriting, integrar 210 oficiales de préstamos sin ralentizar los tiempos de respuesta es la prueba real. La supervivencia minorista en 2027 pertenece a plataformas que escalan inteligentemente.\n\nFuente : https://tinyurl.com/269bmebz\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#realestateagent"
-      ],
-      "hook_tag": "Consolidación de la industria",
-      "hook": "Los prestamistas ya no construyen volumen orgánicamente; compran canales de distribución establecidos",
-      "what_happened_heading": "Movement Mortgage expande su huella minorista significativamente",
-      "what_happened": "Movement Mortgage añadió aproximadamente 210 profesionales hipotecarios en 65 sucursales de Churchill Mortgage. La transición se proyecta que añada $3 billion en volumen anual de préstamos bajo una estructura minorista co-branded.",
-      "breakdown": [
-        {
-          "heading": "La escala exige volumen instantáneo",
-          "body": "En un mercado ajustado, la contratación orgánica de LOs es demasiado lenta. Comprar equipos minoristas establecidos aporta volumen de red de referencia instantáneo para impulsar las plataformas de prestamistas."
-        },
-        {
-          "heading": "El co-branding preserva lealtad",
-          "body": "Operar como Churchill Mortgage impulsado por Movement Mortgage conserva décadas de equity de marca local mientras aprovecha la escala operativa de Movement."
-        },
-        {
-          "heading": "Realidad a nivel de archivo de asesor",
-          "body": "Esto cambia lo que sucede cuando un archivo llega al asesor: incorporar 210 originadores de un día prueba la capacidad de underwriting, requiriendo estandarización estricta en nuevas sucursales regionales."
-        },
-        {
-          "heading": "La consolidación minorista acelera",
-          "body": "Los bancos hipotecarios independientes de tamaño medio deben lograr una escala masiva o asociarse con gigantes de plataforma para sobrevivir a los márgenes cada vez más estrechos."
-        }
-      ],
-      "my_take_heading": "La distribución supera las originaciones",
-      "my_take": "La consolidación ya no se trata de recortar costos, sino de adquirir relaciones de agentes probadas y distribución local de mercado.",
-      "action_lo": "Aprovecha la escala operativa de la empresa matriz para proteger tus relaciones de co-branding y de referencia local.",
-      "action_realtor": "Confirma que los originadores preferidos mantengan soporte operativo tras grandes transiciones corporativas.",
-      "cta_question": "¿Se convertirán las adquisiciones de mega equipos en el principal motor de supervivencia de los prestamistas minoristas hasta 2027?"
+      "my_take_heading": "Product knowledge alone will not save loan volume",
+      "my_take": "Non-QM gives originators the vehicle to capture complex buyers, but referral relationships remain the engine that fuels pipeline growth.",
+      "action_lo": "Educate local CPAs and financial planners on Non-QM bank statement qualifying options for self-employed clients.",
+      "action_realtor": "Partner with originators who specialize in Non-QM to keep self-employed buyers from falling out of contract.",
+      "cta_question": "Is your team fully set up to underwrite and originate Non-QM at scale?"
     }
   ]
 }
