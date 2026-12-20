@@ -168,5 +168,175 @@
       "action_realtor": "Structure offers with temporary or permanent rate buydowns to address affordability at current yield levels.",
       "cta_question": "What percentage of your active pre-approvals depend on rate cuts to close?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "tale-of-two-halves-rates",
+      "title": "El mercado hipotecario de 2026: una historia en dos partes",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/2026-10-year-yield/",
+      "cover_text": "Por que los intereses no bajan en 2026",
+      "caption": "Que los intereses se mantengan estables no es la victoria que esperabas para tu negocio. Los datos mas recientes de 2026 muestran que los indicadores clave de las tasas hipotecarias siguen firmes, dividiendo el mercado en dos realidades claras. Cuando el rendimiento del Bono del Tesoro a 10 anos (10-year treasury yield) no baja, la relacion entre tu deuda e ingreso (DTI) no recibira alivio por recortes de tasas. Para un asesor (underwriter), esto significa evaluar cada solicitud con la realidad de hoy y no con esperanzas futuras. Quienes dependen de que bajen las tasas para cerrar prestamos flotantes terminaran perdiendo margen. Los profesionales mas astutos ya estan asegurando su eficiencia operativa hoy mismo en lugar de apostarle a un cambio en la segunda mitad del ano.\n\nFuente : https://tinyurl.com/2bglvjk5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#housingmarket",
+        "#loanofficer"
+      ],
+      "hook_tag": "Dinamica del mercado",
+      "hook": "Por que unos intereses estables no son la victoria que esperabas.",
+      "what_happened_heading": "Los indicadores clave de tasas se mantuvieron firmes",
+      "what_happened": "El rendimiento del Bono del Tesoro a 10 anos (10-year treasury yield) mantuvo sus niveles clave a principios de 2026. Esto creo una clara diferencia entre lo que el mercado esperaba y lo que realmente paso con las tasas.",
+      "breakdown": [
+        {
+          "heading": "El rendimiento del bono fijo un piso",
+          "body": "El rendimiento del bono a 10 anos se mantuvo firme, evitando que los intereses bajaran tanto como muchos bancos tenian presupuestado."
+        },
+        {
+          "heading": "Tu estrategia necesita dos planes distintos",
+          "body": "Si esperabas un gran aumento de refinanciamientos a principio de ano, debes cambiar de enfoque. Los datos muestran un mercado dividido en dos partes."
+        },
+        {
+          "heading": "La vision del asesor sobre el piso de tasas",
+          "body": "Como asesor (underwriter), un rendimiento estable significa que la relacion deuda-ingreso (DTI) no mejorara sola. Hay que evaluar cada caso con rigor."
+        },
+        {
+          "heading": "Manejar tu capacidad hoy es clave",
+          "body": "No puedes confiar en que las tasas bajaran para aprobar prestamos flotantes. El equipo operativo debe estructurar los prestamos segun la realidad actual."
+        }
+      ],
+      "my_take_heading": "La estabilidad pone a prueba tus margenes",
+      "my_take": "Un piso en las tasas pone a prueba tu eficiencia operativa, no tu optimismo. Los prestamistas que crean procesos preparados para tasas estables ganan en ambas mitades del ano.",
+      "action_lo": "Estructura preaprobaciones asumiendo que los rendimientos continuaran firmes, sin prometer reducciones de tasa hipoteticas.",
+      "action_realtor": "Presenta opciones de reduccion temporal de tasa a los compradores que estan esperando a que bajen los intereses.",
+      "cta_question": "Tu cartera de clientes esta lista para tasas estables o sigues esperando que bajen?"
+    },
+    {
+      "slug": "managing-pipeline-risk-2026",
+      "title": "Gestion del riesgo de cartera ante pisos de rendimiento en 2026",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/2026-10-year-yield/",
+      "cover_text": "El piso de tasas al evaluar prestamos",
+      "caption": "Depender de reducciones de tasa para aprobar prestamos destruira tus margenes este ano. Los reportes de 2026 demuestran que los indicadores clave de intereses siguen firmes, retrasando cualquier alivio macroeconomico. Desde la perspectiva de un asesor (underwriter), la relacion deuda-ingreso (DTI) debe evaluarse con estricto rigor sin esperar ajustes milagrosos antes del cierre. Dejar tasas flotantes con la esperanza de que bajen expone a los originadores a perdidas graves. Tanto oficiales de prestamo como ejecutivos deben recalibrar las expectativas de su cartera de clientes, priorizando una calificacion firme sobre la especulacion del mercado. Es momento de tomar el control con analisis reales y soluciones concretas para cada comprador.\n\nFuente : https://tinyurl.com/2bglvjk5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#homebuying",
+        "#realestateagent"
+      ],
+      "hook_tag": "Realidad al evaluar",
+      "hook": "Depender de reducciones de tasa para aprobar prestamos destruira tus ingresos este ano.",
+      "what_happened_heading": "Los datos confirman que las tasas se mantienen",
+      "what_happened": "Los indicadores hipotecarios defendieron sus niveles tecnicos clave en los reportes mas recientes de 2026. Este comportamiento genera un contraste evidente entre lo que se esperaba al inicio y la realidad del mercado.",
+      "breakdown": [
+        {
+          "heading": "El rendimiento de referencia mantiene su nivel",
+          "body": "El rendimiento a 10 anos (10-year yield) mantuvo su posicion, frenando las proyecciones de una bajada rapida en los intereses."
+        },
+        {
+          "heading": "Las tasas flotantes corren mas riesgo",
+          "body": "Dejar solicitudes sin bloqueo de tasa mientras esperas una bajada aumenta el riesgo de perder clientes e ingresos."
+        },
+        {
+          "heading": "Evaluacion de archivos con tasas estables",
+          "body": "A nivel de expediente, esto lo cambia todo: la relacion deuda-ingreso (DTI) no se va a corregir a ultima hora con bajadas de tasa."
+        },
+        {
+          "heading": "Reajusta tus metas de volumen",
+          "body": "Es momento de ajustar las proyecciones de ingresos y dejar de depender del volumen de refinanciamientos para enfocarte en compras."
+        }
+      ],
+      "my_take_heading": "La esperanza no es una estrategia",
+      "my_take": "Esperar que los rendimientos rompan su piso es una apuesta arriesgada. La disciplina al calificar a un cliente siempre le gana a la especulacion de tasas.",
+      "action_lo": "Revisa hoy tus preaprobaciones flotantes y pon a prueba la capacidad de pago del comprador con tasas estables.",
+      "action_realtor": "Educa a tus compradores sobre cómo usar concesiones del vendedor para bajar el pago mensual sin esperar bajadas de tasa.",
+      "cta_question": "Como estas ajustando tu estrategia de bloqueo de tasa frente a estos niveles firmes?"
+    },
+    {
+      "slug": "two-half-market-strategy",
+      "title": "Como ejecutar una estrategia de dos partes en 2026",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/2026-10-year-yield/",
+      "cover_text": "Como ganar en un mercado inmobiliario dividido",
+      "caption": "Un mercado dividido recompensa a las empresas que ejecutan un plan de doble via. Los datos mas recientes de 2026 muestran que los indicadores de tasas mantienen sus niveles clave, consolidando un ano dividido en dos etapas. Para los oficiales de prestamo y ejecutivos, esto significa que la eficiencia en sus procesos debe reemplazar el optimismo. En el area de evaluacion, tasas estables significan que los resultados del sistema automatizado (AUS) no mejoraran solos con cambios de tasa. Los prestamistas que auditen su costo por prestamo y perfeccionen sus procesos de compra hoy seran quienes dominen el mercado, sin importar lo que pase en los proximos meses.\n\nFuente : https://tinyurl.com/2bglvjk5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#housingmarket",
+        "#loanofficer"
+      ],
+      "hook_tag": "Estrategia de cartera",
+      "hook": "Un mercado dividido recompensa a quienes ejecutan un plan con doble via.",
+      "what_happened_heading": "El mercado se divide en dos etapas operativas",
+      "what_happened": "Los datos de 2026 confirman que los indicadores de tasas mantuvieron sus niveles tecnicos clave. Los lideres del sector deben guiar su negocio en un mercado claramente dividido en dos etapas.",
+      "breakdown": [
+        {
+          "heading": "La primera mitad establece una base estable",
+          "body": "Con los rendimientos manteniendose firmes, la primera mitad del ano favorece una operacion constante y enfocada en compras de vivienda."
+        },
+        {
+          "heading": "Preparacion para la segunda mitad",
+          "body": "La dinamica del mercado exige construir operaciones eficientes desde ahora para aprovechar posibles cambios mas adelante."
+        },
+        {
+          "heading": "Consistencia total en la evaluacion",
+          "body": "Para el asesor (underwriter), la estabilidad de rendimientos exige documentar todo bien desde el principio para evitar retrasos."
+        },
+        {
+          "heading": "La presion en margenes exige eficiencia",
+          "body": "Cuando los intereses se quedan estables, reducir el costo operativo por prestamo se convierte en la mayor ventaja competitiva."
+        }
+      ],
+      "my_take_heading": "Divide tu estrategia para dominar el mercado",
+      "my_take": "Los ganadores de 2026 no seran quienes hagan las predicciones mas ruidosas, sino quienes logren una operacion eficiente y de bajo costo mientras las tasas sigan firmes.",
+      "action_lo": "Audita el tiempo de procesamiento de tu cartera para asegurarte de cerrar expeditamente con las tasas actuales.",
+      "action_realtor": "Enfoca las estrategias de venta en precios correctos en vez de esperar olas de compradores por bajadas de tasa.",
+      "cta_question": "Tus costos operativos estan listos para las tasas actuales o dependen de un gran volumen?"
+    },
+    {
+      "slug": "rate-floors-and-buyer-qualification",
+      "title": "Niveles de rendimiento y calificacion del comprador",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/2026-10-year-yield/",
+      "cover_text": "Por que el piso de tasas cambia la calificacion",
+      "caption": "Mantener los niveles de tasa actuales cambia la forma en que calificamos a los compradores. Los datos de 2026 confirman que los indicadores principales de intereses estan manteniendo sus niveles, por lo que depender de futuras bajadas es una estrategia peligrosa. Desde la perspectiva de un asesor (underwriter), tasas firmes exigen respetar estrictamente los limites de la relacion deuda-ingreso (DTI), sin esperar que una caida de intereses salve un caso al limite. Los oficiales de prestamo y agentes inmobiliarios deben enfocarse en soluciones estructurales de asequibilidad, como reducciones de tasa financiadas por el vendedor (buydowns), para cerrar operaciones ahora mismo con total seguridad.\n\nFuente : https://tinyurl.com/2bglvjk5\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateinvesting",
+        "#homebuying",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Reglas de calificacion",
+      "hook": "Mantener niveles de tasa clave cambia la forma de calificar compradores hoy.",
+      "what_happened_heading": "Los indicadores mantienen un fuerte respaldo tecnico",
+      "what_happened": "Las tasas hipotecarias se mantuvieron firmes a principios de 2026 al defender sus niveles clave. Esto confirma que debemos calificar a los compradores con estrategias con los pies en la tierra.",
+      "breakdown": [
+        {
+          "heading": "El piso de rendimiento se mantiene firme",
+          "body": "El rendimiento a 10 anos resistio las presiones a la baja, manteniendo la estructura de los costos de financiamiento."
+        },
+        {
+          "heading": "Los calculos de calificacion deben adaptarse",
+          "body": "Los ratios de deuda dependen directamente de los rendimientos actuales, por lo que proyectar reducciones de tasa resulta poco confiable."
+        },
+        {
+          "heading": "El riesgo del cliente segun el asesor",
+          "body": "Al evaluar el riesgo, tasas persistentes significan cero flexibilidad en los margenes de calificacion, haciendo obligatoria una verificacion clara de ingresos."
+        },
+        {
+          "heading": "Giro estrategico para socios inmobiliarios",
+          "body": "Agentes y prestamistas deben colaborar en reducciones de tasa pagadas por el vendedor en lugar de esperar caidas generales del mercado."
+        }
+      ],
+      "my_take_heading": "Califica para la realidad, no para promesas",
+      "my_take": "La verdadera experiencia hipotecaria consiste en calificar compradores para el piso de tasas de hoy, no en vender reducciones futuras que aun no se han hecho realidad.",
+      "action_lo": "Corre analisis de escenarios para cada comprador mostrando las estructuras de pago bajo las tasas estables actuales.",
+      "action_realtor": "Estructura ofertas con reducciones temporales o permanentes de tasa para resolver la asequibilidad con los intereses actuales.",
+      "cta_question": "Que porcentaje de tus preaprobaciones activas depende de que bajen las tasas para poder cerrar?"
+    }
   ]
 }
