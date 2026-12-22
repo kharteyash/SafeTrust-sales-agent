@@ -168,5 +168,175 @@
       "action_realtor": "Show agents that you can offer jumbo financing backed by solid servicing assets, attracting affluent clients.",
       "cta_question": "Will you start packaging MSR collateral into your jumbo loan strategy?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "repo-year-end-funding",
+      "title": "El repo vence al botón de pánico",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/repo-year-end-funding/",
+      "cover_text": "El repo es el héroe silencioso",
+      "caption": "La mayoría de los ejecutivos piensan que el repo es solo un truco de back‑office. En realidad está cambiando cómo financiamos el pipeline al final del año, y los asesores lo sienten. Aquí te explico por qué deberías importarte de la nueva capacidad y cómo afecta el flujo de archivos.\n\nFuente : https://tinyurl.com/28pdq6zr\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #funding #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#funding",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Insight de financiamiento",
+      "hook": "Por qué el repo, no el efectivo, suavizará tus cierres de fin de año",
+      "what_happened_heading": "El dinero financia más de 8 trillones",
+      "what_happened": "El alivio ESLR y la liquidación central añadieron capacidad antes de la temporada. Los mercados repo son ahora más profundos y baratos para los prestamistas.",
+      "breakdown": [
+        {
+          "heading": "Más liquidez significa spreads más ajustados",
+          "body": "Con 8 T en fondos de dinero, las tasas repo bajan 5‑10 bps, reduciendo el costo de financiamiento de nuevos préstamos."
+        },
+        {
+          "heading": "Los asesores ven menor riesgo de retención",
+          "body": "Un repo más barato reduce el costo de mantener un archivo durante la noche, por lo que los equipos de underwriting pueden aprobar DTI ligeramente más altos sin afectar márgenes."
+        },
+        {
+          "heading": "El tiempo de cierre se acorta",
+          "body": "La liquidación central acelera el settlement, permitiendo a los prestamistas cerrar tratos 1‑2 días más rápido durante la tormenta de diciembre."
+        },
+        {
+          "heading": "Ventaja estratégica para grandes prestamistas",
+          "body": "Los grandes bancos pueden asegurar líneas repo ahora, protegiendo su pipeline de las tensiones de financiamiento de fin de año que perjudican a los jugadores más pequeños."
+        }
+      ],
+      "my_take_heading": "La ventaja oculta del repo",
+      "my_take": "El repo no es una red de seguridad; es un palanca competitiva que te permite financiar más préstamos a menor costo mientras los asesores mantienen el pipeline en movimiento.",
+      "action_lo": "Asegura una línea repo antes de las vacaciones y marca cualquier archivo que supere el nuevo margen DTI para una aprobación más rápida.",
+      "action_realtor": "Dile a los agentes que un financiamiento más rápido significa cierres más suaves para sus compradores—úsalo como punto de venta en listados de diciembre.",
+      "cta_question": "¿Cómo estás ajustando tu estrategia de financiamiento ante el aumento repo de fin de año?"
+    },
+    {
+      "slug": "mortgage-credit-report-costs-rise",
+      "title": "Las tarifas de informe de crédito pronto te van a costar",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
+      "cover_text": "Las tarifas de informe subirán",
+      "caption": "Un salto del 15 % en las tarifas de informe de crédito suena pequeño hasta que calculas un préstamo de 400 k. Los asesores sentirán la presión en la fijación de precios, y los oficiales de préstamos deben replantear cómo presentan los costos a los prestatarios.\n\nFuente : https://tinyurl.com/2dpy7tgx\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #firsttimehomebuyer #realestateagent",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#firsttimehomebuyer",
+        "#realestateagent"
+      ],
+      "hook_tag": "Alerta de costos",
+      "hook": "Las tarifas de crédito +15 % encogerán tu margen de ganancia",
+      "what_happened_heading": "Las tarifas de informe subirán",
+      "what_happened": "Los reguladores aprobaron un aumento del 15 % en los costos de informe de crédito hipotecario para 2027. El mercado ya está bajo con menos originaciones.",
+      "breakdown": [
+        {
+          "heading": "Impacto directo en la fijación de precios",
+          "body": "Un préstamo de 400 k ve la tarifa pasar de 150 a 173, erosionando el rendimiento neto."
+        },
+        {
+          "heading": "Los asesores endurecerán el crédito",
+          "body": "Las tarifas más altas empujan a los asesores a exigir puntuaciones de crédito más fuertes para mantener retornos ajustados al riesgo."
+        },
+        {
+          "heading": "Cambio en la percepción del prestatario",
+          "body": "Los prestatarios notan costos iniciales mayores, lo que puede frenar las solicitudes en un mercado suave."
+        },
+        {
+          "heading": "Oportunidad de empaquetar tarifas",
+          "body": "Los prestamistas pueden absorber parte del aumento en las tarifas de originación, pero deben divulgarlo de forma transparente."
+        }
+      ],
+      "my_take_heading": "No dejes que el aumento de tarifas te sorprenda",
+      "my_take": "Trata el aumento del 15 % como un palanca de precios—ajusta tus tablas de tasas ahora o arriesga perder margen después.",
+      "action_lo": "Recalcula tus modelos de precios con la nueva tarifa y actualiza los guiones de tus oficiales de préstamos.",
+      "action_realtor": "Educa a los agentes para explicar el cambio de tarifa como una actualización regulatoria, no un recargo del prestamista.",
+      "cta_question": "¿Qué ajustes de precios estás haciendo para proteger los márgenes tras el aumento de tarifas?"
+    },
+    {
+      "slug": "homebuilder-land-retrade-options",
+      "title": "El retrade de terrenos vuelve para los constructores",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
+      "cover_text": "Los constructores repensan los tratos de terrenos",
+      "caption": "Los constructores están cambiando la pánico por terrenos en dificultades por retrades estratégicos. No se trata de comprar barato; se trata de comprar cuando la fijación de precios se alinea con el flujo de efectivo, y eso cambia los patrones de demanda de préstamos para nosotros, los asesores.\n\nFuente : https://tinyurl.com/233gn8oe\n#SafetrustMortgage #MortgageIntelligenceDaily #homebuilding #realestateinvesting #mortgagerates",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#homebuilding",
+        "#realestateinvesting",
+        "#mortgagerates"
+      ],
+      "hook_tag": "Estrategia de constructores",
+      "hook": "El retrade de terrenos, no su descarga, impulsará el volumen de nuevos préstamos",
+      "what_happened_heading": "Los constructores revisan la estrategia de terrenos",
+      "what_happened": "La absorción lenta aumenta los costos de retención, lo que lleva a los constructores públicos a considerar comprar terrenos a precios justos en lugar de tratos en dificultades. La tendencia se espera que se intensifique en 2027.",
+      "breakdown": [
+        {
+          "heading": "La presión de costos de retención obliga a la sincronización",
+          "body": "Mantener lotes sin vender cuesta X por mes, por lo que los constructores esperan la paridad de precios antes de comprar."
+        },
+        {
+          "heading": "Los asesores ven pipelines de préstamos más estables",
+          "body": "Cuando los constructores compran a valor justo, las solicitudes de préstamo se vuelven más predecibles y menos especulativas."
+        },
+        {
+          "heading": "Mejoran los términos de financiamiento",
+          "body": "Los prestamistas ofrecen ratios LTV (préstamo‑valor) más bajos en terrenos comprados al precio de mercado, reduciendo el riesgo."
+        },
+        {
+          "heading": "Impacto del mercado en la oferta de viviendas",
+          "body": "Los retrades estratégicos pueden suavizar el inventario futuro, aliviando la presión de precios para los compradores finales."
+        }
+      ],
+      "my_take_heading": "Retrade, no rescate",
+      "my_take": "Los constructores que esperan precios justos generarán archivos de préstamo más saludables, mientras que las compras de pánico crean desafíos de underwriting volátiles.",
+      "action_lo": "Marca los archivos de préstamo de terrenos que superen el nuevo umbral LTV de precio justo para una revisión adicional.",
+      "action_realtor": "Destaca a los agentes que los proyectos futuros estarán respaldados por constructores financieramente disciplinados, tranquilizando a los compradores.",
+      "cta_question": "¿Estás viendo más solicitudes de terrenos de constructores que cumplen criterios de precio justo?"
+    },
+    {
+      "slug": "planet-msr-financing-boost",
+      "title": "El auge del financiamiento MSR cambia el juego",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
+      "cover_text": "La liquidez MSR se expande",
+      "caption": "El impulso de 475 M de Planet en financiamiento de derechos de servicio hipotecario (MSR) no es solo una victoria de balance. Remodela la dinámica del mercado secundario y da a los asesores nuevas opciones de colateral para préstamos de gran valor.\n\nFuente : https://tinyurl.com/29b98kt5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgageservicing #realestateinvesting #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgageservicing",
+        "#realestateinvesting",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Insight de servicio",
+      "hook": "El nuevo financiamiento MSR desbloqueará paquetes de préstamo más grandes",
+      "what_happened_heading": "Planet añade 475 M de financiamiento MSR",
+      "what_happened": "El portafolio del servicer creció a 167 B en noviembre, lo que provocó una inyección de liquidez importante. Este financiamiento apunta a préstamos más grandes y de mayor saldo.",
+      "breakdown": [
+        {
+          "heading": "Más colateral para préstamos grandes",
+          "body": "Los prestamistas pueden comprometer activos MSR para respaldar préstamos de hasta 2 M, ampliando el mercado de alto patrimonio."
+        },
+        {
+          "heading": "Los asesores obtienen un nuevo buffer de riesgo",
+          "body": "El flujo de efectivo MSR reduce el préstamo‑valor total, haciendo más fáciles las aprobaciones de underwriting en casos marginales."
+        },
+        {
+          "heading": "Mejora la fijación de precios del mercado secundario",
+          "body": "Los inversores ven los préstamos respaldados por MSR como menos riesgosos, estrechando los spreads y reduciendo el costo de capital."
+        },
+        {
+          "heading": "Potencial para arbitraje de tarifas",
+          "body": "Los originadores pueden cobrar tarifas de originación premium mientras mantienen las tasas competitivas para los prestatarios."
+        }
+      ],
+      "my_take_heading": "El financiamiento MSR es un palanca oculto",
+      "my_take": "Trata la nueva capacidad de Planet como una herramienta para cerrar tratos más grandes sin inflar las tasas de los prestatarios.",
+      "action_lo": "Identifica prestatarios de alto saldo y propone estructuras respaldadas por MSR a tu equipo de crédito.",
+      "action_realtor": "Muestra a los agentes que puedes ofrecer financiamiento jumbo respaldado por activos de servicio sólidos, atrayendo a clientes adinerados.",
+      "cta_question": "¿Comenzarás a empaquetar colateral MSR en tu estrategia de préstamos jumbo?"
+    }
   ]
 }
