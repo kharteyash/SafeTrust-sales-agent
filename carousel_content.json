@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "repo-year-end-funding",
-      "title": "Repo funding beats the panic button",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/repo-year-end-funding/",
-      "cover_text": "Repo is the quiet hero",
-      "caption": "Most execs think repo is just a back‑office trick. In reality it’s reshaping how we fund the pipeline at year‑end, and underwriters are feeling the ripple. Here’s why you should care about the new capacity and how it changes the file flow.\n\nSource : https://tinyurl.com/28pdq6zr\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #funding #mortgagebroker",
+      "slug": "fha-title-i-loans",
+      "title": "FHA Title I Loans Offer Home Improvement Without Equity",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/139186/fha-title-1-loan",
+      "cover_text": "Need home repairs without home equity? Read this.",
+      "caption": "Borrowers without equity have a new path to fund home improvements. FHA Title I loans offer up to $25,000 for home repairs with no appraisal or equity required. This is a game changer for loan officers looking to help homeowners upgrade properties without touching their first mortgage rate. When a file hits underwriting for a Title I loan, the focus shifts entirely to cash flow stability and verifying debt-to-income ratios (how much of your income goes to debt) rather than property value. Realtors should note this is the fastest way to get stale listings fixed up for top dollar. What is your preferred way to fund client renovations in this market? Share your strategy below.\n\nSource : https://tinyurl.com/25gwjear\n#SafetrustMortgage #MortgageIntelligenceDaily #homebuying #mortgagebroker #realestateinvesting",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#funding",
-        "#mortgagebroker"
+        "#homebuying",
+        "#mortgagebroker",
+        "#realestateinvesting"
       ],
-      "hook_tag": "Funding insight",
-      "hook": "Why repo, not cash, will smooth your year‑end close",
-      "what_happened_heading": "Money funds top $8 trillion",
-      "what_happened": "ESLR relief and central clearing added capacity ahead of the turn. Repo markets are now deeper and cheaper for lenders.",
+      "hook_tag": "Loan Strategy",
+      "hook": "You do not need equity to fund major home repairs right now.",
+      "what_happened_heading": "FHA title one loans pay for repairs",
+      "what_happened": "FHA Title I loans pay for home improvements up to $25,000 with no equity or appraisal required. Borrowers can access these funds to update properties even if they just purchased.",
       "breakdown": [
         {
-          "heading": "More liquidity means tighter spreads",
-          "body": "With $8 T in money funds, repo rates drop 5‑10 bps, cutting funding costs on new loans."
+          "heading": "Skip the equity hurdle",
+          "body": "Traditional home equity lines require substantial property value above what you owe. Title I loans ignore your current equity position completely."
         },
         {
-          "heading": "Underwriters see lower carry risk",
-          "body": "Cheaper repo reduces the cost of holding a file overnight, so underwriting desks can approve slightly higher DTI (debt‑to‑income) without hurting margins."
+          "heading": "Underwriting perspective",
+          "body": "When this file hits underwriting, we look at steady employment and clean credit history instead of ordering a costly property appraisal."
         },
         {
-          "heading": "Turn‑around time shrinks",
-          "body": "Central clearing speeds settlement, letting lenders close deals 1‑2 days faster during the December rush."
+          "heading": "Keep your low rate",
+          "body": "Homeowners with a locked-in three percent mortgage rate can avoid refinancing entirely by adding this separate, junior lien loan."
         },
         {
-          "heading": "Strategic advantage for large lenders",
-          "body": "Big banks can lock in repo lines now, protecting their pipeline from year‑end funding squeezes that hurt smaller players."
+          "heading": "Clear spending limits",
+          "body": "Borrowers can access up to $25,000 for single-family home improvements designed to make the property more livable and structurally sound."
         }
       ],
-      "my_take_heading": "The hidden upside of repo",
-      "my_take": "Repo isn’t a safety net; it’s a competitive lever that lets you fund more loans at lower cost while underwriters keep the pipeline moving.",
-      "action_lo": "Lock in a repo line before the holidays and flag any file that exceeds the new DTI buffer for faster approval.",
-      "action_realtor": "Tell agents that faster funding means smoother closings for their buyers—use it as a selling point in December listings.",
-      "cta_question": "How are you adjusting your funding strategy for the year‑end repo surge?"
+      "my_take_heading": "Protecting low interest rate cushions",
+      "my_take": "Telling clients to cash-out refinance at six percent to fix a roof is bad advice. Title I loans save their rate.",
+      "action_lo": "Pitch FHA Title I loans to past clients sitting on low first-lien rates who need repair cash.",
+      "action_realtor": "Use this loan program to help buyers purchase fixers without needing extra cash at closing.",
+      "cta_question": "Are you actively pitching renovation loans to your past clients right now?"
     },
     {
-      "slug": "mortgage-credit-report-costs-rise",
-      "title": "Credit report fees are about to bite",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
-      "cover_text": "Report costs will climb",
-      "caption": "A 15% jump in credit report fees sounds small until you run the numbers on a $400 k loan. Underwriters will feel the pressure on pricing, and loan officers need to rethink how they present costs to borrowers.\n\nSource : https://tinyurl.com/2dpy7tgx\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #firsttimehomebuyer #realestateagent",
+      "slug": "usda-loans-adus",
+      "title": "USDA Loans Can Cover Homes With Rental ADUs Starting December",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/139472/usda-loans-cover-rental-adus-dec-28",
+      "cover_text": "USDA loans now allow income producing rentals.",
+      "caption": "Rural housing finance just got a major upgrade for buyers seeking rental income. USDA-guaranteed loans can now finance homes with income-producing accessory dwelling units starting December 28, 2026. Under the agency's final rule, potential ADU rent will not be included in income calculations for qualifying the borrower. From an underwriting standpoint, this means less complicated income documentation while still giving buyers the benefit of future rental cash flow. Loan officers need to review rural inventory immediately to spot properties with backyard cottages. How will your rural borrowers leverage this new income stream? Drop your thoughts below.\n\nSource : https://tinyurl.com/2yph8dl6\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #mortgagerates #realestateagent",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
         "#firsttimehomebuyer",
+        "#mortgagerates",
         "#realestateagent"
       ],
-      "hook_tag": "Cost alert",
-      "hook": "15% higher credit fees will shrink your profit margin",
-      "what_happened_heading": "Report fees set to rise",
-      "what_happened": "Regulators approved a 15% increase in mortgage credit report costs for 2027. The market is already subdued with fewer originations.",
+      "hook_tag": "Underwriting Rule",
+      "hook": "Rural borrowers can now buy properties with rental units more easily.",
+      "what_happened_heading": "USDA updates rules for accessory units",
+      "what_happened": "USDA-guaranteed loans can finance homes with income-producing accessory dwelling units starting December 28, 2026. The agency's final rule says potential ADU rent won't be included in income calculations.",
       "breakdown": [
         {
-          "heading": "Direct hit to loan pricing",
-          "body": "A $400 k loan sees the fee jump from $150 to $173, eroding net yield."
+          "heading": "Expand rural housing options",
+          "body": "Buyers looking in rural and suburban fringe markets can now target properties featuring detached or attached backyard rental units."
         },
         {
-          "heading": "Underwriters will tighten credit",
-          "body": "Higher fees push underwriters to demand stronger credit scores to keep risk‑adjusted returns healthy."
+          "heading": "Simplified income calculations",
+          "body": "Underwriters do not require complex future rental income projections to qualify the buyer under the new guidelines."
         },
         {
-          "heading": "Borrower perception changes",
-          "body": "Borrowers notice higher upfront costs, which can stall applications in a soft market."
+          "heading": "Offsetting monthly expenses",
+          "body": "Homebuyers gain the financial cushion of tenant rent without the hurdle of proving landlord experience on the loan application."
         },
         {
-          "heading": "Opportunity for fee bundling",
-          "body": "Lenders can absorb part of the increase into origination fees, but must disclose transparently."
+          "heading": "Zero down payment advantage",
+          "body": "USDA financing still requires zero down payment, making these multi-unit setups much more accessible for moderate-income buyers."
         }
       ],
-      "my_take_heading": "Don’t let the fee hike surprise you",
-      "my_take": "Treat the 15% rise as a pricing lever—adjust your rate sheets now or risk losing margin later.",
-      "action_lo": "Re‑run your pricing models with the new fee and update your loan officer scripts.",
-      "action_realtor": "Educate agents to explain the fee change as a regulatory update, not a lender surcharge.",
-      "cta_question": "What pricing tweaks are you making to protect margins after the fee increase?"
+      "my_take_heading": "A cheat code for affordability",
+      "my_take": "Removing rental income from the debt ratio calculation makes USDA rural purchases the best kept secret in lending.",
+      "action_lo": "Reach out to realtors in rural suburban markets about zero-down loans for properties with ADUs.",
+      "action_realtor": "Hunt for rural listings with backyard cottages that previously struggled to find qualified buyers.",
+      "cta_question": "Will rural buyers take advantage of zero-down financing paired with rental units?"
     },
     {
-      "slug": "homebuilder-land-retrade-options",
-      "title": "Land retrade is back for builders",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
-      "cover_text": "Builders rethink land deals",
-      "caption": "Builders are swapping distressed‑land panic for strategic retrades. It’s not about buying cheap; it’s about timing purchases when pricing aligns with cash flow, and that shifts loan demand patterns for us underwriters.\n\nSource : https://tinyurl.com/233gn8oe\n#SafetrustMortgage #MortgageIntelligenceDaily #homebuilding #realestateinvesting #mortgagerates",
+      "slug": "mba-fannie-mae-forecast-gap",
+      "title": "MBA and Fannie Mae Differ Widely on 2027 Purchase Forecasts",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/mba-fannie-mae-are-63-billion-apart-2027-purchase-mortgage-forecasts",
+      "cover_text": "A sixty three billion dollar mortgage prediction gap.",
+      "caption": "The two biggest authorities in mortgage forecasting cannot agree on next year's market volume. The Mortgage Bankers Association and Fannie Mae are sixty-three billion dollars apart in their purchase volume estimates for 2027. Mortgage lenders are staring down a massive discrepancy in expected purchase business, forcing risk officers to guess whether inventory will recover or stay frozen. When operational pipelines depend on accurate volume predictions, a sixty-billion-dollar blind spot changes how lenders budget and staff. Executives must decide which model to trust before setting next year's P&L goals. Which economic forecaster do you trust more for next year?\n\nSource : https://tinyurl.com/2d6pk2ts\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #mortgagerates #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#homebuilding",
-        "#realestateinvesting",
-        "#mortgagerates"
-      ],
-      "hook_tag": "Builder strategy",
-      "hook": "Retrading land, not dumping it, will drive new loan volume",
-      "what_happened_heading": "Builders revisit land strategy",
-      "what_happened": "Slow absorption raises carry costs, prompting public builders to consider buying land at fair prices instead of distressed deals. The trend is expected to pick up in 2027.",
-      "breakdown": [
-        {
-          "heading": "Carry cost pressure forces timing",
-          "body": "Holding unsold lots costs $X per month, so builders wait for price parity before buying."
-        },
-        {
-          "heading": "Underwriters see steadier loan pipelines",
-          "body": "When builders purchase at fair value, loan requests become more predictable and less speculative."
-        },
-        {
-          "heading": "Financing terms improve",
-          "body": "Lenders offer lower LTV (loan‑to‑value) ratios on land bought at market price, reducing risk."
-        },
-        {
-          "heading": "Market impact on home supply",
-          "body": "Strategic retrades can smooth future inventory, easing price pressure for end‑buyers."
-        }
-      ],
-      "my_take_heading": "Retrade, don’t rescue",
-      "my_take": "Builders who wait for fair pricing will generate healthier loan files, while panic buys create volatile underwriting challenges.",
-      "action_lo": "Flag land‑loan files that exceed the new fair‑price LTV threshold for extra review.",
-      "action_realtor": "Highlight to agents that upcoming projects will be backed by financially disciplined builders, reassuring buyers.",
-      "cta_question": "Are you seeing more builder land requests that meet fair‑price criteria?"
-    },
-    {
-      "slug": "planet-msr-financing-boost",
-      "title": "MSR financing surge changes the game",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
-      "cover_text": "MSR liquidity expands",
-      "caption": "Planet’s $475 M boost in mortgage‑servicing‑right (MSR) financing isn’t just a balance‑sheet win. It reshapes secondary market dynamics and gives underwriters new collateral options for large‑ticket loans.\n\nSource : https://tinyurl.com/29b98kt5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgageservicing #realestateinvesting #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgageservicing",
-        "#realestateinvesting",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Servicing insight",
-      "hook": "New MSR financing will unlock larger loan packages",
-      "what_happened_heading": "Planet adds $475 M MSR financing",
-      "what_happened": "The servicer’s portfolio grew to $167 B by November, prompting a sizable liquidity injection. This financing targets larger, higher‑balance loans.",
-      "breakdown": [
-        {
-          "heading": "More collateral for big loans",
-          "body": "Lenders can pledge MSR assets to support loans up to $2 M, expanding the high‑net‑worth market."
-        },
-        {
-          "heading": "Underwriters gain a new risk buffer",
-          "body": "MSR cash flow reduces overall loan‑to‑value, making underwriting approvals easier for borderline cases."
-        },
-        {
-          "heading": "Secondary market pricing improves",
-          "body": "Investors view MSR‑backed loans as lower risk, tightening spreads and lowering cost of capital."
-        },
-        {
-          "heading": "Potential for fee arbitrage",
-          "body": "Originators can charge premium origination fees while keeping borrower rates competitive."
-        }
-      ],
-      "my_take_heading": "MSR financing is a hidden lever",
-      "my_take": "Treat Planet’s new capacity as a tool to close larger deals without inflating borrower rates.",
-      "action_lo": "Identify high‑balance borrowers and propose MSR‑backed structures to your credit team.",
-      "action_realtor": "Show agents that you can offer jumbo financing backed by solid servicing assets, attracting affluent clients.",
-      "cta_question": "Will you start packaging MSR collateral into your jumbo loan strategy?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "repo-year-end-funding",
-      "title": "El repo vence al botón de pánico",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/repo-year-end-funding/",
-      "cover_text": "El repo es el héroe silencioso",
-      "caption": "La mayoría de los ejecutivos piensan que el repo es solo un truco de back‑office. En realidad está cambiando cómo financiamos el pipeline al final del año, y los asesores lo sienten. Aquí te explico por qué deberías importarte de la nueva capacidad y cómo afecta el flujo de archivos.\n\nFuente : https://tinyurl.com/28pdq6zr\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #funding #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
+        "#housingmarket",
         "#mortgagerates",
-        "#funding",
+        "#loanofficer"
+      ],
+      "hook_tag": "Market Forecast",
+      "hook": "The two biggest mortgage forecasters disagree by billions for next year.",
+      "what_happened_heading": "Forecasters split on 2027 purchase volume",
+      "what_happened": "The Mortgage Bankers Association and Fannie Mae are just two billion dollars apart in estimates for 2026. For 2027, that prediction gap widens to sixty-three billion dollars.",
+      "breakdown": [
+        {
+          "heading": "Widening prediction gap",
+          "body": "Industry leaders rely on these baseline forecasts to set corporate budgets, warehouse lines, and operational staffing levels for the upcoming year."
+        },
+        {
+          "heading": "Underwriting volume reality",
+          "body": "When a file pipeline shrinks, underwriters feel the squeeze as lenders fight over a smaller pool of purchase transactions."
+        },
+        {
+          "heading": "Purchase dependency grows",
+          "body": "With refinance volume tied to stubborn interest rates, lenders are completely exposed to the accuracy of these conflicting purchase forecasts."
+        },
+        {
+          "heading": "Strategic planning risk",
+          "body": "Executive teams must build flexible cost structures to survive if the lower end of the volume prediction proves correct."
+        }
+      ],
+      "my_take_heading": "Planning for the worst forecast",
+      "my_take": "When the forecasters disagree by sixty billion dollars, always budget for the lower number to protect your P&L.",
+      "action_lo": "Diversify your referral sources now so your personal pipeline is insulated from broader market drops.",
+      "action_realtor": "Ignore macro forecasts and focus on hyper-local inventory where buyers are still actively transacting.",
+      "cta_question": "Are you budgeting for growth or contraction in your mortgage business next year?"
+    },
+    {
+      "slug": "zillow-mortgage-steering-lawsuit",
+      "title": "Zillow Must Face Mortgage Steering Lawsuit Over Lead Referrals",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/zillow-must-face-mortgage-steering-lawsuit-over-agent-lead-referrals",
+      "cover_text": "Zillow lawsuit puts purchase lead generation on trial.",
+      "caption": "The most coveted commodity in real estate just entered dangerous legal territory. A federal judge in Seattle refused to dismiss a lawsuit accusing Zillow of pressuring agents to steer clients toward preferred lenders for purchase leads. This case places agent lead generation models under intense regulatory scrutiny. When processing loans tied to portal ecosystems, compliance teams must verify that consumer choice remains completely uncompromised. Loan officers relying on bundled agent relationships need to review their compliance guidelines immediately. How will this lawsuit change how agents and lenders share consumer leads?\n\nSource : https://tinyurl.com/23l8dugx\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #homebuying #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#homebuying",
         "#mortgagebroker"
       ],
-      "hook_tag": "Insight de financiamiento",
-      "hook": "Por qué el repo, no el efectivo, suavizará tus cierres de fin de año",
-      "what_happened_heading": "El dinero financia más de 8 trillones",
-      "what_happened": "El alivio ESLR y la liquidación central añadieron capacidad antes de la temporada. Los mercados repo son ahora más profundos y baratos para los prestamistas.",
+      "hook_tag": "Legal Risk",
+      "hook": "A major federal lawsuit targets how real estate portals generate mortgage leads.",
+      "what_happened_heading": "Zillow fights mortgage steering claims",
+      "what_happened": "A federal judge in Seattle largely rejected Zillow's attempt to dismiss a proposed class action. The lawsuit accuses the real estate giant of pressuring agents to steer homebuyers to specific lenders.",
       "breakdown": [
         {
-          "heading": "Más liquidez significa spreads más ajustados",
-          "body": "Con 8 T en fondos de dinero, las tasas repo bajan 5‑10 bps, reduciendo el costo de financiamiento de nuevos préstamos."
+          "heading": "Targeting purchase leads",
+          "body": "Access to high-intent homebuyer purchase leads drives the modern mortgage origination model for many top-producing retail loan officers."
         },
         {
-          "heading": "Los asesores ven menor riesgo de retención",
-          "body": "Un repo más barato reduce el costo de mantener un archivo durante la noche, por lo que los equipos de underwriting pueden aprobar DTI ligeramente más altos sin afectar márgenes."
+          "heading": "RESPA compliance scrutiny",
+          "body": "Real Estate Settlement Procedures Act rules strictly forbid kickbacks or unearned fees disguised as marketing service agreements."
         },
         {
-          "heading": "El tiempo de cierre se acorta",
-          "body": "La liquidación central acelera el settlement, permitiendo a los prestamistas cerrar tratos 1‑2 días más rápido durante la tormenta de diciembre."
+          "heading": "Underwriting integrity checks",
+          "body": "Files must show zero evidence that borrowers were forced into using a specific lender to secure their real estate agent."
         },
         {
-          "heading": "Ventaja estratégica para grandes prestamistas",
-          "body": "Los grandes bancos pueden asegurar líneas repo ahora, protegiendo su pipeline de las tensiones de financiamiento de fin de año que perjudican a los jugadores más pequeños."
+          "heading": "Industry wide impact",
+          "body": "A ruling against lead bundling could force tech platforms and brokerages to completely restructure their agent partnership programs."
         }
       ],
-      "my_take_heading": "La ventaja oculta del repo",
-      "my_take": "El repo no es una red de seguridad; es un palanca competitiva que te permite financiar más préstamos a menor costo mientras los asesores mantienen el pipeline en movimiento.",
-      "action_lo": "Asegura una línea repo antes de las vacaciones y marca cualquier archivo que supere el nuevo margen DTI para una aprobación más rápida.",
-      "action_realtor": "Dile a los agentes que un financiamiento más rápido significa cierres más suaves para sus compradores—úsalo como punto de venta en listados de diciembre.",
-      "cta_question": "¿Cómo estás ajustando tu estrategia de financiamiento ante el aumento repo de fin de año?"
-    },
-    {
-      "slug": "mortgage-credit-report-costs-rise",
-      "title": "Las tarifas de informe de crédito pronto te van a costar",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/mortgage-credit-report-costs-2027/",
-      "cover_text": "Las tarifas de informe subirán",
-      "caption": "Un salto del 15 % en las tarifas de informe de crédito suena pequeño hasta que calculas un préstamo de 400 k. Los asesores sentirán la presión en la fijación de precios, y los oficiales de préstamos deben replantear cómo presentan los costos a los prestatarios.\n\nFuente : https://tinyurl.com/2dpy7tgx\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #firsttimehomebuyer #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#firsttimehomebuyer",
-        "#realestateagent"
-      ],
-      "hook_tag": "Alerta de costos",
-      "hook": "Las tarifas de crédito +15 % encogerán tu margen de ganancia",
-      "what_happened_heading": "Las tarifas de informe subirán",
-      "what_happened": "Los reguladores aprobaron un aumento del 15 % en los costos de informe de crédito hipotecario para 2027. El mercado ya está bajo con menos originaciones.",
-      "breakdown": [
-        {
-          "heading": "Impacto directo en la fijación de precios",
-          "body": "Un préstamo de 400 k ve la tarifa pasar de 150 a 173, erosionando el rendimiento neto."
-        },
-        {
-          "heading": "Los asesores endurecerán el crédito",
-          "body": "Las tarifas más altas empujan a los asesores a exigir puntuaciones de crédito más fuertes para mantener retornos ajustados al riesgo."
-        },
-        {
-          "heading": "Cambio en la percepción del prestatario",
-          "body": "Los prestatarios notan costos iniciales mayores, lo que puede frenar las solicitudes en un mercado suave."
-        },
-        {
-          "heading": "Oportunidad de empaquetar tarifas",
-          "body": "Los prestamistas pueden absorber parte del aumento en las tarifas de originación, pero deben divulgarlo de forma transparente."
-        }
-      ],
-      "my_take_heading": "No dejes que el aumento de tarifas te sorprenda",
-      "my_take": "Trata el aumento del 15 % como un palanca de precios—ajusta tus tablas de tasas ahora o arriesga perder margen después.",
-      "action_lo": "Recalcula tus modelos de precios con la nueva tarifa y actualiza los guiones de tus oficiales de préstamos.",
-      "action_realtor": "Educa a los agentes para explicar el cambio de tarifa como una actualización regulatoria, no un recargo del prestamista.",
-      "cta_question": "¿Qué ajustes de precios estás haciendo para proteger los márgenes tras el aumento de tarifas?"
-    },
-    {
-      "slug": "homebuilder-land-retrade-options",
-      "title": "El retrade de terrenos vuelve para los constructores",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/homebuilder-land-retrade-options/",
-      "cover_text": "Los constructores repensan los tratos de terrenos",
-      "caption": "Los constructores están cambiando la pánico por terrenos en dificultades por retrades estratégicos. No se trata de comprar barato; se trata de comprar cuando la fijación de precios se alinea con el flujo de efectivo, y eso cambia los patrones de demanda de préstamos para nosotros, los asesores.\n\nFuente : https://tinyurl.com/233gn8oe\n#SafetrustMortgage #MortgageIntelligenceDaily #homebuilding #realestateinvesting #mortgagerates",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#homebuilding",
-        "#realestateinvesting",
-        "#mortgagerates"
-      ],
-      "hook_tag": "Estrategia de constructores",
-      "hook": "El retrade de terrenos, no su descarga, impulsará el volumen de nuevos préstamos",
-      "what_happened_heading": "Los constructores revisan la estrategia de terrenos",
-      "what_happened": "La absorción lenta aumenta los costos de retención, lo que lleva a los constructores públicos a considerar comprar terrenos a precios justos en lugar de tratos en dificultades. La tendencia se espera que se intensifique en 2027.",
-      "breakdown": [
-        {
-          "heading": "La presión de costos de retención obliga a la sincronización",
-          "body": "Mantener lotes sin vender cuesta X por mes, por lo que los constructores esperan la paridad de precios antes de comprar."
-        },
-        {
-          "heading": "Los asesores ven pipelines de préstamos más estables",
-          "body": "Cuando los constructores compran a valor justo, las solicitudes de préstamo se vuelven más predecibles y menos especulativas."
-        },
-        {
-          "heading": "Mejoran los términos de financiamiento",
-          "body": "Los prestamistas ofrecen ratios LTV (préstamo‑valor) más bajos en terrenos comprados al precio de mercado, reduciendo el riesgo."
-        },
-        {
-          "heading": "Impacto del mercado en la oferta de viviendas",
-          "body": "Los retrades estratégicos pueden suavizar el inventario futuro, aliviando la presión de precios para los compradores finales."
-        }
-      ],
-      "my_take_heading": "Retrade, no rescate",
-      "my_take": "Los constructores que esperan precios justos generarán archivos de préstamo más saludables, mientras que las compras de pánico crean desafíos de underwriting volátiles.",
-      "action_lo": "Marca los archivos de préstamo de terrenos que superen el nuevo umbral LTV de precio justo para una revisión adicional.",
-      "action_realtor": "Destaca a los agentes que los proyectos futuros estarán respaldados por constructores financieramente disciplinados, tranquilizando a los compradores.",
-      "cta_question": "¿Estás viendo más solicitudes de terrenos de constructores que cumplen criterios de precio justo?"
-    },
-    {
-      "slug": "planet-msr-financing-boost",
-      "title": "El auge del financiamiento MSR cambia el juego",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/planet-msr-financing-liquidity-servicing-growth/",
-      "cover_text": "La liquidez MSR se expande",
-      "caption": "El impulso de 475 M de Planet en financiamiento de derechos de servicio hipotecario (MSR) no es solo una victoria de balance. Remodela la dinámica del mercado secundario y da a los asesores nuevas opciones de colateral para préstamos de gran valor.\n\nFuente : https://tinyurl.com/29b98kt5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgageservicing #realestateinvesting #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgageservicing",
-        "#realestateinvesting",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Insight de servicio",
-      "hook": "El nuevo financiamiento MSR desbloqueará paquetes de préstamo más grandes",
-      "what_happened_heading": "Planet añade 475 M de financiamiento MSR",
-      "what_happened": "El portafolio del servicer creció a 167 B en noviembre, lo que provocó una inyección de liquidez importante. Este financiamiento apunta a préstamos más grandes y de mayor saldo.",
-      "breakdown": [
-        {
-          "heading": "Más colateral para préstamos grandes",
-          "body": "Los prestamistas pueden comprometer activos MSR para respaldar préstamos de hasta 2 M, ampliando el mercado de alto patrimonio."
-        },
-        {
-          "heading": "Los asesores obtienen un nuevo buffer de riesgo",
-          "body": "El flujo de efectivo MSR reduce el préstamo‑valor total, haciendo más fáciles las aprobaciones de underwriting en casos marginales."
-        },
-        {
-          "heading": "Mejora la fijación de precios del mercado secundario",
-          "body": "Los inversores ven los préstamos respaldados por MSR como menos riesgosos, estrechando los spreads y reduciendo el costo de capital."
-        },
-        {
-          "heading": "Potencial para arbitraje de tarifas",
-          "body": "Los originadores pueden cobrar tarifas de originación premium mientras mantienen las tasas competitivas para los prestatarios."
-        }
-      ],
-      "my_take_heading": "El financiamiento MSR es un palanca oculto",
-      "my_take": "Trata la nueva capacidad de Planet como una herramienta para cerrar tratos más grandes sin inflar las tasas de los prestatarios.",
-      "action_lo": "Identifica prestatarios de alto saldo y propone estructuras respaldadas por MSR a tu equipo de crédito.",
-      "action_realtor": "Muestra a los agentes que puedes ofrecer financiamiento jumbo respaldado por activos de servicio sólidos, atrayendo a clientes adinerados.",
-      "cta_question": "¿Comenzarás a empaquetar colateral MSR en tu estrategia de préstamos jumbo?"
+      "my_take_heading": "The end of pay-to-play lending",
+      "my_take": "If you rely on forced lead routing for originations, your compliance department should be very nervous right now.",
+      "action_lo": "Audit your marketing service agreements and ensure every referral source operates above board.",
+      "action_realtor": "Protect your consumer relationships by partnering with multiple lenders based on merit, not portal pressure.",
+      "cta_question": "Will this lawsuit clean up lead generation or just drive up acquisition costs?"
     }
   ]
 }
