@@ -168,5 +168,175 @@
       "action_realtor": "Target listings with seller-paid rate concessions (seller funds to lower buyer interest rates) to overcome affordability barriers.",
       "cta_question": "Do you believe mortgage rates have officially capped out above 7%?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "fincen-aml-real-estate-rule",
+      "title": "FinCEN lucha por reactivar la regla contra el lavado de dinero en compras en efectivo",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/fincen-fifth-circuit-real-estate-rule/",
+      "cover_text": "Los compradores en efectivo perderán su privacidad",
+      "caption": "Comprar propiedades en efectivo de forma anónima podría terminar muy pronto.\nEl Departamento del Tesoro pidió a la Corte del Quinto Circuito reactivar su norma contra el lavado de dinero. Esta norma exige reportar las compras de bienes raíces hechas en efectivo a través de fideicomisos o empresas. FinCEN reveló que el 42% de las transacciones investigadas bajo órdenes anteriores estaban vinculadas con actividades financieras sospechosas. Para los ejecutivos hipotecarios y las compañías de título, esta medida legal marca un cambio hacia la transparencia total en todos los mercados. Cuando los asesores (underwriters) revisen el origen de los fondos, las estructuras complejas deberán mostrar a sus verdaderos dueños. Si eres un inversionista que depende de la privacidad de las empresas, debes ajustar tu estrategia antes de que este reporte sea obligatorio a nivel nacional.\n\nFuente : https://tinyurl.com/282f3n26\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateinvesting",
+        "#homebuying",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Cumplimiento para compradores en efectivo",
+      "hook": "Las compras en efectivo a través de empresas enfrentarán nuevas reglas federales.",
+      "what_happened_heading": "El Tesoro busca regular compras en efectivo de empresas",
+      "what_happened": "FinCEN pidió a la Corte del Quinto Circuito reactivar la regla contra el lavado de dinero para ventas de bienes raíces en efectivo. El Departamento del Tesoro señaló que el 42% de las compras hechas por empresas estaban vinculadas a actividades sospechosas.",
+      "breakdown": [
+        {
+          "heading": "Las compras en efectivo bajo la lupa federal",
+          "body": "El Tesoro exige reportar las compras de bienes raíces hechas en efectivo a través de fideicomisos o empresas bajo la Ley de Secreto Bancario (BSA)."
+        },
+        {
+          "heading": "La revisión del asesor en pagos en efectivo",
+          "body": "Los asesores (underwriters) revisan el origen del dinero líquido, por lo que las nuevas reglas obligarán a verificar a los dueños desde el principio."
+        },
+        {
+          "heading": "Identificación de estructuras empresariales sospechosas",
+          "body": "FinCEN notó que el 42% de las compras en efectivo investigadas tenían actividad sospechosa, convirtiendo a las empresas fantasma en un objetivo principal."
+        },
+        {
+          "heading": "La batalla legal apenas comienza",
+          "body": "La apelación en la corte decidirá si los profesionales del sector inmobiliario deben actuar como supervisores contra el lavado de dinero."
+        }
+      ],
+      "my_take_heading": "La privacidad en las compras en efectivo llegó a su fin",
+      "my_take": "Comprar casas de forma anónima con una LLC tiene los días contados, ya que las autoridades buscan que cada transacción en efectivo sea completamente transparente.",
+      "action_lo": "Capacita a tu equipo para pedir documentos completos de la empresa y la lista de dueños antes de preaprobar compradores en efectivo.",
+      "action_realtor": "Advierte a tus clientes inversionistas que usan LLC o fideicomisos que pronto tendrán que revelar a los dueños reales al cerrar la compra.",
+      "cta_question": "¿Crees que estas reglas más strictly reduzcan las compras de inversionistas en tu mercado?"
+    },
+    {
+      "slug": "florida-ag-sues-exp-keyes-proptech",
+      "title": "Demanda en Florida revela riesgos legales en la verificación de antecedentes",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
+      "cover_text": "Usar antecedentes automáticos puede crear riesgos legales graves",
+      "caption": "Las aplicaciones de antecedentes penales están poniendo en riesgo a las agencias inmobiliarias.\nLa Fiscal General de Florida demandó a eXp y Keyes después de que un agente rechazara a un solicitante afroamericano para rentar un condominio en Miami basándose en datos de la aplicación Forewarn sobre cargos sellados. Este caso demuestra cómo confiar en datos automatizados de terceros puede causar violaciones graves a la ley de vivienda justa. Cuando los asesores (underwriters) evalúan expedientes, el cumplimiento de las normas federales es obligatorio. Las agencias ya no pueden permitir que sus agentes usen estas aplicaciones sin reglas claras. Los líderes del sector deben establecer guías estrictas de verificación antes de que la tecnología se convierta en una demanda costosa.\n\nFuente : https://tinyurl.com/23gzc7zh\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #housingmarket #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#housingmarket",
+        "#loanofficer"
+      ],
+      "hook_tag": "Riesgo en la verificación de inquilinos",
+      "hook": "Las herramientas automáticas para evaluar inquilinos pueden generar demandas federales muy costosas.",
+      "what_happened_heading": "Florida demanda a inmobiliarias por verificación de antecedentes",
+      "what_happened": "La Fiscal General de Florida demandó a Keyes y eXp porque un agente rechazó a un solicitante afroamericano en Miami. La demanda señala que usaron información sobre cargos penales ya sellados para discriminarlo de manera ilegal.",
+      "breakdown": [
+        {
+          "heading": "La tecnología puede crear responsabilidades legales",
+          "body": "Herramientas como Forewarn revisan registros públicos, pero usar antecedentes penales sellados para rechazar solicitantes viola las normas de vivienda justa."
+        },
+        {
+          "heading": "La mirada del asesor sobre la evaluación",
+          "body": "Los asesores (underwriters) evalúan riesgos según guías escritas, mientras que los datos automáticos informales generan riesgos que los expedientes normales no tienen."
+        },
+        {
+          "heading": "Responsabilidad de la empresa por el uso de aplicaciones",
+          "body": "Las autoridades estatales están responsabilizando a las agencias principales por la forma en que sus agentes interpretan los datos de antecedentes."
+        },
+        {
+          "heading": "Los registros sellados no justifican un rechazo",
+          "body": "Basarse en antecedentes sellados o borrados que entregan plataformas externas expone a las empresas a sanciones graves y demandas por discriminación."
+        }
+      ],
+      "my_take_heading": "La comodidad tecnológica puede convertirse en un problema legal",
+      "my_take": "Las aplicaciones que entregan antecedentes de forma rápida son peligrosas si los agentes usan esos datos sin procesar como un motivo automático para rechazar a un cliente.",
+      "action_lo": "Revisa las plataformas de verificación de terceros que usa tu equipo para asegurarte de que cumplan con las leyes de privacidad.",
+      "action_realtor": "Establece criterios claros y por escrito para evaluar inquilinos y deja de usar búsquedas automáticas para tomar decisiones instantáneas.",
+      "cta_question": "¿Tu empresa supervisa cómo los agentes usan las aplicaciones de antecedentes con los solicitantes?"
+    },
+    {
+      "slug": "zillow-respa-lawsuit-co-marketing",
+      "title": "Juez permite que avance la demanda por RESPA contra Zillow",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/zillow-respa-claims-proceed/",
+      "cover_text": "Las reglas de publicidad compartida enfrentan revisión legal",
+      "caption": "El cumplimiento de la ley RESPA vuelve a estar bajo la mira judicial.\nUn juez federal rechazó la petición de Zillow para descartar una demanda sobre comisiones ilegales. Aunque el tribunal desestimó los reclamos contra dos unidades de Zillow, la demanda principal por la Ley de Procedimientos de Asentamiento de Bienes Raíces (RESPA) seguirá adelante. Este caso cuestiona la distribución de clientes y la publicidad compartida entre agentes e instituciones hipotecarias. Desde la perspectiva de un asesor (underwriter) y de cumplimiento, cualquier acuerdo que parezca un pago por referir clientes crea un riesgo regulatorio inmediato. Los ejecutivos del sector y los agentes deben auditar sus campañas publicitarias conjuntas de inmediato. Asegurar que los pagos reflejen el valor real del mercado es la única forma de evitar problemas legales.\n\nFuente : https://tinyurl.com/24vzrgwr\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #realestateagent #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#realestateagent",
+        "#loanofficer"
+      ],
+      "hook_tag": "Advertencia de cumplimiento RESPA",
+      "hook": "Un juez federal mantuvo viva la demanda por publicidad compartida contra Zillow.",
+      "what_happened_heading": "Zillow no logra desestimar demanda principal de RESPA",
+      "what_happened": "Un juez federal rechazó la solicitud de Zillow para desestimar las reclamaciones de la ley RESPA en su contra. Sin embargo, el tribunal sí descartó de forma definitiva las demandas contra dos unidades secundarias de la empresa.",
+      "breakdown": [
+        {
+          "heading": "La publicidad compartida en RESPA sigue bajo investigación",
+          "body": "Las acusaciones sobre distribución ilegal de clientes y acuerdos de publicidad compartida entre agentes y prestamistas continuarán su proceso en la corte federal."
+        },
+        {
+          "heading": "La mirada del asesor en el cumplimiento publicitario",
+          "body": "Los asesores (underwriters) y oficiales de cumplimiento revisan los acuerdos de clientes, pues los pagos indebidos violan la ley federal y arriesgan los préstamos."
+        },
+        {
+          "heading": "La desestimación parcial mantiene la demanda principal",
+          "body": "Aunque dos filiales de Zillow quedaron fuera del caso de forma definitiva, las reclamaciones principales por RESPA contra la empresa matriz siguen activas."
+        },
+        {
+          "heading": "Supervisión estricta para gastos compartidos de publicidad",
+          "body": "Los acuerdos de publicidad conjunta entre agentes y prestamistas deben reflejar el valor real del mercado por servicios prestados y no un pago por referir clientes."
+        }
+      ],
+      "my_take_heading": "Buscar atajos en publicidad compartida trae grandes riesgos",
+      "my_take": "Las empresas que venden contactos compartidos deben entender que disfrazar pagos por referencias como publicidad conjunta seguirá enfrentando problemas en los tribunales.",
+      "action_lo": "Revisa todos los contratos de publicidad conjunta y generación de clientes para confirmar que los pagos reflejen el precio real del mercado.",
+      "action_realtor": "Verifica que tus alianzas publicitarias con prestamistas cumplan con las reglas de RESPA para evitar responsabilidades legales en el futuro.",
+      "cta_question": "¿Cómo están ajustando tus equipos legales los acuerdos de publicidad compartida este año?"
+    },
+    {
+      "slug": "hot-pce-report-mortgage-rates-steady",
+      "title": "Informe de inflación PCE no logra subir las tasas hipotecarias",
+      "source": "The Truth About Mortgage",
+      "source_url": "https://www.thetruthaboutmortgage.com/mortgage-rates-barely-budge-after-hot-pce-report-so-perhaps-inflation-is-topping-out/",
+      "cover_text": "El reporte de inflación no logró subir las tasas",
+      "caption": "Las tasas hipotecarias demostraron una resistencia sorprendente tras el último informe de inflación.\nEl reporte del PCE, el indicador de inflación preferido de la Reserva Federal, vino más alto de lo esperado, pero el rendimiento del Bono del Tesoro a 10 años apenas subió un punto básico para mantenerse justo arriba del 5%. Como resultado, las tasas fijas a 30 años se mantuvieron estables en 7.40%. Cuando los asesores (underwriters) calculan la relación deuda-ingreso (DTI) al 7.40%, la capacidad de compra del cliente sigue limitada. Sin embargo, la calma del mercado indica que la inflación podría estar tocando su techo. Los oficiales de crédito y agentes deben enfocarse en usar concesiones del vendedor y reducciones temporales de tasa para ayudar a los compradores.\n\nFuente : https://tinyurl.com/27y5blyd\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #firsttimehomebuyer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#housingmarket",
+        "#firsttimehomebuyer"
+      ],
+      "hook_tag": "Tasas e inflación",
+      "hook": "Las tasas hipotecarias se mantuvieron estables tras el reporte de inflación.",
+      "what_happened_heading": "Las tasas se mantienen firmes a pesar de la inflación",
+      "what_happened": "Las tasas hipotecarias casi no se movieron después de que el informe de inflación PCE saliera más alto de lo esperado. El rendimiento del Bono a 10 años subió solo un punto básico, manteniendo las tasas a 30 años en 7.40%.",
+      "breakdown": [
+        {
+          "heading": "Los bonos absorben los datos de inflación",
+          "body": "Los mercados ya esperaban malas noticias, por lo que el bono a 10 años solo subió un punto básico, manteniéndose apenas por encima del 5%."
+        },
+        {
+          "heading": "La mirada del asesor sobre la capacidad de pago",
+          "body": "Los asesores (underwriters) evalúan a los compradores con las tasas actuales, por lo que una tasa del 7.40% limita la relación deuda-ingreso (DTI) y reduce el poder de compra."
+        },
+        {
+          "heading": "Señales de que la inflación tocó techo",
+          "body": "La reacción tranquila del mercado de bonos sugiere que la presión de la inflación está alcanzando su punto máximo en lugar de comenzar un nuevo aumento."
+        },
+        {
+          "heading": "Las tasas permanecen en un rango estrecho",
+          "body": "Que las tasas sigan en 7.40% significa que compradores y prestamistas deberán trabajar en un entorno de tasas altas durante más tiempo sin esperar alivio inmediato."
+        }
+      ],
+      "my_take_heading": "La calma en los bonos muestra el techo de las tasas",
+      "my_take": "Cuando un reporte alto de inflación no logra subir el rendimiento de los bonos, el mercado nos dice que las tasas de interés ya llegaron a su punto máximo en este ciclo.",
+      "action_lo": "Estructura las preaprobaciones usando reducciones temporales de tasa (buydowns) para hacer más manejable una tasa del 7.40%.",
+      "action_realtor": "Busca casas cuyos vendedores ofrezcan aportes para reducir la tasa del comprador y superar las barreras de financiamiento.",
+      "cta_question": "¿Crees que las tasas hipotecarias ya tocaron su techo definitivo por encima del 7%?"
+    }
   ]
 }
