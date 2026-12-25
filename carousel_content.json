@@ -160,5 +160,167 @@
       "action_realtor": "Warn pre-approved buyers that flat rate weeks often precede sudden shifts when full market trading resumes.",
       "cta_question": "Are your loan officers locking tight-ratio buyers before post-holiday market volume returns?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "ai-mortgage-fraud-verification-risks",
+      "title": "Fraude hipotecario con IA y riesgos en la aprobación",
+      "source": "Pipeline Press",
+      "source_url": "https://www.mortgagenewsdaily.com/opinion/pipelinepress-12242026",
+      "cover_text": "La IA generativa supera la verificación hipotecaria",
+      "caption": "Las herramientas de verificación automática están fallando frente al fraude avanzado con IA generativa. Los prestamistas combinan software y capacitación, pero algunos documentos falsos aún logran pasar los algoritmos. Esto es lo que necesitas saber. Cuando un préstamo entra a revisión, confiar solo en el software deja tu proceso expuesto a exigencias de recompra. Los asesores ahora deben evaluar los metadatos además de las relaciones de deuda habituales. Los oficiales de crédito deben exigir la verificación digital directa de los activos en lugar de aceptar archivos PDF. Por su parte, los agentes inmobiliarios deben preparar a los compradores para una revisión más minuciosa. La tecnología ayuda, pero la supervisión humana sigue siendo la clave fundamental para mantener la calidad de cada préstamo.\n\nFuente : https://tinyurl.com/24hxoo9d\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Tecnología de fraude",
+      "hook": "Los controles automáticos no frenan el fraude moderno con IA generativa.",
+      "what_happened_heading": "El fraude con IA desafía a los prestamistas",
+      "what_happened": "Los prestamistas están implementando revisiones avanzadas para combatir el fraude generado con inteligencia artificial. Sin embargo, a pesar de la tecnología y la capacitación, defenderse totalmente sigue siendo un reto enorme.",
+      "breakdown": [
+        {
+          "heading": "Aumentan los expedientes falsos",
+          "body": "La IA generativa crea documentos de ingresos perfectos y altera estados financieros. Las revisiones tradicionales ya no detectan estas manipulaciones digitales sutiles."
+        },
+        {
+          "heading": "Los sistemas automáticos tienen límites",
+          "body": "El software antifraude busca patrones conocidos. Cuando los defraudadores usan IA para crear documentos inéditos, el sistema suele aprobar archivos falsos sin generar alertas."
+        },
+        {
+          "heading": "La perspectiva del asesor",
+          "body": "Cuando el préstamo llega al asesor, este debe auditar los metadatos digitales. Esto duplica el tiempo de verificación en expedientes complejos."
+        },
+        {
+          "heading": "El riesgo operativo crece rápido",
+          "body": "Un fraude no detectado genera solicitudes inmediatas de recompra por parte de los inversionistas. Defender la operación exige revisiones manuales de calidad muy estrictas."
+        }
+      ],
+      "my_take_heading": "La tecnología sola no frenará el fraude",
+      "my_take": "La verificación automática crea una falsa sensación de seguridad. Hoy, los asesores capacitados en análisis digital son tu principal defensa para evitar costosas recompras de préstamos.",
+      "action_lo": "Audita tu proceso de recepción y verifica los estados bancarios directamente con herramientas automáticas, en lugar de aceptar archivos PDF cargados por el cliente.",
+      "action_realtor": "Explica a tus compradores que la revisión de documentos será muy estricta, así que enviar extractos originales evita retrasos a última hora.",
+      "cta_question": "¿Tu equipo de origen confía demasiado en herramientas automáticas para evaluar expedientes complejos?"
+    },
+    {
+      "slug": "super-flat-holiday-mortgage-rates",
+      "title": "Tasas hipotecarias inmóviles antes del cierre anticipado",
+      "source": "Mortgage News Daily",
+      "source_url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12242026",
+      "cover_text": "Tasas congeladas en festivos exigen bloquear temprano",
+      "caption": "Las tasas hipotecarias se mantuvieron sin cambios mientras el mercado de bonos cerró temprano. Las ganancias bursátiles no afectaron los rendimientos porque el volumen de negociación prácticamente desapareció. Esto es lo que significa para tus operaciones. Dejar flotar una tasa en un mercado sin liquidez ofrece cero beneficio y un alto riesgo. Cuando se reanuden las operaciones tras el festivo, un giro brusco del mercado puede provocar reajustes negativos muy rápidos. Desde la perspectiva del asesor, bloquear temprano evita costosos cargos por extensión si el personal de vacaciones retrasa el procesamiento. Los oficiales de crédito deben asegurar los préstamos de inmediato. Los agentes inmobiliarios deben recomendar a sus compradores bloquear hoy para proteger su presupuesto mensual.\n\nFuente : https://tinyurl.com/27akggz4\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates"
+      ],
+      "hook_tag": "Estrategia de tasas",
+      "hook": "Las tasas hipotecarias sin cambios esconden riesgos antes del cierre del mercado.",
+      "what_happened_heading": "Las tasas se paralizan antes del festivo",
+      "what_happened": "Las tasas hipotecarias se mantuvieron totalmente planas el jueves sin reportes económicos importantes que movieran el mercado. Las ganancias en las acciones no afectaron los bonos antes de su cierre anticipado a las 2 p.m. hora del Este.",
+      "breakdown": [
+        {
+          "heading": "Cero volatilidad en el mercado",
+          "body": "La negociación de bonos se detuvo por completo al salir temprano los operadores. Dejar flotar una tasa en un mercado sin volumen no ofrece ninguna ventaja."
+        },
+        {
+          "heading": "Las acciones se desconectan de los bonos",
+          "body": "Las leves ganancias bursátiles no lograron subir los rendimientos de los bonos. Esta falta de correlación muestra que los grandes inversionistas ya cerraron sus operaciones de la semana."
+        },
+        {
+          "heading": "La perspectiva del asesor",
+          "body": "Cuando el préstamo llega al asesor, asegurar el bloqueo de la tasa evita costos extras de extensión si los horarios festivos retrasan las aprobaciones finales."
+        },
+        {
+          "heading": "Riesgo de volatilidad tras el festivo",
+          "body": "La liquidez desaparece en cierres anticipados. Cualquier noticia inesperada al reanudar operaciones puede provocar cambios bruscos de precios antes de actualizar las hojas de tasas."
+        }
+      ],
+      "my_take_heading": "Mercados planos exigen bloqueos inmediatos",
+      "my_take": "Dejar flotar una tasa en un mercado muerto es un riesgo innecesario. Bloquear durante periodos calmos protege tu volumen de trabajo frente a aumentos repentinos de tasas después del festivo.",
+      "action_lo": "Bloquea hoy mismo todos los préstamos elegibles antes de que abra el mercado la próxima semana para evitar sorpresas.",
+      "action_realtor": "Aconseja a los compradores bajo contrato bloquear la tasa ahora para proteger el cálculo de su cuota mensual.",
+      "cta_question": "¿Estás dejando flotar tus préstamos en estos cierres festivos o prefieres asegurarlos de una vez?"
+    },
+    {
+      "slug": "bond-market-holiday-early-close",
+      "title": "Cierre anticipado del mercado de bonos y liquidez fantasma",
+      "source": "MBS Live",
+      "source_url": "https://www.mortgagenewsdaily.com/markets/mbs-recap-12242026",
+      "cover_text": "El cierre anticipado de bonos expone riesgos",
+      "caption": "El mercado de bonos cerró temprano a las 2 p.m. hora del Este en una jornada tranquila. El volumen de operaciones desapareció mucho antes del cierre de la tarde. Esta es la realidad operativa detrás de un día sin movimiento. Las jornadas cortas limitan la ejecución en el mercado secundario y reducen las ventanas para bloquear tasas. Desde el punto de vista del asesor, los retrasos de procesamiento en semanas festivas representan un riesgo mayor para el vencimiento de los bloqueos que los cambios diarios de rendimiento. Los oficiales de crédito deben fijar horas límite estrictas con sus clientes. Los agentes inmobiliarios necesitan ajustar los calendarios de cierre a los horarios festivos reducidos para mantener el flujo constante de cada transacción.\n\nFuente : https://tinyurl.com/24djzumh\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Liquidez del mercado",
+      "hook": "Los cierres tempranos de bonos crean riesgos peligrosos para los prestamistas.",
+      "what_happened_heading": "El mercado de bonos cierra temprano",
+      "what_happened": "El mercado de bonos cerró oficialmente temprano a las 2 p.m. hora del Este por el fin de semana festivo tras una jornada tranquila. Según reportó MBS Live, la sesión funcionó más como un mero trámite para los participantes del mercado.",
+      "breakdown": [
+        {
+          "heading": "Salida temprana significa bajo volumen",
+          "body": "Los operadores principales se retiraron temprano, dejando muy poca liquidez. El cierre formal oculta que las operaciones activas se detuvieron horas antes de la campana final."
+        },
+        {
+          "heading": "Vulnerabilidad en las mesas de precios",
+          "body": "Las mesas secundarias retiran sus listas de tasas antes cuando el mercado cierra a las 2 p.m. Si te retrasas bloqueando, te arriesgas a recibir precios postfestivos."
+        },
+        {
+          "heading": "La perspectiva del asesor",
+          "body": "Cuando el expediente llega al asesor, los tiempos de procesamiento influyen más en el riesgo de vencimiento del bloqueo que las propias variaciones del mercado."
+        },
+        {
+          "heading": "Riesgos en préstamos sin cobertura",
+          "body": "Los prestamistas con préstamos no cubiertos durante cierres festivos se exponen a sobresaltos si surgen noticias económicas mientras las mesas de negociación permanecen cerradas."
+        }
+      ],
+      "my_take_heading": "La calma también oculta riesgos de ejecución",
+      "my_take": "Una sesión tranquila no garantiza seguridad. Los cierres anticipados del mercado crean trampas de ejecución para los oficiales de crédito que posponen el bloqueo de tasas.",
+      "action_lo": "Establece horarios límite estrictos con tus clientes en días de jornada corta para no perder el cierre de la mesa secundaria.",
+      "action_realtor": "Coordina las fechas de contrato tomando en cuenta los cierres tempranos del mercado secundario en semanas festivas.",
+      "cta_question": "¿Cómo gestiona tu mesa secundaria la protección de préstamos durante jornadas festivas reducidas?"
+    },
+    {
+      "slug": "flat-bond-charts-holiday-stagnation",
+      "title": "Una semana de estancamiento en el mercado de bonos",
+      "source": "MBS Live",
+      "source_url": "https://www.mortgagenewsdaily.com/markets/mbs-morning-12242026",
+      "cover_text": "Gráficos de bonos planos ocultan grandes riesgos",
+      "caption": "Los gráficos diarios muestran que el mercado de bonos estuvo plano toda la semana. Aunque la falta de volatilidad parece dar tranquilidad, la historia demuestra que los mercados congelados suelen romper con fuerza cuando vuelve el volumen total. Esto es lo que los líderes hipotecarios deben vigilar. En la fase de revisión, las relaciones deuda-ingreso ajustadas pueden fallar si el rendimiento sube tras las vacaciones. Dejar flotar un caso en un mercado muerto no ofrece ganancias y expone a los compradores calificados con lo justo. Los oficiales de crédito deben revisar sus archivos pendientes y bloquear a quienes no soporten un pago mayor. Los agentes inmobiliarios deben recordar que la preaprobación necesita protección frente a giros inesperados.\n\nFuente : https://tinyurl.com/26ttq94k\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates"
+      ],
+      "hook_tag": "Mercado de bonos",
+      "hook": "Una semana sin movimiento en bonos oculta riesgos tras el festivo.",
+      "what_happened_heading": "Gráficos de bonos permanecen inmóviles",
+      "what_happened": "Los gráficos diarios muestran que el mercado de bonos estuvo plano toda la semana antes del cierre festivo a las 2 p.m. hora del Este. Los inversionistas esperaron pacientemente durante esta semana lenta sin que ocurrieran eventos económicos inesperados.",
+      "breakdown": [
+        {
+          "heading": "Una semana de estancamiento",
+          "body": "Los precios de los bonos se mantuvieron congelados durante cinco días seguidos. El mercado no ofreció ninguna oportunidad de ganancias al dejar flotar las tasas."
+        },
+        {
+          "heading": "La calma antes del movimiento",
+          "body": "Históricamente, tras periodos prolongados sin variación en el mercado vienen cambios muy bruscos cuando vuelve el volumen habitual después de las fiestas."
+        },
+        {
+          "heading": "La perspectiva del asesor",
+          "body": "Cuando el expediente llega al asesor, la estabilidad depende de asegurar temprano la relación deuda-ingreso (DTI), antes de que un giro del mercado altere la tasa elegible."
+        },
+        {
+          "heading": "Esperar cuesta oportunidades",
+          "body": "Demorar el bloqueo a la espera de movimiento del mercado pone en peligro la calificación del comprador si los rendimientos suben al reanudarse las operaciones la próxima semana."
+        }
+      ],
+      "my_take_heading": "Los mercados estancados premian la rapidez",
+      "my_take": "Un mercado congelado no es sinónimo de estabilidad; es como un resorte comprimido que saltará con fuerza cuando vuelva el volumen de operaciones tras el festivo.",
+      "action_lo": "Revisa hoy tus préstamos sin bloquear y asegura a los compradores que estén cerca del límite de su relación de deuda.",
+      "action_realtor": "Advierte a tus compradores preaprobados que las semanas de tasas planas suelen preceder a cambios bruscos en el mercado.",
+      "cta_question": "¿Tus oficiales de crédito están bloqueando las tasas de los clientes ajustados antes de que regrese el volumen del mercado?"
+    }
   ]
 }
