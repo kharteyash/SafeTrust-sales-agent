@@ -1,342 +1,164 @@
 {
   "carousels": [
     {
-      "slug": "fincen-aml-real-estate-rule",
-      "title": "FinCEN Fights to Revive Cash Buyer Money Laundering Rule",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/fincen-fifth-circuit-real-estate-rule/",
-      "cover_text": "Cash buyers might soon lose their privacy",
-      "caption": "Anonymous entity purchases in real estate may soon be over. The Treasury Department has asked the Fifth Circuit to revive its anti-money laundering rule, which mandates reporting on all-cash real estate purchases made through trusts or corporate entities. FinCEN revealed that 42 percent of targeted transactions under previous orders were linked to suspicious financial activity. For mortgage executives and title partners, this legal push signals a permanent shift toward complete ownership disclosure across all markets. When underwriters examine source of funds documentation, complex entity structures will face unprecedented transparency. Investors who rely on entity privacy must adjust their closing strategy now before federal reporting becomes nationwide law.\n\nSource : https://tinyurl.com/282f3n26\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #mortgagebroker",
+      "slug": "ai-mortgage-fraud-verification-risks",
+      "title": "AI-Enabled Mortgage Fraud and Underwriting Risks",
+      "source": "Pipeline Press",
+      "source_url": "https://www.mortgagenewsdaily.com/opinion/pipelinepress-12242026",
+      "cover_text": "Generative AI Is Outpacing Mortgage Verification Tools",
+      "caption": "Automated verification tools are failing to catch advanced generative AI fraud. Lenders are layering software and staff training, but fake documents still slip past automated algorithms. Here is what you need to know. When a loan hits underwriting, relying solely on software leaves your pipeline exposed to buyback demands. Underwriters must now evaluate metadata alongside standard debt ratios. Loan officers should mandate direct digital asset verification instead of accepting client PDF uploads. Realtors need to prepare buyers for deeper document scrutiny to prevent delayed closings. Technology helps, but vigilant human underwriting remains the ultimate gatekeeper for loan quality.\n\nSource : https://tinyurl.com/24hxoo9d\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#realestateinvesting",
-        "#homebuying",
         "#mortgagebroker"
       ],
-      "hook_tag": "Cash Buyer Compliance",
-      "hook": "All-cash entity deals are facing massive federal reporting rules.",
-      "what_happened_heading": "Treasury targets entity cash deals in court",
-      "what_happened": "FinCEN asked the Fifth Circuit court to revive its anti-money laundering rule for cash real estate sales. The Treasury cited that 42% of Geographic Targeting Orders linked entity transactions to suspicious activity.",
+      "hook_tag": "Fraud Tech",
+      "hook": "Automated document checks cannot stop modern generative AI fraud.",
+      "what_happened_heading": "AI Fraud Challenges Mortgage Lenders",
+      "what_happened": "Lenders and servicers are deploying layered document checks and identity verification tools to fight generative AI fraud. Despite automated defenses and staff training, human teams still struggle to catch all AI misalignment risks.",
       "breakdown": [
         {
-          "heading": "Cash deals are under federal scrutiny",
-          "body": "Treasury wants mandatory reporting on all-cash real estate purchases made through trusts or corporate entities under the Bank Secrecy Act (BSA)."
+          "heading": "Synthetic Files Are Escalating",
+          "body": "Generative AI creates flawless fake income documents and altered financial statements. Lenders are finding that traditional document reviews miss subtle digital manipulation."
         },
         {
-          "heading": "The underwriter lens on cash verification",
-          "body": "Underwriters already scrutinize paper trails on liquid assets, so formal reporting rules will force title companies and lenders to verify entity owners much earlier."
+          "heading": "Automated Systems Have Limits",
+          "body": "Fraud detection software relies on pattern matching. When fraudsters use AI to generate novel documents, automated systems often pass bad files without flagging suspicious activity."
         },
         {
-          "heading": "Flagging suspicious entity structures",
-          "body": "FinCEN noted that 42% of targeted cash transactions were linked to suspicious financial activity, making shell company purchases a prime enforcement target."
+          "heading": "The View From Underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: underwriters must now audit digital metadata, not just document numbers, doubling condition verification time on complex files."
         },
         {
-          "heading": "The court battle is far from over",
-          "body": "The Fifth Circuit appeal will decide whether real estate professionals must act as front-line anti-money laundering gatekeepers for entity buyers."
+          "heading": "Operational Risk Escalates Fast",
+          "body": "Uncaught AI fraud leads to immediate buyback demands (lender forced to repurchase a defaulted loan) from investors. Defending secondary market execution now requires strict manual quality checks."
         }
       ],
-      "my_take_heading": "Privacy in cash deals is officially ending",
-      "my_take": "Anonymous LLC purchases are living on borrowed time as federal regulators turn cash real estate deals into fully transparent financial transactions.",
-      "action_lo": "Train your team to collect complete entity documentation and ownership trees before issuing pre-approvals for cash-backed buyers.",
-      "action_realtor": "Warn investor clients using LLCs or trusts that upcoming rules may require full disclosure of beneficial owners at closing.",
-      "cta_question": "Will stricter cash buyer reporting slow down investor deal volume in your market?"
+      "my_take_heading": "Tech Alone Will Not Fix AI Fraud",
+      "my_take": "Automated verification creates a false sense of security; human underwriters trained in digital forensics are now your primary defense against costly loan buybacks.",
+      "action_lo": "Audit your intake process to verify bank statements directly through automated asset verification tools rather than accepting uploaded PDFs.",
+      "action_realtor": "Counsel clients that lenders will strictly verify documents, so submitting clear original statements prevents last-minute closing delays.",
+      "cta_question": "Is your origination team relying too heavily on automated fraud tools for complex files?"
     },
     {
-      "slug": "florida-ag-sues-exp-keyes-proptech",
-      "title": "Florida AG Lawsuit Exposes Background Screening Legal Risks",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
-      "cover_text": "Background check tools can create massive liability",
-      "caption": "Background check apps are putting real estate brokerages in major legal danger. Florida's Attorney General has filed a lawsuit against eXp and Keyes after a Black applicant was denied a Miami condo rental based on Forewarn background data involving sealed charges. This case highlights how relying on raw third-party screening data can trigger severe fair housing violations. When underwriters evaluate files, compliance with federal standards is non-negotiable. Brokerages can no longer give agents free rein with automated background apps without clear protocols. Real estate leaders must implement strict screening guidelines before proptech convenience turns into a costly lawsuit.\n\nSource : https://tinyurl.com/23gzc7zh\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #housingmarket #loanofficer",
+      "slug": "super-flat-holiday-mortgage-rates",
+      "title": "Super Flat Mortgage Rates Before Early Market Close",
+      "source": "Mortgage News Daily",
+      "source_url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12242026",
+      "cover_text": "Deadlocked Holiday Rates Demand Early Locking Strategy",
+      "caption": "Mortgage rates held completely unchanged today while the bond market closed early for the holiday. Stock gains did not impact yields because institutional trading volume completely dried up. Here is what this means for your pipeline. Floating a rate in a zero-liquidity market offers zero benefit and high risk. When trading resumes after the holiday, sudden market shifts can trigger quick negative repricing. From an underwriting perspective, locking early prevents costly extension fees when holiday staffing creates processing backlogs. Loan officers should lock open files immediately. Realtors should advise buyers to lock now to protect monthly payment calculations.\n\nSource : https://tinyurl.com/27akggz4\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#realestateagent",
-        "#housingmarket",
-        "#loanofficer"
+        "#mortgagerates"
       ],
-      "hook_tag": "Screening Compliance Risk",
-      "hook": "Automated tenant screening tools can trigger costly federal housing lawsuits.",
-      "what_happened_heading": "Florida sues brokerages over tenant background screening",
-      "what_happened": "The Florida Attorney General sued Keyes and eXp after a listing agent denied a Black applicant for a Miami condo rental. The suit alleges Forewarn screening data on sealed charges was used as a pretext for illegal discrimination.",
+      "hook_tag": "Rate Strategy",
+      "hook": "Unchanged mortgage rates hide underlying risk ahead of market closures.",
+      "what_happened_heading": "Rates Stand Still Before Holiday Closure",
+      "what_happened": "Mortgage rates remained perfectly flat on Thursday with no major economic reports moving the market. Stock gains did not disturb bond prices before the bond market closed early at 2pm ET.",
       "breakdown": [
         {
-          "heading": "Proptech data is creating legal exposure",
-          "body": "Automated screening tools like Forewarn scan public records, but using sealed criminal charges to deny applicants violates fair housing standards."
+          "heading": "Zero Market Volatility Today",
+          "body": "Bond trading stalled completely as traders departed early for the holiday weekend. Floating a rate through a zero-volume market provides no upside for your borrowers."
         },
         {
-          "heading": "The underwriter lens on applicant screening",
-          "body": "Underwriters evaluate documented risk parameters strictly against written guidelines, but rogue automated data pulls introduce liability that standard files never anticipate."
+          "heading": "Stocks Disconnect From Bonds",
+          "body": "Modest stock market gains failed to push bond yields higher today. The lack of correlation signals that institutional traders have already closed their books for the week."
         },
         {
-          "heading": "Brokerage liability for agent tech usage",
-          "body": "State prosecutors are holding parent brokerages accountable for how individual agents interpret screening data during applicant evaluations."
+          "heading": "The View From Underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: flat rate environments mean clear locks prevent lock extension fees when holiday office schedules slow final approval sign-offs."
         },
         {
-          "heading": "Sealed records cannot justify denials",
-          "body": "Relying on sealed or expunged records provided by third-party data platforms opens brokerages to severe enforcement actions and discrimination claims."
+          "heading": "Post Holiday Volatility Risk",
+          "body": "Liquidity dries up during early market closes. Any unexpected headline when trading resumes can cause sharp repricing before lenders update rate sheets."
         }
       ],
-      "my_take_heading": "Proptech convenience can become institutional liability",
-      "my_take": "Real estate tools that deliver fast background data are dangerous when agents treat raw data scores as automatic grounds for rejection.",
-      "action_lo": "Audit third-party screening platforms used by your loan teams to verify compliance with privacy and credit reporting regulations.",
-      "action_realtor": "Establish clear, written tenant screening criteria and stop using automated search results to make instant rental decisions.",
-      "cta_question": "Is your brokerage monitoring how agents use third-party screening apps on applicants?"
+      "my_take_heading": "Flat Markets Demand Immediate Locks",
+      "my_take": "Sitting on a float in a dead market is uncompensated risk; locking during flat periods protects pipeline margins against post-holiday repricing spikes.",
+      "action_lo": "Lock all eligible pipeline files today before trading opens next week to eliminate holiday repricing exposure.",
+      "action_realtor": "Remind buyers under contract that locking rates during market lulls secures their target payment without unexpected rate spikes.",
+      "cta_question": "Are you floating files through holiday market closures or locking them down?"
     },
     {
-      "slug": "zillow-respa-lawsuit-co-marketing",
-      "title": "Judge Allows Renewed RESPA Lawsuit Against Zillow",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/zillow-respa-claims-proceed/",
-      "cover_text": "Co-marketing rules face new legal scrutiny in court",
-      "caption": "RESPA compliance is back in the spotlight after a federal judge denied Zillow's motion to dismiss renewed anti-kickback claims. While the court dismissed claims against two Zillow units with prejudice, the core RESPA action will proceed. This lawsuit challenges lead distribution and co-marketing dynamics between agents and mortgage lenders. From an underwriter and compliance viewpoint, any arrangement that looks like paying for referrals creates immediate regulatory risk. Mortgage executives and top realtors must audit their joint marketing campaigns immediately. Ensuring all payments represent fair market value for actual services is the only way to avoid legal exposure.\n\nSource : https://tinyurl.com/24vzrgwr\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #realestateagent #loanofficer",
+      "slug": "bond-market-holiday-early-close",
+      "title": "Bond Market Early Close and Phantom Liquidity",
+      "source": "MBS Live",
+      "source_url": "https://www.mortgagenewsdaily.com/markets/mbs-recap-12242026",
+      "cover_text": "Early Bond Closures Expose Pipeline Liquidity Risk",
+      "caption": "The bond market officially wrapped up early today at 2pm ET in what was largely a formality for market participants. Trading volume evaporated well before the afternoon close. Here is the operational reality behind the quiet session. Shortened trading days limit secondary desk execution and narrow your lock windows. From an underwriting standpoint, processing delays during holiday weeks present a bigger risk to lock expirations than daily yield shifts. Loan officers must enforce strict lock cutoffs with clients on early-close days. Realtors need to align closing schedules around reduced lender holiday hours to keep transactions moving smoothly.\n\nSource : https://tinyurl.com/24djzumh\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#realestateagent",
-        "#loanofficer"
-      ],
-      "hook_tag": "RESPA Compliance Warning",
-      "hook": "A federal judge just kept RESPA co-marketing claims alive against Zillow.",
-      "what_happened_heading": "Zillow fails to dismiss core RESPA claims",
-      "what_happened": "A federal judge denied Zillow's motion to dismiss renewed RESPA claims against the real estate giant. However, the court did dismiss claims against two specific Zillow business units with prejudice.",
-      "breakdown": [
-        {
-          "heading": "RESPA co-marketing stays in legal crosshairs",
-          "body": "The decision means allegations regarding illegal lead distribution and co-marketing arrangements between agents and lenders will move forward in federal court."
-        },
-        {
-          "heading": "The underwriter lens on marketing compliance",
-          "body": "Underwriters and compliance officers closely inspect lead source agreements because unearned fees or kickbacks violate federal law and jeopardize loan enforceability."
-        },
-        {
-          "heading": "Partial dismissal leaves core claims intact",
-          "body": "While two Zillow subsidiaries were dismissed from the lawsuit with prejudice, the primary RESPA claims against the parent platform remain active."
-        },
-        {
-          "heading": "Strict scrutiny for joint ad spending",
-          "body": "Lender-agent co-marketing arrangements must reflect true market value for services rendered rather than payment for client referrals."
-        }
-      ],
-      "my_take_heading": "Co-marketing shortcuts carry massive enforcement risks",
-      "my_take": "Platforms selling joint lead generation must realize that masking referral fees as co-marketing will face continuous courtroom challenges.",
-      "action_lo": "Review all joint advertising and lead-generation agreements to ensure payments strictly reflect fair market value for real services.",
-      "action_realtor": "Confirm that your co-marketing partnerships with lenders fully comply with RESPA guidelines to avoid downstream legal liabilities.",
-      "cta_question": "How are your legal and compliance teams adjusting co-marketing agreements this year?"
-    },
-    {
-      "slug": "hot-pce-report-mortgage-rates-steady",
-      "title": "Hot PCE Inflation Report Leaves Mortgage Rates Unchanged",
-      "source": "The Truth About Mortgage",
-      "source_url": "https://www.thetruthaboutmortgage.com/mortgage-rates-barely-budge-after-hot-pce-report-so-perhaps-inflation-is-topping-out/",
-      "cover_text": "Hot inflation report fails to push rates higher",
-      "caption": "Mortgage rates demonstrated surprising resilience following the latest inflation release. The Federal Reserve's preferred PCE inflation report came in hotter than expected, yet the benchmark 10-year Treasury yield rose only one basis point to remain just over 5%. As a result, 30-year fixed mortgage rates held steady at roughly 7.40%. When underwriters calculate debt-to-income (DTI) ratios at 7.40%, buyer purchasing power remains tightly restricted. However, the bond market's refusal to spike indicates traders believe inflation is topping out. Loan officers and realtors should focus on structuring seller concessions and buydowns to help buyers navigate this rate environment.\n\nSource : https://tinyurl.com/27y5blyd\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #firsttimehomebuyer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#housingmarket",
-        "#firsttimehomebuyer"
-      ],
-      "hook_tag": "Rates & Inflation",
-      "hook": "Mortgage rates held steady even after a hot federal inflation reading.",
-      "what_happened_heading": "Mortgage rates hold firm despite hot inflation",
-      "what_happened": "Mortgage rates barely budged after the Fed's preferred inflation gauge, the PCE report, came in hotter than expected. The 10-year Treasury yield rose just one basis point over 5%, keeping 30-year fixed rates around 7.40%.",
-      "breakdown": [
-        {
-          "heading": "Bonds absorb hotter PCE inflation data",
-          "body": "Markets expected bad news, so the 10-year yield only moved one basis point, holding just above 5% despite the warm PCE inflation numbers."
-        },
-        {
-          "heading": "The underwriter lens on borrower qualification",
-          "body": "Underwriters evaluate borrowers at current rates, so a 7.40% 30-year fixed rate keeps debt-to-income (DTI) ratios constrained, capping purchasing power."
-        },
-        {
-          "heading": "Signs point toward inflation topping out",
-          "body": "The bond market's muted reaction suggests traders believe inflation pressure is reaching its peak rather than starting a fresh upward surge."
-        },
-        {
-          "heading": "Rates remain stuck in a tight range",
-          "body": "Mortgage rates staying at 7.40% means buyers and lenders must operate in a high-rate environment for longer without expecting immediate relief."
-        }
-      ],
-      "my_take_heading": "Calm bond markets reveal rate ceiling consensus",
-      "my_take": "When a hot PCE report cannot drive benchmark yields higher, bond markets are signalling that interest rates have reached their cyclical peak.",
-      "action_lo": "Structure buyer pre-approvals using temporary buydowns (paying upfront cash to reduce initial interest rates) to make 7.40% rates manageable.",
-      "action_realtor": "Target listings with seller-paid rate concessions (seller funds to lower buyer interest rates) to overcome affordability barriers.",
-      "cta_question": "Do you believe mortgage rates have officially capped out above 7%?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "fincen-aml-real-estate-rule",
-      "title": "FinCEN lucha por reactivar la regla contra el lavado de dinero en compras en efectivo",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/fincen-fifth-circuit-real-estate-rule/",
-      "cover_text": "Los compradores en efectivo perderán su privacidad",
-      "caption": "Comprar propiedades en efectivo de forma anónima podría terminar muy pronto.\nEl Departamento del Tesoro pidió a la Corte del Quinto Circuito reactivar su norma contra el lavado de dinero. Esta norma exige reportar las compras de bienes raíces hechas en efectivo a través de fideicomisos o empresas. FinCEN reveló que el 42% de las transacciones investigadas bajo órdenes anteriores estaban vinculadas con actividades financieras sospechosas. Para los ejecutivos hipotecarios y las compañías de título, esta medida legal marca un cambio hacia la transparencia total en todos los mercados. Cuando los asesores (underwriters) revisen el origen de los fondos, las estructuras complejas deberán mostrar a sus verdaderos dueños. Si eres un inversionista que depende de la privacidad de las empresas, debes ajustar tu estrategia antes de que este reporte sea obligatorio a nivel nacional.\n\nFuente : https://tinyurl.com/282f3n26\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateinvesting",
-        "#homebuying",
         "#mortgagebroker"
       ],
-      "hook_tag": "Cumplimiento para compradores en efectivo",
-      "hook": "Las compras en efectivo a través de empresas enfrentarán nuevas reglas federales.",
-      "what_happened_heading": "El Tesoro busca regular compras en efectivo de empresas",
-      "what_happened": "FinCEN pidió a la Corte del Quinto Circuito reactivar la regla contra el lavado de dinero para ventas de bienes raíces en efectivo. El Departamento del Tesoro señaló que el 42% de las compras hechas por empresas estaban vinculadas a actividades sospechosas.",
+      "hook_tag": "Market Liquidity",
+      "hook": "Early bond market closes create dangerous execution gaps for lenders.",
+      "what_happened_heading": "Bond Market Closes Early For Holiday",
+      "what_happened": "The bond market officially closed early at 2pm ET for the holiday weekend following a quiet trading session. MBS Live reported that the session served mainly as a formality for market participants.",
       "breakdown": [
         {
-          "heading": "Las compras en efectivo bajo la lupa federal",
-          "body": "El Tesoro exige reportar las compras de bienes raíces hechas en efectivo a través de fideicomisos o empresas bajo la Ley de Secreto Bancario (BSA)."
+          "heading": "Early Exit Means Low Volume",
+          "body": "Professional bond traders exited early, leaving minimal liquidity in the market. Formal session closes mask the reality that active trading stopped hours before the official bell."
         },
         {
-          "heading": "La revisión del asesor en pagos en efectivo",
-          "body": "Los asesores (underwriters) revisan el origen del dinero líquido, por lo que las nuevas reglas obligarán a verificar a los dueños desde el principio."
+          "heading": "Pricing Desk Vulnerability",
+          "body": "Secondary marketing desks pull rate sheets early when bond markets close at 2pm ET. Delayed locks risk getting pushed to post-holiday pricing."
         },
         {
-          "heading": "Identificación de estructuras empresariales sospechosas",
-          "body": "FinCEN notó que el 42% de las compras en efectivo investigadas tenían actividad sospechosa, convirtiendo a las empresas fantasma en un objetivo principal."
+          "heading": "The View From Underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: quiet markets mean underwriting turn times dictate lock expiration risk far more than market movements do."
         },
         {
-          "heading": "La batalla legal apenas comienza",
-          "body": "La apelación en la corte decidirá si los profesionales del sector inmobiliario deben actuar como supervisores contra el lavado de dinero."
+          "heading": "Unhedged Pipeline Hazards",
+          "body": "Lenders holding unhedged loans over holiday closures face gap risk if economic news breaks while trading desks are officially shut down."
         }
       ],
-      "my_take_heading": "La privacidad en las compras en efectivo llegó a su fin",
-      "my_take": "Comprar casas de forma anónima con una LLC tiene los días contados, ya que las autoridades buscan que cada transacción en efectivo sea completamente transparente.",
-      "action_lo": "Capacita a tu equipo para pedir documentos completos de la empresa y la lista de dueños antes de preaprobar compradores en efectivo.",
-      "action_realtor": "Advierte a tus clientes inversionistas que usan LLC o fideicomisos que pronto tendrán que revelar a los dueños reales al cerrar la compra.",
-      "cta_question": "¿Crees que estas reglas más strictly reduzcan las compras de inversionistas en tu mercado?"
+      "my_take_heading": "Silence Signals Execution Risk",
+      "my_take": "A quiet bond session is not a safe harbor; early market closures create execution traps for loan officers who delay locking.",
+      "action_lo": "Set firm lock deadlines with borrowers early on short-session days to avoid missing secondary desk cutoff times.",
+      "action_realtor": "Coordinate contract dates to account for early secondary market cutoffs during holiday weeks.",
+      "cta_question": "How does your secondary desk handle pipeline hedging during shortened holiday trading sessions?"
     },
     {
-      "slug": "florida-ag-sues-exp-keyes-proptech",
-      "title": "Demanda en Florida revela riesgos legales en la verificación de antecedentes",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/florida-ag-sues-keyes-exp/",
-      "cover_text": "Usar antecedentes automáticos puede crear riesgos legales graves",
-      "caption": "Las aplicaciones de antecedentes penales están poniendo en riesgo a las agencias inmobiliarias.\nLa Fiscal General de Florida demandó a eXp y Keyes después de que un agente rechazara a un solicitante afroamericano para rentar un condominio en Miami basándose en datos de la aplicación Forewarn sobre cargos sellados. Este caso demuestra cómo confiar en datos automatizados de terceros puede causar violaciones graves a la ley de vivienda justa. Cuando los asesores (underwriters) evalúan expedientes, el cumplimiento de las normas federales es obligatorio. Las agencias ya no pueden permitir que sus agentes usen estas aplicaciones sin reglas claras. Los líderes del sector deben establecer guías estrictas de verificación antes de que la tecnología se convierta en una demanda costosa.\n\nFuente : https://tinyurl.com/23gzc7zh\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #housingmarket #loanofficer",
+      "slug": "flat-bond-charts-holiday-stagnation",
+      "title": "Week-Long Bond Market Stagnation Before Holiday",
+      "source": "MBS Live",
+      "source_url": "https://www.mortgagenewsdaily.com/markets/mbs-morning-12242026",
+      "cover_text": "Flat Weekly Bond Charts Hide Pipeline Risks",
+      "caption": "Daily charts show bond markets were effectively flat all week prior to today's 2pm ET early close. While zero volatility looks calm, history shows range-bound markets often break sharply once full volume returns. Here is what mortgage leaders should watch. In underwriting, tight debt-to-income ratios can fail if post-holiday yield shifts move rates higher. Floating a file during a dead market offers no upside and leaves tight qualifications exposed. Loan officers must review floating inventory and lock borrowers who cannot handle higher payments. Realtors should remind buyers that pre-approval limits need protection against sudden market shifts after holidays.\n\nSource : https://tinyurl.com/26ttq94k\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#realestateagent",
-        "#housingmarket",
-        "#loanofficer"
+        "#mortgagerates"
       ],
-      "hook_tag": "Riesgo en la verificación de inquilinos",
-      "hook": "Las herramientas automáticas para evaluar inquilinos pueden generar demandas federales muy costosas.",
-      "what_happened_heading": "Florida demanda a inmobiliarias por verificación de antecedentes",
-      "what_happened": "La Fiscal General de Florida demandó a Keyes y eXp porque un agente rechazó a un solicitante afroamericano en Miami. La demanda señala que usaron información sobre cargos penales ya sellados para discriminarlo de manera ilegal.",
+      "hook_tag": "Bond Market",
+      "hook": "A week of dead bond trading masks post-holiday repricing threats.",
+      "what_happened_heading": "Bond Charts Remain Completely Flat",
+      "what_happened": "Daily bond charts show trading was effectively closed all week leading up to the 2pm ET holiday stop. Market participants waited out the slow week without any unexpected economic events occurring.",
       "breakdown": [
         {
-          "heading": "La tecnología puede crear responsabilidades legales",
-          "body": "Herramientas como Forewarn revisan registros públicos, pero usar antecedentes penales sellados para rechazar solicitantes viola las normas de vivienda justa."
+          "heading": "A Week Of Stagnation",
+          "body": "Bond prices remained locked in a tight range for five consecutive trading days. The market offered zero opportunity for float gains across the entire week."
         },
         {
-          "heading": "La mirada del asesor sobre la evaluación",
-          "body": "Los asesores (underwriters) evalúan riesgos según guías escritas, mientras que los datos automáticos informales generan riesgos que los expedientes normales no tienen."
+          "heading": "The Calm Before Movement",
+          "body": "Extended periods of tight range-bound trading are historically followed by sharp breaks when full volume returns after the holidays."
         },
         {
-          "heading": "Responsabilidad de la empresa por el uso de aplicaciones",
-          "body": "Las autoridades estatales están responsabilizando a las agencias principales por la forma en que sus agentes interpretan los datos de antecedentes."
+          "heading": "The View From Underwriting",
+          "body": "Here's what this actually changes when a file hits underwriting: file stability depends on locking debt-to-income (DTI, how much income goes to debt) ratios early before market breaks alter qualifying rates."
         },
         {
-          "heading": "Los registros sellados no justifican un rechazo",
-          "body": "Basarse en antecedentes sellados o borrados que entregan plataformas externas expone a las empresas a sanciones graves y demandas por discriminación."
+          "heading": "Waiting Costs Opportunity",
+          "body": "Holding off on locking while waiting for market movement risks borrower qualification if yields jump when regular trading resumes next week."
         }
       ],
-      "my_take_heading": "La comodidad tecnológica puede convertirse en un problema legal",
-      "my_take": "Las aplicaciones que entregan antecedentes de forma rápida son peligrosas si los agentes usan esos datos sin procesar como un motivo automático para rechazar a un cliente.",
-      "action_lo": "Revisa las plataformas de verificación de terceros que usa tu equipo para asegurarte de que cumplan con las leyes de privacidad.",
-      "action_realtor": "Establece criterios claros y por escrito para evaluar inquilinos y deja de usar búsquedas automáticas para tomar decisiones instantáneas.",
-      "cta_question": "¿Tu empresa supervisa cómo los agentes usan las aplicaciones de antecedentes con los solicitantes?"
-    },
-    {
-      "slug": "zillow-respa-lawsuit-co-marketing",
-      "title": "Juez permite que avance la demanda por RESPA contra Zillow",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/zillow-respa-claims-proceed/",
-      "cover_text": "Las reglas de publicidad compartida enfrentan revisión legal",
-      "caption": "El cumplimiento de la ley RESPA vuelve a estar bajo la mira judicial.\nUn juez federal rechazó la petición de Zillow para descartar una demanda sobre comisiones ilegales. Aunque el tribunal desestimó los reclamos contra dos unidades de Zillow, la demanda principal por la Ley de Procedimientos de Asentamiento de Bienes Raíces (RESPA) seguirá adelante. Este caso cuestiona la distribución de clientes y la publicidad compartida entre agentes e instituciones hipotecarias. Desde la perspectiva de un asesor (underwriter) y de cumplimiento, cualquier acuerdo que parezca un pago por referir clientes crea un riesgo regulatorio inmediato. Los ejecutivos del sector y los agentes deben auditar sus campañas publicitarias conjuntas de inmediato. Asegurar que los pagos reflejen el valor real del mercado es la única forma de evitar problemas legales.\n\nFuente : https://tinyurl.com/24vzrgwr\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #realestateagent #loanofficer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#realestateagent",
-        "#loanofficer"
-      ],
-      "hook_tag": "Advertencia de cumplimiento RESPA",
-      "hook": "Un juez federal mantuvo viva la demanda por publicidad compartida contra Zillow.",
-      "what_happened_heading": "Zillow no logra desestimar demanda principal de RESPA",
-      "what_happened": "Un juez federal rechazó la solicitud de Zillow para desestimar las reclamaciones de la ley RESPA en su contra. Sin embargo, el tribunal sí descartó de forma definitiva las demandas contra dos unidades secundarias de la empresa.",
-      "breakdown": [
-        {
-          "heading": "La publicidad compartida en RESPA sigue bajo investigación",
-          "body": "Las acusaciones sobre distribución ilegal de clientes y acuerdos de publicidad compartida entre agentes y prestamistas continuarán su proceso en la corte federal."
-        },
-        {
-          "heading": "La mirada del asesor en el cumplimiento publicitario",
-          "body": "Los asesores (underwriters) y oficiales de cumplimiento revisan los acuerdos de clientes, pues los pagos indebidos violan la ley federal y arriesgan los préstamos."
-        },
-        {
-          "heading": "La desestimación parcial mantiene la demanda principal",
-          "body": "Aunque dos filiales de Zillow quedaron fuera del caso de forma definitiva, las reclamaciones principales por RESPA contra la empresa matriz siguen activas."
-        },
-        {
-          "heading": "Supervisión estricta para gastos compartidos de publicidad",
-          "body": "Los acuerdos de publicidad conjunta entre agentes y prestamistas deben reflejar el valor real del mercado por servicios prestados y no un pago por referir clientes."
-        }
-      ],
-      "my_take_heading": "Buscar atajos en publicidad compartida trae grandes riesgos",
-      "my_take": "Las empresas que venden contactos compartidos deben entender que disfrazar pagos por referencias como publicidad conjunta seguirá enfrentando problemas en los tribunales.",
-      "action_lo": "Revisa todos los contratos de publicidad conjunta y generación de clientes para confirmar que los pagos reflejen el precio real del mercado.",
-      "action_realtor": "Verifica que tus alianzas publicitarias con prestamistas cumplan con las reglas de RESPA para evitar responsabilidades legales en el futuro.",
-      "cta_question": "¿Cómo están ajustando tus equipos legales los acuerdos de publicidad compartida este año?"
-    },
-    {
-      "slug": "hot-pce-report-mortgage-rates-steady",
-      "title": "Informe de inflación PCE no logra subir las tasas hipotecarias",
-      "source": "The Truth About Mortgage",
-      "source_url": "https://www.thetruthaboutmortgage.com/mortgage-rates-barely-budge-after-hot-pce-report-so-perhaps-inflation-is-topping-out/",
-      "cover_text": "El reporte de inflación no logró subir las tasas",
-      "caption": "Las tasas hipotecarias demostraron una resistencia sorprendente tras el último informe de inflación.\nEl reporte del PCE, el indicador de inflación preferido de la Reserva Federal, vino más alto de lo esperado, pero el rendimiento del Bono del Tesoro a 10 años apenas subió un punto básico para mantenerse justo arriba del 5%. Como resultado, las tasas fijas a 30 años se mantuvieron estables en 7.40%. Cuando los asesores (underwriters) calculan la relación deuda-ingreso (DTI) al 7.40%, la capacidad de compra del cliente sigue limitada. Sin embargo, la calma del mercado indica que la inflación podría estar tocando su techo. Los oficiales de crédito y agentes deben enfocarse en usar concesiones del vendedor y reducciones temporales de tasa para ayudar a los compradores.\n\nFuente : https://tinyurl.com/27y5blyd\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #firsttimehomebuyer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#housingmarket",
-        "#firsttimehomebuyer"
-      ],
-      "hook_tag": "Tasas e inflación",
-      "hook": "Las tasas hipotecarias se mantuvieron estables tras el reporte de inflación.",
-      "what_happened_heading": "Las tasas se mantienen firmes a pesar de la inflación",
-      "what_happened": "Las tasas hipotecarias casi no se movieron después de que el informe de inflación PCE saliera más alto de lo esperado. El rendimiento del Bono a 10 años subió solo un punto básico, manteniendo las tasas a 30 años en 7.40%.",
-      "breakdown": [
-        {
-          "heading": "Los bonos absorben los datos de inflación",
-          "body": "Los mercados ya esperaban malas noticias, por lo que el bono a 10 años solo subió un punto básico, manteniéndose apenas por encima del 5%."
-        },
-        {
-          "heading": "La mirada del asesor sobre la capacidad de pago",
-          "body": "Los asesores (underwriters) evalúan a los compradores con las tasas actuales, por lo que una tasa del 7.40% limita la relación deuda-ingreso (DTI) y reduce el poder de compra."
-        },
-        {
-          "heading": "Señales de que la inflación tocó techo",
-          "body": "La reacción tranquila del mercado de bonos sugiere que la presión de la inflación está alcanzando su punto máximo en lugar de comenzar un nuevo aumento."
-        },
-        {
-          "heading": "Las tasas permanecen en un rango estrecho",
-          "body": "Que las tasas sigan en 7.40% significa que compradores y prestamistas deberán trabajar en un entorno de tasas altas durante más tiempo sin esperar alivio inmediato."
-        }
-      ],
-      "my_take_heading": "La calma en los bonos muestra el techo de las tasas",
-      "my_take": "Cuando un reporte alto de inflación no logra subir el rendimiento de los bonos, el mercado nos dice que las tasas de interés ya llegaron a su punto máximo en este ciclo.",
-      "action_lo": "Estructura las preaprobaciones usando reducciones temporales de tasa (buydowns) para hacer más manejable una tasa del 7.40%.",
-      "action_realtor": "Busca casas cuyos vendedores ofrezcan aportes para reducir la tasa del comprador y superar las barreras de financiamiento.",
-      "cta_question": "¿Crees que las tasas hipotecarias ya tocaron su techo definitivo por encima del 7%?"
+      "my_take_heading": "Range Bound Markets Reward Speed",
+      "my_take": "Prolonged market stagnation is not stability; it is compressed spring energy that will move sharply once holiday volume returns.",
+      "action_lo": "Audit your pipeline for floating loans today and lock any borrower who is near maximum debt ratio limits.",
+      "action_realtor": "Warn pre-approved buyers that flat rate weeks often precede sudden shifts when full market trading resumes.",
+      "cta_question": "Are your loan officers locking tight-ratio buyers before post-holiday market volume returns?"
     }
   ]
 }
