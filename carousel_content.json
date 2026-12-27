@@ -168,5 +168,175 @@
       "action_realtor": "Build strategic alliances with lenders who provide upfront underwriting reviews to eliminate transaction friction.",
       "cta_question": "Are your referral partners modernized enough to handle the documentation demands of the 2027 buyer?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "cuba-invasion-mortgage-rates-volatility",
+      "title": "Noticias geopolíticas y volatilidad en las tasas hipotecarias",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/cuba-invasion-mortgage-rates/",
+      "cover_text": "Cómo las noticias globales afectan tus tasas",
+      "caption": "Depender de los titulares para predecir las tasas es un riesgo enorme.\n\nAunque los conflictos internacionales suelen llevar a los inversionistas a comprar bonos de refugio, los aumentos en el petróleo y los riesgos de inflación pueden borrar esa ventaja rápidamente. Cuando tu expediente llega al asesor (underwriter), la volatilidad del mercado crea un gran peligro si dejas la tasa flotando. Los oficiales de préstamo deben enfocarse en la capacidad de pago del comprador y asegurar la tasa basándose en números reales, no en especulaciones políticas. Los agentes inmobiliarios necesitan mantener a sus clientes enfocados para que el ruido del mercado no arruine la compra de su casa. ¿Estás viendo a compradores retrasar el bloqueo de su tasa por las noticias?\n\nFuente : https://tinyurl.com/2chbhn74\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#housingmarket",
+        "#loanofficer"
+      ],
+      "hook_tag": "Volatilidad del mercado",
+      "hook": "Los conflictos internacionales no siempre bajan las tasas hipotecarias.",
+      "what_happened_heading": "Los conflictos globales envían señales mixtas a los bonos",
+      "what_happened": "Los mercados financieros reaccionan a los conflictos globales evaluando la compra de bonos seguros frente al riesgo de inflación. Aunque las noticias causan pánico a corto plazo, las tasas hipotecarias dependen al final de cómo respondan la inflación y la economía.",
+      "breakdown": [
+        {
+          "heading": "La búsqueda de refugio baja los rendimientos",
+          "body": "Durante momentos de tensión internacional, los inversionistas compran bonos del Tesoro para proteger su capital. Esta demanda inicial sube el precio de los bonos y baja sus rendimientos."
+        },
+        {
+          "heading": "La inflación frena la caída de tasas",
+          "body": "Si el conflicto interrumpe el comercio o la energía, la inflación sube rápido. Una inflación alta reduce el valor de los bonos y sube las tasas otra vez."
+        },
+        {
+          "heading": "El riesgo en la evaluación se dispara",
+          "body": "Esto es lo que cambia cuando el expediente llega al asesor (underwriter): dejar la tasa flotando genera un riesgo enorme si los rendimientos cambian a mitad de la compra."
+        },
+        {
+          "heading": "La economía real manda a largo plazo",
+          "body": "El ruido político provoca cambios momentáneos, no tendencias permanentes. Las tasas hipotecarias siempre regresan a los datos reales de inflación y empleo."
+        }
+      ],
+      "my_take_heading": "Guiarse por el pánico es una pésima estrategia",
+      "my_take": "Apostar por el caos internacional para conseguir una tasa más baja es muy arriesgado, porque los aumentos en la energía y la inflación suelen anular rápidamente cualquier caída inicial en las tasas de los bonos.",
+      "action_lo": "Aconseja a tus compradores asegurar su tasa según su presupuesto y no según las noticias.",
+      "action_realtor": "Prepara a tus clientes para reaccionar rápido si la volatilidad cambia la ventana para fijar la tasa.",
+      "cta_question": "¿Cómo estás protegiendo las tasas de tus clientes ante los cambios inesperados del mercado?"
+    },
+    {
+      "slug": "safe-haven-demand-vs-mortgage-spreads",
+      "title": "Activos de refugio frente a la presión de la inflación",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/cuba-invasion-mortgage-rates/",
+      "cover_text": "Comprar bonos seguros no bajará las tasas",
+      "caption": "La caída en los bonos del Tesoro no siempre reduce las tasas hipotecarias.\n\nCuando las noticias globales mueven el mercado, los prestamistas suelen ampliar los márgenes para protegerse contra la falta de liquidez. Esto significa que una baja en los rendimientos del Tesoro puede no dar ningún alivio a tus compradores preaprobados. Esto es lo que cambia cuando un expediente llega al asesor (underwriter): la relación entre deudas e ingresos (DTI) se mantiene estricta sin importar el movimiento de las tasas. Los directivos deben cuidar los márgenes mientras sus oficiales de préstamo ayudan a los clientes a calificar de forma realista. ¿Cómo le estás explicando este margen a tu equipo en este momento?\n\nFuente : https://tinyurl.com/2chbhn74\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #realestateinvesting",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#homebuying",
+        "#realestateinvesting"
+      ],
+      "hook_tag": "Análisis del mercado de bonos",
+      "hook": "La compra de bonos seguros raras veces baja las tasas a largo plazo.",
+      "what_happened_heading": "Los límites del mercado frenan el cambio de tasas",
+      "what_happened": "Los mercados financieros limitan qué tanto pueden cambiar las tasas por eventos internacionales. La demanda de bonos ofrece un alivio temporal, pero la economía real vuelve a fijar el rumbo muy rápido.",
+      "breakdown": [
+        {
+          "heading": "El capital busca refugio en deuda pública",
+          "body": "La incertidumbre global lleva a los inversionistas hacia los bonos del Estado. Esta demanda rápida hace que los rendimientos bajen temporalmente en los bonos de referencia."
+        },
+        {
+          "heading": "Los márgenes hipotecarios aumentan por riesgo",
+          "body": "Los bancos amplían el margen de los títulos hipotecarios durante momentos volátiles. Una baja en los bonos del Tesoro no se traslada de forma automática a los compradores."
+        },
+        {
+          "heading": "Las reglas de evaluación siguen firmes",
+          "body": "Esto es lo que cambia cuando el expediente llega al asesor (underwriter): el límite de ingresos frente a deudas (DTI) no se flexibiliza aunque las tasas varíen."
+        },
+        {
+          "heading": "Los datos económicos marcan el camino",
+          "body": "Las tendencias de las tasas siempre dependen del empleo y la inflación. Los eventos externos solo causan desviaciones temporales en los precios."
+        }
+      ],
+      "my_take_heading": "Márgenes altos cancelan la baja de rendimientos",
+      "my_take": "Comprar bonos de refugio no garantiza un crédito más barato si los bancos aumentan sus márgenes para cubrir el riesgo del mercado.",
+      "action_lo": "Explica a tus compradores la diferencia entre el rendimiento del Tesoro y los márgenes hipotecarios.",
+      "action_realtor": "Mantén a los compradores preaprobados enfocados en el valor de la propiedad, no en las tasas diarias.",
+      "cta_question": "¿Los márgenes más amplios están reduciendo los beneficios de los bonos en tus préstamos en trámite?"
+    },
+    {
+      "slug": "real-estate-agent-trust-over-leads-2027",
+      "title": "De prospectos fríos a la confianza del cliente para 2027",
+      "source": "Inman",
+      "source_url": "https://www.inman.com/2026/12/27/real-estate-agent-advice-2027/",
+      "cover_text": "Deja de comprar prospectos y genera confianza",
+      "caption": "Comprar prospectos por internet está haciendo perder millones a agentes y prestamistas.\n\nEl futuro del sector inmobiliario exige dejar atrás las listas de contactos fríos y enfocar los esfuerzos en ser un asesor de absoluta confianza. Cuando una transacción llega al asesor (underwriter), la transparencia del cliente y la documentación completa evitan que el préstamo se caiga a última hora. Los agentes que actúan como consejeros entregan expedientes más limpios y cierran más ventas. Tanto los oficiales de préstamo como los agentes deben orientar su publicidad hacia relaciones sólidas y credibilidad profesional. ¿Qué porcentaje de tu presupuesto para 2027 está dedicado a comprar contactos frente a conservar clientes pasados?\n\nFuente : https://tinyurl.com/2dbpv5y5\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Estrategia para agentes",
+      "hook": "Comprar listas de contactos está destruyendo las ganancias de los agentes.",
+      "what_happened_heading": "La industria exige relaciones basadas en la confianza",
+      "what_happened": "Los expertos señalan cambios clave para los profesionales inmobiliarios de cara al 2027. La recomendación principal es dejar los prospectos pagados y convertirse en asesores de confianza.",
+      "breakdown": [
+        {
+          "heading": "Los prospectos pagados rinden cada vez menos",
+          "body": "Comprar contactos en internet malgasta tu dinero y da peores resultados cada año. Pasarás más tiempo buscando desconocidos que ayudando a clientes reales."
+        },
+        {
+          "heading": "La confianza genera negocios duraderos",
+          "body": "Los agentes más exitosos construyen su negocio con clientes frecuentes y recomendaciones profesionales. Las relaciones reales dejan más ganancias que la publicidad pagada."
+        },
+        {
+          "heading": "La documentación requiere absoluta honestidad",
+          "body": "Esto es lo que cambia cuando el expediente llega al asesor (underwriter): los datos verificados del comprador basados en la confianza evitan caídas de último minuto."
+        },
+        {
+          "heading": "El nivel profesional destaca a los mejores",
+          "body": "Ofrecer un conocimiento profundo del mercado ayuda a conservar clientes por años. Los agentes que actúan como verdaderos asesores superan mejor cualquier cambio del mercado."
+        }
+      ],
+      "my_take_heading": "Comprar prospectos oculta la falta de experiencia",
+      "my_take": "Pagar por contactos en internet es un sustituto muy caro para la falta de conocimiento del mercado y la falta de confianza con tus clientes.",
+      "action_lo": "Asóciate con agentes top que prioricen educar al cliente en lugar de comprar volúmenes de contactos.",
+      "action_realtor": "Revisa tus gastos de marketing y pasa presupuesto de contactos fríos a mantener relación con clientes pasados.",
+      "cta_question": "¿Tu equipo de ventas sigue dependiendo de prospectos pagados o ya está pasando a redes de recomendación?"
+    },
+    {
+      "slug": "roadmap-for-real-estate-pros-2027",
+      "title": "Cambios operativos para profesionales inmobiliarios hacia 2027",
+      "source": "Inman",
+      "source_url": "https://www.inman.com/2026/12/27/real-estate-agent-advice-2027/",
+      "cover_text": "La ruta 2027 para profesionales del sector",
+      "caption": "Modernizar tu negocio de bienes raíces requiere mucho más que usar nuevas herramientas.\n\nLa hoja de ruta hacia el 2027 exige disciplina en los procesos, preparar los documentos desde el primer día y total transparencia con el cliente. Esto es lo que cambia cuando el expediente llega al asesor (underwriter): resolver las condiciones (solicitudes del asesor para documentos faltantes) antes de firmar el contrato garantiza un cierre sin sorpresas. Los líderes que orienten a sus equipos hacia la confianza y el procesamiento ágil ganarán mercado mientras otros sufren por el costo de los prospectos. ¿Tu equipo y tus agentes aliados están alineados con la revisión previa de documentos?\n\nFuente : https://tinyurl.com/2dbpv5y5\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #realestateagent #firsttimehomebuyer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#realestateagent",
+        "#firsttimehomebuyer"
+      ],
+      "hook_tag": "Visión de la industria",
+      "hook": "La inteligencia artificial y altos estándares redefinirán el éxito para 2027.",
+      "what_happened_heading": "Nuevas metas marcan el modelo para el profesional moderno",
+      "what_happened": "Los nuevos modelos del sector priorizan la excelencia operativa, el asesoramiento y la confianza por encima del volumen de ventas. Los profesionales innovadores ya están adaptando sus procesos para el mercado de 2027.",
+      "breakdown": [
+        {
+          "heading": "La confianza reemplaza las ventas aceleradas",
+          "body": "Los profesionales inmobiliarios están pasando de perseguir contratos rápidos a gestionar el patrimonio del cliente y actuar como asesores financieros a largo plazo."
+        },
+        {
+          "heading": "La tecnología simplifica las tareas manuales",
+          "body": "Los agentes modernos automatizan el trabajo administrativo de oficina para dedicar más tiempo a reuniones presenciales y orientación estratégica con sus clientes."
+        },
+        {
+          "heading": "La evaluación exige precisión absoluta",
+          "body": "Esto es lo que cambia cuando el expediente llega al asesor (underwriter): enviar documentos completos desde el inicio evita condiciones (solicitudes del asesor para documentos faltantes) que retrasen el cierre."
+        },
+        {
+          "heading": "Los modelos sólidos resisten los cambios",
+          "body": "Los negocios basados en alianzas de recomendación resisten las bajadas del mercado mucho mejor que las empresas con altos gastos en compra de contactos."
+        }
+      ],
+      "my_take_heading": "La eficiencia sin confianza es solo ruido automático",
+      "my_take": "Las herramientas tecnológicas y la inteligencia artificial solo harán crecer tu negocio si primero te has ganado la confianza real de tus clientes.",
+      "action_lo": "Optimiza tu proceso de preaprobación para entregar aprobaciones evaluadas por el asesor desde el principio.",
+      "action_realtor": "Crea alianzas estratégicas con prestamistas que evalúen los expedientes por adelantado para evitar frenos en la venta.",
+      "cta_question": "¿Tus alianzas de recomendación están preparadas para cumplir las exigencias documentales del comprador de 2027?"
+    }
   ]
 }
