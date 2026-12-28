@@ -168,5 +168,175 @@
       "action_realtor": "Prepare buyers to act quickly when unexpected headline dips create short-term windows for locking lower rates.",
       "cta_question": "How is your desk managing lock commitments during sudden headline-driven rate swings?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "missing-home-sales-lock-in",
+      "title": "Las 1.7 millones de ventas de casas perdidas",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/sub-3-mortgage-lock-in-2027/",
+      "cover_text": "Las 1.7 millones de ventas de casas perdidas",
+      "caption": "Tener una tasa de interés súper baja congeló a millones de vendedores durante dos años. Según datos de la FHFA, las tasas bajas evitaron 1.7 millones de transacciones entre 2022 y 2024. Los propietarios se niegan a perder sus hipotecas con tasas menores al 3%, dejando al mercado sin inventario en todo el país. Pero mantener una tasa baja suele subir las deudas personales, creando una fuerte presión financiera oculta. Como asesores (underwriters), vemos clientes con grandes saldos en tarjetas de crédito por no querer refinanciar su hipoteca principal. La necesidad reprimida de mudarse sigue aumentando detrás de este muro de tasas. Cuando los cambios de vida obliguen a estas familias a mudarse, la liquidez volverá rápido al mercado. Los profesionales de crédito que ofrezcan soluciones de consolidación de deuda ganarán clientes de inmediato.\n\nFuente : https://tinyurl.com/2bmumu9v\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #mortgagerates #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#mortgagerates",
+        "#homebuying"
+      ],
+      "hook_tag": "Oferta de casas",
+      "hook": "Millones de vendedores están atrapados por sus propias tasas hipotecarias bajas.",
+      "what_happened_heading": "El efecto congelamiento mantiene el inventario paralizado",
+      "what_happened": "La FHFA estima que el efecto congelamiento de tasas evitó 1.7 millones de ventas entre mediados de 2022 y 2024. Los propietarios actuales prefieren no cambiar sus tasas fijas bajas por los rendimientos actuales del mercado.",
+      "breakdown": [
+        {
+          "heading": "La plusvalía está atrapada en la vivienda",
+          "body": "Los propietarios tienen una riqueza récord en papel, pero cambiar una tasa del 3% por una del 7% arruina su presupuesto mensual. Eso mantiene congelado el inventario existente."
+        },
+        {
+          "heading": "La evaluación confirma el problema financiero",
+          "body": "Como asesor (underwriter), veo a muchos propietarios con deudas altas por préstamos personales (alto DTI) porque prefieren no tocar su hipoteca con interés del 3%."
+        },
+        {
+          "heading": "Los cambios de vida obligan a vender",
+          "body": "Un nuevo trabajo, un divorcio o la llegada de hijos no pueden posponerse para siempre. La demanda guardada se acumula rápidamente detrás del muro de las tasas."
+        },
+        {
+          "heading": "Los precios se mantienen anormalmente altos",
+          "body": "La falta de propiedades frena la caída natural de los precios. Hoy los compradores compiten ferozmente por una fracción del inventario normal en el mercado."
+        }
+      ],
+      "my_take_heading": "El estancamiento del mercado exige nuevas estrategias",
+      "my_take": "El congelamiento de tasas no eliminó a los compradores, solo paralizó a los vendedores. Los asesores que resuelvan el problema de flujo de caja para sus clientes ganarán la próxima etapa del mercado.",
+      "action_lo": "Revisa tu base de datos y busca clientes con tasas menores al 4% que tengan bastante plusvalía para ofrecerles segundas hipotecas.",
+      "action_realtor": "Enfócate en propietarios antiguos que necesitan achicarse y negocia concesiones del vendedor para contrarrestar las tasas altas.",
+      "cta_question": "¿Cómo está posicionando tu equipo las segundas hipotecas para ayudar a clientes paralizados por sus tasas?"
+    },
+    {
+      "slug": "low-rate-hidden-borrower-stress",
+      "title": "Las tasas bajas ocultan un fuerte estrés financiero",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/sub-3-mortgage-lock-in-2027/",
+      "cover_text": "Por qué las tasas menores al 3% atrapan",
+      "caption": "Mantener una tasa hipotecaria menor al 3% podría estar dañando la salud financiera de tu cliente. Según la FHFA, el congelamiento de tasas frenó 1.7 millones de ventas en dos años. Como los propietarios no quieren tocar sus hipotecas baratas, acumulan gastos en tarjetas de crédito con intereses altísimos. Al evaluar créditos como asesores (underwriters), vemos hipotecas impecables al 2.75% combinadas con pagos mensuales aplastantes que destruyen la capacidad de endeudamiento del cliente. Proteger una tasa baja no vale la pena si destruye el flujo de caja del hogar. Hoy en día, los oficiales de crédito deben analizar el costo total del capital de las familias, en lugar de obsesionarse únicamente con el interés del primer préstamo hipotecario.\n\nFuente : https://tinyurl.com/2bmumu9v\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Riesgo crediticio",
+      "hook": "Las tasas hipotecarias bajas ocultan un creciente estrés en deudas personales.",
+      "what_happened_heading": "Las tasas bajas frenan la refinanciación hipotecaria",
+      "what_happened": "Las hipotecas menores al 3% congelaron 1.7 millones de ventas de viviendas en dos años, según la FHFA. Los propietarios evitan refinanciar y terminan cubriendo la inflación con tarjetas de crédito.",
+      "breakdown": [
+        {
+          "heading": "El bloqueo hipotecario frena la consolidación de deudas",
+          "body": "En ciclos anteriores, el aumento de plusvalía permitía extraer dinero en efectivo y saldar deudas caras con un solo pago mensual más bajo."
+        },
+        {
+          "heading": "Los saldos personales afectan la aprobación del crédito",
+          "body": "Al evaluar un expediente como asesor (underwriter), vemos primeras hipotecas al 2.75% combinadas con tarjetas de crédito al 25% APR que arruinan la capacidad del comprador."
+        },
+        {
+          "heading": "Las segundas hipotecas son herramientas clave",
+          "body": "Los clientes necesitan una línea de crédito con garantía hipotecaria (HELOC) para conservar su tasa primaria y reestructurar sus deudas secundarias con intereses altos."
+        },
+        {
+          "heading": "Los retrasos de pago se mueven a las tarjetas",
+          "body": "Las hipotecas principales se pagan a tiempo, pero el estrés de las deudas personales reduce el margen mensual para calificar a compras futuras."
+        }
+      ],
+      "my_take_heading": "Cuidar una tasa baja puede dañar tus finanzas",
+      "my_take": "Una tasa hipotecaria baja no sirve de nada si las deudas personales destruyen tu presupuesto mensual. Los profesionales expertos reestructuran todo el panorama financiero de la familia, no solo el préstamo principal.",
+      "action_lo": "Presenta cálculos con tasa combinada comparando un refinanciamiento con extracción de efectivo frente a un HELOC junto a la tasa actual menor al 3%.",
+      "action_realtor": "Muestra a los vendedores cómo usar una segunda hipoteca para financiar arreglos de la casa antes de sacarla al mercado.",
+      "cta_question": "¿Tu equipo está ofreciendo activamente estrategias de consolidación de deudas con tasa combinada?"
+    },
+    {
+      "slug": "agents-cut-software-budgets",
+      "title": "Los agentes de bienes raíces redujeron gastos a tiempo",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/agents-cut-software-spend/",
+      "cover_text": "Los agentes notaron primero el frenazo inmobiliario",
+      "caption": "Los agentes inmobiliarios recortaron sus presupuestos de software mucho antes de que las noticias anunciaran el freno del mercado. Las ventas de viviendas existentes cayeron a un ritmo anual de 3.49 millones en noviembre. Los agentes exitosos detectaron a tiempo la baja conversión de clientes y recortaron suscripciones tecnológicas para proteger su flujo de efectivo. Al revisar expedientes de trabajadores independientes como asesores (underwriters), el ajuste en los márgenes de ganancia muestra el estrés del negocio mucho más rápido que los reportes de comisiones brutas. Operar con gastos mínimos durante las bajadas de volumen es la clave para sobrevivir a largo plazo. Enfoca tu capital donde las ventas realmente ocurren.\n\nFuente : https://tinyurl.com/28ptpbeb\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #loanofficer #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#loanofficer",
+        "#housingmarket"
+      ],
+      "hook_tag": "Tendencias del mercado",
+      "hook": "Los agentes recortaron gastos en programas antes de ver noticias de desaceleración.",
+      "what_happened_heading": "La venta de viviendas cae a un ritmo menor",
+      "what_happened": "Las ventas de casas usadas bajaron a un ritmo de 3.49 millones anuales en noviembre. Los agentes de bienes raíces redujeron sus gastos tecnológicos mucho antes de que las cifras oficiales confirmaran la caída.",
+      "breakdown": [
+        {
+          "heading": "Los gastos revelan lo que viene en el mercado",
+          "body": "La cancelación de programas por parte de los agentes avisó del enfriamiento del mercado mucho antes de que los reportes oficiales mostraran la baja de ventas."
+        },
+        {
+          "heading": "Controlar los gastos protege las ganancias del agente",
+          "body": "Los agentes con más ventas eliminaron herramientas tecnológicas repetidas temprano, guardando su efectivo para atender clientes y cultivar sus relaciones directas."
+        },
+        {
+          "heading": "La evaluación analiza la estabilidad del negocio",
+          "body": "Al evaluar expedientes de independientes como asesores (underwriters), revisamos las tendencias de gastos para confirmar la estabilidad de ingresos (ingreso por comisiones antes de gastos o GCI)."
+        },
+        {
+          "heading": "Los negocios ágiles sobreviven a la baja de ventas",
+          "body": "Los agentes que eliminan suscripciones innecesarias cuidan su capital para resistir periodos con pocas ventas sin necesidad de endeudarse para emergencias."
+        }
+      ],
+      "my_take_heading": "Controlar los gastos separa a los sobrevivientes del resto",
+      "my_take": "Los mejores productores no esperan ver datos trimestrales para cortar gastos; revisan su presupuesto en cuanto cae la conversión de prospectos.",
+      "action_lo": "Audita tus herramientas de mercadeo de inmediato y elimina los programas que no te generen ventas medibles.",
+      "action_realtor": "Dedica tu presupuesto exclusivamente a trabajar tu base de contactos en lugar de comprar prospectos digitales sin probar.",
+      "cta_question": "¿Tu equipo ya recortó gastos de software para prepararse ante menores volúmenes de ventas?"
+    },
+    {
+      "slug": "geopolitical-shocks-mortgage-rates",
+      "title": "Cómo impactan los conflictos internacionales en las tasas",
+      "source": "HousingWire",
+      "source_url": "https://www.housingwire.com/articles/cuba-invasion-mortgage-rates/",
+      "cover_text": "Cómo afectan las noticias globales tus tasas hipotecarias",
+      "caption": "Las noticias internacionales impactan de inmediato los mercados de bonos y las tasas hipotecarias. La incertidumbre mundial suele llevar a los inversionistas a buscar refugio seguro en los bonos del Tesoro de EE. UU., provocando caídas temporales en los intereses. Sin embargo, estos movimientos se pueden revertir rápido si sube el riesgo de inflación. Para los asesores (underwriters) y gestores de crédito, esta volatilidad repentina genera riesgos de cancelación en solicitudes procesadas. Los asesores inteligentes deben enseñar a sus clientes a enfocarse en datos económicos clave, como la inflación y el empleo, en lugar de reaccionar por impulso a las noticias internacionales.\n\nFuente : https://tinyurl.com/2chbhn74\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#housingmarket",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Volatilidad de tasas",
+      "hook": "Las noticias internacionales sacuden los bonos más rápido que los datos económicos.",
+      "what_happened_heading": "La incertidumbre global añade volatilidad al mercado",
+      "what_happened": "Los mercados de bonos reaccionan rápido ante eventos internacionales mientras los inversionistas buscan activos seguros. Estos hechos impredecibles añaden volatilidad a los rendimientos del Tesoro y al precio de las hipotecas.",
+      "breakdown": [
+        {
+          "heading": "La búsqueda de seguridad impulsa los bonos",
+          "body": "Las crisis globales llevan el dinero hacia los bonos del Tesoro de EE. UU., bajando temporalmente los rendimientos que fijan las tasas de interés hipotecarias."
+        },
+        {
+          "heading": "El riesgo de inflación anula la baja de tasas",
+          "body": "Los problemas de logística o conflictos regionales aumentan el temor a la inflación, volviendo a subir los rendimientos de los bonos a pesar del pánico inicial."
+        },
+        {
+          "heading": "El riesgo en las solicitudes activas aumenta rápido",
+          "body": "La volatilidad de tasas pone a prueba la gestión de créditos, pues cambios bruscos afectan las solicitudes congeladas con tasa garantizada durante la evaluación del asesor (underwriter)."
+        },
+        {
+          "heading": "El mercado frena la reacción a las noticias",
+          "body": "A menos que las noticias cambien las decisiones de la Reserva Federal, los cambios en las tasas por eventos globales vuelven rápido a sus niveles económicos reales."
+        }
+      ],
+      "my_take_heading": "Las noticias causan ruido si no cambian la economía",
+      "my_take": "Nunca aconsejes a tus clientes basándote en noticias de última hora; las tasas a largo plazo siempre se ajustan a la inflación y al desempleo.",
+      "action_lo": "Aplica reglas estrictas para amarrar la tasa de interés y proteger las solicitudes procesadas contra la volatilidad internacional.",
+      "action_realtor": "Prepara a tus compradores para actuar rápido cuando bajas inesperadas en las noticias abran ventanas cortas para asegurar mejores tasas.",
+      "cta_question": "¿Cómo maneja tu equipo los compromisos de tasas fijas durante cambios repentinos causados por las noticias?"
+    }
   ]
 }
