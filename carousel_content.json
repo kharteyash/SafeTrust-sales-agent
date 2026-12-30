@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "arm-resets-2027",
-      "title": "74,000 7-Year ARMs Reset in 2027",
+      "slug": "freddie-mac-retirement-income-boost",
+      "title": "Freddie Mac Boosts Qualifying Income from Retirement Savings",
       "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140111/arm-resets-2027-payment-increase",
-      "cover_text": "The hidden ARM reset shock coming in 2027",
-      "caption": "About 74,000 borrowers who took out a seven-year ARM in 2020 are about to face a harsh payment shock. With the median monthly payment projected to jump by $1,066, loan officers have a massive opportunity to reach out before these files hit distress. Here is how to audit your database now and position yourself as the advisor who saves the day.\n\nSource : https://tinyurl.com/25qutn37\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #loanofficer #housingmarket",
+      "source_url": "https://themortgagereports.com/140586/freddie-mac-retirement-savings-as-income-2027",
+      "cover_text": "Freddie Mac just gave retirees a massive raise",
+      "caption": "Freddie Mac just changed the math on how retirement assets count toward mortgage qualification. Lenders can now convert eligible retirement savings into significantly higher monthly income. For example, $720,000 in assets now yields $4,000 in monthly qualifying income, up from $3,000. This is a game changer for high-net-worth buyers who are asset-rich but income-light on paper. Instead of forcing borrowers to liquidate retirement accounts or trigger tax penalties to fix high DTI (how much of your income goes to debt), underwriters can use this updated formula to clear files faster. It preserves wealth while opening up financing for downsizers and retirees who previously struggled with traditional documentation rules. If you have buyers sitting on the sidelines because of paper income limits, now is the time to re-run their numbers.\n\nSource : https://tinyurl.com/27uryul7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#mortgagerates",
-        "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Portfolio Risk",
-      "hook": "Seventy-four thousand borrowers are about to get a nasty payment surprise this year.",
-      "what_happened_heading": "The 2020 ARM wave hits reality",
-      "what_happened": "About 74,000 seven-year ARMs originated in 2020 are scheduled to reset in 2027. ICE data shows the median monthly payment increase will be about $1,066.",
-      "breakdown": [
-        {
-          "heading": "The 2020 rate environment",
-          "body": "Back in 2020, borrowers locked in historically low rates on adjustable products, thinking they had plenty of time before any changes."
-        },
-        {
-          "heading": "Underwriting the reset shock",
-          "body": "When these files hit underwriting for a refinance, DTI (how much of your income goes to debt) ratios will get completely upended by that extra thousand dollars."
-        },
-        {
-          "heading": "Servicing data is gold",
-          "body": "Smart lenders are already pulling portfolios to identify every single 2020 ARM before the official reset notices go out."
-        },
-        {
-          "heading": "Proactive solutions win",
-          "body": "Waiting for the borrower to panic is a rookie move. Give them options to restructure before their debt-to-income ratio blows up."
-        }
-      ],
-      "my_take_heading": "Why waiting for the panic call is a fatal mistake",
-      "my_take": "If you wait for the borrower to call you about their ARM reset, someone else already refinanced them.",
-      "action_lo": "Run a portfolio report for all 2020 ARM originations and reach out 90 days before the notice date.",
-      "action_realtor": "Partner with local lenders to identify past clients who might need to sell before their payment spikes.",
-      "cta_question": "Are you proactively auditing your past ARM loans, or waiting for them to bounce?"
-    },
-    {
-      "slug": "rate-lockdown-premise",
-      "title": "The Mortgage Rate Lockdown Premise",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
-      "cover_text": "The rate lockdown myth is finally falling apart",
-      "caption": "Everyone keeps blaming the mortgage rate lockdown for low inventory, but the data tells a completely different story. There are actually more people sitting on rates above 6% than there are locked into sub-3% rates. Here is why the conventional wisdom on the housing market is dead wrong.\n\nSource : https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateagent",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Market Reality",
-      "hook": "The entire narrative about homeowners being trapped by low rates is wildly exaggerated.",
-      "what_happened_heading": "The data challenges conventional wisdom",
-      "what_happened": "Recent FHFA insights show there are actually more people with rates above 6% than those locked in under 3%. This breaks the core assumption of the rate lockdown premise.",
-      "breakdown": [
-        {
-          "heading": "The sub-3 percent myth",
-          "body": "Media outlets love to claim every single homeowner is chained to a 2.75% rate and will never move."
-        },
-        {
-          "heading": "Higher rate reality",
-          "body": "Millions of borrowers bought or refinanced when rates were higher, meaning they do not face the same lock-in penalty."
-        },
-        {
-          "heading": "Underwriting perspective",
-          "body": "When analyzing borrower profiles, LTV (loan-to-value ratio) and life events drive moves way more than marginal rate differences."
-        },
-        {
-          "heading": "Life forces movement",
-          "body": "Job changes, growing families, and retirements always override a few points of interest over a long enough timeline."
-        }
-      ],
-      "my_take_heading": "Why the lockdown excuse is hurting your pipeline",
-      "my_take": "Stop blaming low rates for low volume. People move for life, not basis points.",
-      "action_lo": "Stop waiting for rates to drop into the 4s and start marketing to homeowners with higher existing rates.",
-      "action_realtor": "Remind sellers that their potential buyers are not all sitting on ultra-low legacy rates.",
-      "cta_question": "What is the primary reason your past clients are finally deciding to sell this year?"
-    },
-    {
-      "slug": "forgiven-debt-taxable",
-      "title": "Forgiven Mortgage Debt Can Be Taxable",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140114/forgiven-mortgage-debt-taxable-2026",
-      "cover_text": "Short sales and modifications just got a tax bomb",
-      "caption": "The federal tax break for forgiven debt on a primary residence has expired, bringing a nasty surprise for borrowers who completed short sales or loan modifications. If you are structuring deals or working with distressed properties, you need to understand how this impacts your files right now.\n\nSource : https://themortgagereports.com/140114/forgiven-mortgage-debt-taxable-2026\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #mortgagerates",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateinvesting",
+        "#mortgagebroker",
         "#homebuying",
-        "#mortgagerates"
+        "#loanofficer"
       ],
-      "hook_tag": "Tax Traps",
-      "hook": "That forgiven mortgage debt is about to be treated as taxable income all over again.",
-      "what_happened_heading": "The federal tax break has ended",
-      "what_happened": "The special tax exclusion for canceled debt on a main home generally concluded after 2025. Borrowers facing short sales or principal reductions now face potential tax liabilities.",
+      "hook_tag": "Underwriting Update",
+      "hook": "Asset-rich buyers can now qualify for bigger mortgages without selling stock.",
+      "what_happened_heading": "Freddie Mac raises asset depletion qualifying rates",
+      "what_happened": "Freddie Mac updated how lenders convert retirement savings into monthly qualifying income. Under the new rule, $720,000 in eligible assets yields $4,000 monthly income instead of $3,000.",
       "breakdown": [
         {
-          "heading": "The end of an era",
-          "body": "For years, the Mortgage Debt Relief Act kept ghost tax bills away from families navigating financial distress."
+          "heading": "A 33% increase in qualifying income",
+          "body": "Freddie Mac is increasing the conversion rate on eligible retirement accounts. Lenders can now turn retirement nest eggs into significantly more monthly qualifying income for borrowers."
         },
         {
-          "heading": "Underwriting implications",
-          "body": "When reviewing tax transcripts on future loan applications, underwriters will now spot freshly added taxable income from past debt forgiveness."
+          "heading": "How this hits underwriting files",
+          "body": "Here is what this actually changes when a file hits underwriting. An asset depletion calculation that previously yielded $3,000 now gives $4,000 without requiring asset liquidation."
         },
         {
-          "heading": "The 1099-C danger",
-          "body": "Lenders issue 1099-C forms for canceled debt, and the IRS will expect that amount reported as ordinary income."
+          "heading": "Lower DTI without touching principal",
+          "body": "Borrowers no longer need to liquidate stocks or pay premature withdrawal penalties to lower their DTI (how much of your income goes to debt). The math works in their favor."
         },
         {
-          "heading": "Planning is critical",
-          "body": "Borrowers must consult CPAs before executing any workout agreements to avoid unexpected tax liens."
+          "heading": "Target market for wealth preservation",
+          "body": "High-net-worth retirees and asset-wealthy buyers often struggle with W-2 income verification. This policy shift directly unlocks purchasing power for non-traditional income profiles."
         }
       ],
-      "my_take_heading": "Why this tax change will stall messy transactions",
-      "my_take": "A short sale is not a clean slate anymore once the IRS shows up wanting its cut.",
-      "action_lo": "Review credit reports carefully for recent settled accounts and check for potential unfiled tax liabilities.",
-      "action_realtor": "Advise distressed sellers to speak with a CPA immediately before accepting any debt forgiveness offers.",
-      "cta_question": "How are you preparing your clients for the return of taxable canceled debt?"
+      "my_take_heading": "Asset math finally reflects real-world retiree wealth",
+      "my_take": "Stop telling retired buyers they need W-2 income to buy a home. Liquidation was always a terrible qualification strategy when paper assets already provide safety.",
+      "action_lo": "Audit your pipeline for high-asset borrowers who failed DTI ratios under the old asset depletion math.",
+      "action_realtor": "Target high-net-worth downsizers who balked at liquidating investments just to satisfy strict lender income rules.",
+      "cta_question": "Will this rule change push more wealthy retirees to choose conventional loans over cash buys?"
     },
     {
-      "slug": "housing-affordability-gap",
-      "title": "America’s Housing Affordability Crisis",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/housing-affordability-gap-income/",
-      "cover_text": "The real math behind the affordability crisis",
-      "caption": "Everyone talks about affordability, but few break down the actual math driving the gap. Income sets the budget, purchase price minus down payment determines the loan amount, and the rate dictates the payment. Here is how to navigate the spread without crossing your fingers.\n\nSource : https://www.housingwire.com/articles/housing-affordability-gap-income/\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #housingmarket #loanofficer",
+      "slug": "homeone-non-occupant-coborrower-expansion",
+      "title": "Freddie Mac Expands HomeOne Non-Occupant Co-Borrowers",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140583/freddie-mac-homeone-non-occupant-co-borrower",
+      "cover_text": "Non-occupant co-borrowers are back on HomeOne",
+      "caption": "Parents can officially co-sign low down payment HomeOne loans, but there is a major structural catch. Freddie Mac now permits non-occupant co-borrowers on HomeOne files, giving first-time buyers access to family income to satisfy DTI (how much of your income goes to debt) requirements. However, underwriting guidelines specify that this only works alongside an eligible, qualifying second loan. As an underwriter, I see this as a dual-edged sword. It opens doors for buyers with solid family backing, but structuring layered debt requires precision. Loan officers must verify both liens upfront to prevent file rejections right before closing. For realtors, this creates fresh opportunities to target younger buyers who were previously priced out on single incomes.\n\nSource : https://tinyurl.com/28ud7jc2\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #loanofficer #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#firsttimehomebuyer",
-        "#housingmarket",
-        "#loanofficer"
-      ],
-      "hook_tag": "Market Math",
-      "hook": "Income sets the ceiling, but the loan amount dictates whether the deal actually survives.",
-      "what_happened_heading": "The mechanics of the affordability gap",
-      "what_happened": "The growing affordability crisis stems from a rigid triad: stagnant incomes, elevated home prices, and persistent mortgage rates. Together, they dictate the exact boundaries of what buyers can borrow.",
-      "breakdown": [
-        {
-          "heading": "Income sets the baseline",
-          "body": "No matter how creative the financing gets, gross monthly income strictly limits the maximum allowable debt load."
-        },
-        {
-          "heading": "The down payment delta",
-          "body": "The gap between the purchase price and cash on hand dictates the base size of the mortgage."
-        },
-        {
-          "heading": "Underwriting the payment",
-          "body": "Even if a borrower qualifies on paper, current rates push monthly PITI (principal, interest, taxes, and insurance) past comfort levels."
-        },
-        {
-          "heading": "Bridging the divide",
-          "body": "Closing the gap requires aggressive down payment assistance programs and realistic price expectations from sellers."
-        }
-      ],
-      "my_take_heading": "Why standard pre-approvals are failing today's buyers",
-      "my_take": "If your pre-approval letter only looks at max debt ratios instead of true lifestyle comfort, you are setting the buyer up to fail.",
-      "action_lo": "Stress-test every buyer's budget against higher utility and insurance costs, not just the base mortgage payment.",
-      "action_realtor": "Educate buyers on total monthly carrying costs early so they do not fall in love with uninsurable homes.",
-      "cta_question": "What creative financing strategies are actually working for your buyers in this market?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "arm-resets-2027",
-      "title": "74,000 ARM de 7 años resetearán en 2027",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140111/arm-resets-2027-payment-increase",
-      "cover_text": "El choque oculto de reset de ARM en 2027",
-      "caption": "Unas 74,000 personas que sacaron un ARM de siete años en 2020 van a sentir un fuerte aumento en su pago. La cuota media subirá $1,066, lo que abre una gran oportunidad para que los oficiales de crédito se acerquen antes de que estos préstamos entren en problemas. Aquí tienes cómo auditar tu base ahora y posicionarte como el asesor que salva el día.\n\nFuente : https://tinyurl.com/25qutn37\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #loanofficer #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagerates",
         "#loanofficer",
-        "#housingmarket"
-      ],
-      "hook_tag": "Portfolio Risk",
-      "hook": "Setenta y cuatro mil prestatarios enfrentarán una sorpresa de pago este año.",
-      "what_happened_heading": "La ola de ARM 2020 llega a la realidad",
-      "what_happened": "Unas 74,000 ARM de siete años originadas en 2020 están programadas para resetear en 2027. Los datos de ICE indican que la cuota media aumentará alrededor de $1,066.",
-      "breakdown": [
-        {
-          "heading": "El entorno de tasas 2020",
-          "body": "En 2020, los clientes fijaron tasas históricamente bajas en productos ajustables, pensando que tenían mucho tiempo antes de cualquier cambio."
-        },
-        {
-          "heading": "Asesorando el choque del reset",
-          "body": "Cuando estos archivos lleguen a revisión para refinanciar, los índices DTI (deuda sobre ingreso) se dispararán con ese mil dólares extra."
-        },
-        {
-          "heading": "Los datos de servicio son oro",
-          "body": "Los prestamistas listos ya están sacando reportes para identificar cada ARM 2020 antes de que salgan los avisos oficiales."
-        },
-        {
-          "heading": "Las soluciones proactivas ganan",
-          "body": "Esperar a que el cliente entre en pánico es de novato. Ofrécele opciones de reestructura antes de que su DTI se descontrole."
-        }
-      ],
-      "my_take_heading": "",
-      "my_take": "Si esperas a que el cliente te llame por su reset, otro ya lo refinanció.",
-      "action_lo": "Genera un reporte de cartera de todas las ARM 2020 y contacta 90 días antes del aviso.",
-      "action_realtor": "Alíate con prestamistas locales para identificar clientes que puedan necesitar vender antes del salto de pago.",
-      "cta_question": "¿Auditas proactivamente tus ARM pasados o esperas a que se activen?"
-    },
-    {
-      "slug": "rate-lockdown-premise",
-      "title": "La premisa del bloqueo de tasas hipotecarias",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/fhfa-mortgage-rate-lockdown/",
-      "cover_text": "El mito del bloqueo de tasas se desmorona",
-      "caption": "Todos culpan al bloqueo de tasas por la baja oferta, pero los datos cuentan otra historia. Hay más personas con tasas sobre el 6 % que con tasas bajo el 3 %. Así es como la sabiduría convencional sobre el mercado está equivocada.\n\nFuente : https://tinyurl.com/2bb48kod\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateagent #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateagent",
         "#mortgagebroker"
       ],
-      "hook_tag": "Market Reality",
-      "hook": "La narrativa completa de propietarios atrapados por bajas tasas está muy exagerada.",
-      "what_happened_heading": "Los datos desafían la sabiduría convencional",
-      "what_happened": "Recientes datos de FHFA muestran que hay más gente con tasas superiores al 6 % que con tasas bajo el 3 %, rompiendo la base del mito del bloqueo.",
+      "hook_tag": "Loan Program Guidelines",
+      "hook": "Parents can now help kids buy homes with low down payments.",
+      "what_happened_heading": "Freddie Mac updates HomeOne co-borrower guidelines",
+      "what_happened": "Freddie Mac now allows non-occupant co-borrowers on certain low down payment HomeOne loans. However, this option only applies when combined with an eligible qualifying second loan.",
       "breakdown": [
         {
-          "heading": "El mito del sub‑3 %",
-          "body": "Los medios aman decir que cada propietario está encadenado a una tasa de 2.75 % y nunca se moverá."
+          "heading": "Opening doors for first-time buyers",
+          "body": "HomeOne designed low down payments for first-time buyers, but strict income limits often blocked single applicants. Allowing family cosigners expands eligibility significantly."
         },
         {
-          "heading": "Realidad de tasas más altas",
-          "body": "Millones de compradores o refinanciados lo hicieron cuando las tasas eran mayores, por lo que no enfrentan la misma penalidad de bloqueo."
+          "heading": "The underwriting catch you must watch",
+          "body": "Here is what this actually changes when a file hits underwriting. You cannot simply add a parent; the guidelines specifically require pairing it with a qualifying second loan."
         },
         {
-          "heading": "Perspectiva del asesor",
-          "body": "Al analizar perfiles, el LTV (relación préstamo‑valor) y los eventos de vida impulsan mudanzas más que pequeñas diferencias de tasa."
+          "heading": "Structuring the layered financing correctly",
+          "body": "Underwriters will evaluate both the primary mortgage and the second lien together. Total debt ratios must accommodate repayment terms for both instruments cleanly."
         },
         {
-          "heading": "Los cambios de vida mueven",
-          "body": "Cambios de empleo, familias que crecen y jubilaciones siempre superan unos pocos puntos de tasa a largo plazo."
+          "heading": "Protecting lender exposure while expanding access",
+          "body": "By requiring a qualifying second loan, Freddie Mac mitigates risk while helping buyers who lack sufficient solo income reach homeownership."
         }
       ],
-      "my_take_heading": "Por qué la excusa del bloqueo daña tu pipeline",
-      "my_take": "Deja de culpar a las bajas tasas por la escasa actividad. La gente se mueve por su vida, no por puntos básicos.",
-      "action_lo": "No esperes que las tasas caigan al 4 %; comienza a dirigirte a propietarios con tasas actuales más altas.",
-      "action_realtor": "Recuerda a los vendedores que sus compradores potenciales no todos están atados a tasas ultra‑bajas heredadas.",
-      "cta_question": "¿Cuál es la razón principal por la que tus clientes antiguos deciden vender este año?"
+      "my_take_heading": "Parent cosigners work best when secondary financing is structured right",
+      "my_take": "Non-occupant co-borrowers solve income gaps, but adding a second loan adds underwriting layers. Don't promise easy approvals without checking second lien terms.",
+      "action_lo": "Partner with state or local housing programs offering approved second loans to pair with HomeOne.",
+      "action_realtor": "Re-engage first-time buyers who lacked qualifying income but have willing parents to co-sign.",
+      "cta_question": "Is the secondary loan requirement too restrictive for average first-time homebuyer scenarios?"
     },
     {
-      "slug": "forgiven-debt-taxable",
-      "title": "Deuda hipotecaria perdonada puede ser gravable",
+      "slug": "fannie-mae-adu-refinance-update",
+      "title": "Fannie Mae Allows Refinance to Pay Off ADU Loans",
       "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140114/forgiven-mortgage-debt-taxable-2026",
-      "cover_text": "Ventas cortas y modificaciones reciben bomba fiscal",
-      "caption": "El beneficio fiscal federal para deudas perdonadas en la vivienda principal expiró, trayendo una sorpresa para quienes hicieron ventas cortas o modificaciones. Si estructuras acuerdos o trabajas con propiedades en problemas, debes entender cómo afecta a tus archivos ahora.\n\nFuente : https://tinyurl.com/22kyfu4j\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateinvesting #homebuying #mortgagerates",
+      "source_url": "https://themortgagereports.com/140580/fannie-mae-refinance-pay-off-adu-construction-loan",
+      "cover_text": "Fannie Mae fixes the ADU financing trap",
+      "caption": "Fannie Mae just removed a massive barrier for homeowners building accessory dwelling units. Under new guidelines, property owners can use a limited cash-out refinance to pay off closed-end second loans used for completed ADUs (accessory dwelling units). Previously, rolling secondary construction debt into a primary mortgage triggered cash-out pricing, adding steep LLPA (loan-level price adjustments). When this hits an underwriter's desk, it now routes as a standard rate-and-term refi, saving borrowers thousands in fees. The key condition? The ADU must be completely finished and verified by appraisal. This rule change gives loan officers a powerful reason to call past clients who financed secondary suites with high-interest second mortgages.\n\nSource : https://tinyurl.com/23h22myc\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
+        "#housingmarket",
         "#realestateinvesting",
-        "#homebuying",
-        "#mortgagerates"
+        "#mortgagebroker"
       ],
-      "hook_tag": "Tax Traps",
-      "hook": "Esa deuda hipotecaria perdonada volverá a ser ingreso gravable.",
-      "what_happened_heading": "El beneficio fiscal federal terminó",
-      "what_happened": "La exclusión especial para deudas canceladas en la vivienda principal concluyó después de 2025. Los prestatarios con ventas cortas o reducciones de capital ahora pueden enfrentar impuestos.",
+      "hook_tag": "Refinance Strategy",
+      "hook": "Homeowners can now consolidate high-rate ADU loans into rate-and-term refinances.",
+      "what_happened_heading": "Fannie Mae allows ADU loan payoff via refinance",
+      "what_happened": "Fannie Mae now permits limited cash-out refinances to pay off closed-end second loans used for finished ADUs. Homeowners can exit short-term construction debt without paying cash-out pricing hits.",
       "breakdown": [
         {
-          "heading": "El fin de una era",
-          "body": "Durante años, la Mortgage Debt Relief Act mantuvo alejadas las facturas fantasma de impuestos a familias en apuros."
+          "heading": "Ending the high-rate second lien trap",
+          "body": "Property owners previously took short-term or high-interest second liens to build ADUs (accessory dwelling units). Rolling them into main mortgages was historically treated as cash-out."
         },
         {
-          "heading": "Implicaciones para el asesor",
-          "body": "Al revisar transcripciones fiscales en futuras solicitudes, los asesores verán ingresos gravables recién añadidos por perdones pasados."
+          "heading": "The underwriter perspective on ADU payoffs",
+          "body": "Here is what this actually changes when a file hits underwriting. Paying off an ADU second lien qualifies as a limited cash-out refinance, avoiding expensive cash-out LLPA (loan-level price adjustments)."
         },
         {
-          "heading": "El peligro del 1099‑C",
-          "body": "Los prestamistas emiten formularios 1099‑C por deudas canceladas, y el IRS exigirá reportar ese monto como ingreso ordinario."
+          "heading": "Completed unit requirement is strict",
+          "body": "Underwriters must verify that the ADU is fully finished before approving the file. Construction completion certificates and appraisal inspections are mandatory."
         },
         {
-          "heading": "Planear es crítico",
-          "body": "Los clientes deben consultar a un CPA antes de aceptar cualquier acuerdo de reestructuración para evitar gravámenes inesperados."
+          "heading": "Unlocking property value and cash flow",
+          "body": "Consolidating expensive short-term construction debt into long-term primary financing significantly reduces monthly payments for property owners."
         }
       ],
-      "my_take_heading": "Por qué este cambio fiscal retrasará transacciones complicadas",
-      "my_take": "Una venta corta ya no es borrón y cuenta nueva cuando el IRS vuelve a cobrar su parte.",
-      "action_lo": "Revisa los reportes de crédito en busca de cuentas recientemente saldadas y posibles pasivos fiscales no declarados.",
-      "action_realtor": "Aconseja a vendedores en apuros que hablen con un CPA antes de aceptar cualquier oferta de perdón de deuda.",
-      "cta_question": "¿Cómo preparas a tus clientes para el regreso de la deuda cancelada gravable?"
+      "my_take_heading": "Treating ADU debt as rate-and-term refi is smart housing policy",
+      "my_take": "Penalizing homeowners with cash-out pricing for building housing density was counterproductive. This rule fix brings commonsense debt restructuring to multi-generational properties.",
+      "action_lo": "Pull past database clients who completed ADU builds in 2025-2026 using second liens or construction debt.",
+      "action_realtor": "Educate homeowners on building ADUs, knowing long-term takeaways can now be refinanced easily.",
+      "cta_question": "Will this refinance option accelerate ADU construction in high-cost housing markets nationwide?"
     },
     {
-      "slug": "housing-affordability-gap",
-      "title": "Crisis de asequibilidad habitacional en EE. UU.",
+      "slug": "fannie-mae-ai-compliance-deadline",
+      "title": "Fannie Mae Mandates AI Governance and Officer Accountability",
       "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/housing-affordability-gap-income/",
-      "cover_text": "La matemática real detrás de la crisis de asequibilidad",
-      "caption": "Todos hablan de asequibilidad, pero pocos desglosan la matemática que genera la brecha. Los ingresos fijan el presupuesto, el precio menos el enganche determina el préstamo, y la tasa define el pago. Así puedes navegar el spread sin cruzar los dedos.\n\nFuente : https://tinyurl.com/2ddnpopw\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #housingmarket #loanofficer",
+      "source_url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
+      "cover_text": "Fannie Mae is making executives liable for AI",
+      "caption": "Fannie Mae’s upcoming Jan. 18 AI deadline isn’t about software capabilities—it’s about corporate accountability. Lenders can no longer treat artificial intelligence as a hands-off tech upgrade. Fannie Mae is introducing strict governance requirements, including mandatory 36-hour incident reporting, insurance mandates, and annual officer attestations. From an underwriter's view, this changes everything about automated loan processing. When an automated system flags or approves a file, corporate officers must legally certify that the process complies with fair lending and guidelines. If a software glitch occurs, executive leadership is on the hook within 36 hours. Mortgage leaders need to audit their tech stacks immediately and establish clear human oversight before the deadline hits.\n\nSource : https://tinyurl.com/27t3fhb9\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateagent",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#firsttimehomebuyer",
-        "#housingmarket",
-        "#loanofficer"
+        "#loanofficer",
+        "#mortgagebroker",
+        "#realestateagent"
       ],
-      "hook_tag": "Market Math",
-      "hook": "Los ingresos ponen el techo, pero el monto del préstamo decide si el trato sobrevive.",
-      "what_happened_heading": "La mecánica de la brecha de asequibilidad",
-      "what_happened": "La crisis crece por una tríada rígida: ingresos estancados, precios de casas altos y tasas hipotecarias persistentes. Juntos definen cuánto pueden pedir prestado los compradores.",
+      "hook_tag": "AI & Compliance",
+      "hook": "Fannie Mae's upcoming AI rules target corporate authority, not just software algorithms.",
+      "what_happened_heading": "Fannie Mae sets strict corporate rules for AI usage",
+      "what_happened": "Fannie Mae announced a Jan. 18 deadline establishing strict oversight requirements for AI-enabled lender actions. Rules mandate a 36-hour incident notice, specialized insurance, and annual officer attestations.",
       "breakdown": [
         {
-          "heading": "Los ingresos establecen la base",
-          "body": "Por creativo que sea el financiamiento, el ingreso mensual bruto limita estrictamente la carga máxima de deuda."
+          "heading": "Beyond vendor tech and automated algorithms",
+          "body": "Lenders think AI adoption is purely a software upgrade. Fannie Mae is shifting focus from model math to institutional governance and decision-making authority."
         },
         {
-          "heading": "La delta del enganche",
-          "body": "La diferencia entre el precio de compra y el efectivo disponible determina el tamaño base del crédito."
+          "heading": "Personal accountability for mortgage officers",
+          "body": "Executives must sign annual attestations certifying that automated systems operate within compliance. Personal liability is now directly attached to corporate AI deployments."
         },
         {
-          "heading": "Asesorando el pago",
-          "body": "Aunque el cliente cumpla en papel, las tasas actuales elevan el PITI (principal, intereses, impuestos y seguros) más allá del nivel cómodo."
+          "heading": "How this hits underwriting oversight",
+          "body": "Here is what this actually changes when a file hits underwriting. Automated loan decisions can no longer hide behind black-box software without documented human authority and policy tracking."
         },
         {
-          "heading": "Puenteando la brecha",
-          "body": "Cerrar la brecha requiere programas agresivos de ayuda para el enganche y expectativas realistas de precio por parte de los vendedores."
+          "heading": "Tight 36-hour breach reporting window",
+          "body": "If an AI tool produces an unexpected underwriting error or compliance breach, lenders face a mandatory 36-hour incident notification deadline."
         }
       ],
-      "my_take_heading": "Por qué las pre‑aprobaciones estándar fallan hoy",
-      "my_take": "Si tu carta solo mira ratios máximos y no el confort real del estilo de vida, estás preparando al comprador al fracaso.",
-      "action_lo": "Prueba el presupuesto de cada comprador contra costos mayores de servicios e seguros, no solo la cuota hipotecaria base.",
-      "action_realtor": "Educa a los compradores sobre los costos mensuales totales desde el inicio para que no se enamoren de casas imposibles de asegurar.",
-      "cta_question": "¿Qué estrategias creativas de financiamiento están funcionando realmente para tus compradores en este mercado?"
+      "my_take_heading": "Blaming tech vendors for underwriting errors is officially over",
+      "my_take": "Tech vendors sell automation, but Fannie Mae holds corporate officers personally liable for AI mistakes. If you can't explain your AI decisioning in court, don't deploy it.",
+      "action_lo": "Review internal automated tools to verify which decisions are vendor-driven versus human-approved.",
+      "action_realtor": "Audit brokerage AI tools for fair housing and compliance risks before automated marketing goes live.",
+      "cta_question": "Are mortgage executives prepared for personal legal liability over automated underwriting decisions?"
     }
   ]
 }
