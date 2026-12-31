@@ -168,5 +168,175 @@
       "action_realtor": "Partner with originators who understand how trended credit scores affect down payment rules.",
       "cta_question": "How will your team adapt pre-approval strategy for trended credit scoring models?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "arive-data-loss-compliance-warning",
+      "title": "La eliminacion de datos en ARIVE: por que tu sistema en la nube no es tu copia de seguridad",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/arive-document-deletion-puts-data-protection-back-originators",
+      "cover_text": "Tu proveedor tech acaba de borrar tus archivos",
+      "caption": "Un fallo de mantenimiento en el software de ARIVE borro por completo los expedientes de prestamos subidos antes de finales de noviembre. Ahora los brokers y prestamistas independientes luchan por reconstruir sus archivos para cumplir con las normas estatales. La dura verdad es que a los reguladores no les importa de quien fue el fallo del servidor. Si una auditoria encuentra que te falta documentacion, tu empresa asume toda la responsabilidad. Los proveedores venden software, pero los originadores cargan con la culpa legal. Revisa tus respaldos de inmediato antes de que un auditor te sancione.\n\nFuente : https://tinyurl.com/24sof2c6\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#housingmarket"
+      ],
+      "hook_tag": "Alerta de cumplimiento",
+      "hook": "El almacenamiento en la nube no es un registro oficial para cumplir con las normas.",
+      "what_happened_heading": "Un error de sistema borra archivos",
+      "what_happened": "Un fallo en el proveedor ARIVE borro documentos de prestamos subidos antes del 23 de noviembre de 2026. Los bancos independientes y brokers deben reconstruir los registros para superar las auditorias estatales.",
+      "breakdown": [
+        {
+          "heading": "El fallo de un solo punto",
+          "body": "Los brokers que dependen solo de sistemas en la nube enfrentan grandes riesgos. Los reguladores exigen expedientes completos sin importar los errores del proveedor de software."
+        },
+        {
+          "heading": "El impacto en la auditoria",
+          "body": "Esto es lo que cambia cuando un archivo llega a aprobacion: las auditorias piden documentos originales de ingresos y divulgaciones. Faltar a esto trae graves problemas legales."
+        },
+        {
+          "heading": "Reconstruir el historial",
+          "body": "Los originadores ahora piden talonarios de pago, W-2 y estados de cuenta a clientes pasados. Los prestamistas no delegados enfrentan riesgos de revision inmediata."
+        },
+        {
+          "heading": "Dueno de tu propio riesgo",
+          "body": "Tu contrato de software no pasa la responsabilidad legal al proveedor. Culpas tecnicas ante el regulador no van a salvar tu licencia."
+        }
+      ],
+      "my_take_heading": "El software es solo una herramienta",
+      "my_take": "Usar tecnologia externa nunca quita tu culpa legal por guardar documentos. Si no tienes una copia de seguridad propia y fuera de linea de tus prestamos cerrados, no eres dueno de tu negocio.",
+      "action_lo": "Exporta respaldos locales encriptados cada semana de todos tus documentos y prestamos cerrados.",
+      "action_realtor": "Verifica que tus socios prestamistas tengan almacenamiento seguro para que jamas se pierdan los documentos.",
+      "cta_question": "Mantiene tu empresa copias de seguridad fuera de linea para protegerse de auditorias estatales?"
+    },
+    {
+      "slug": "freddie-mac-self-employed-tax-rule",
+      "title": "Cambio de Freddie Mac: reglas de un ano de declaracion de impuestos",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140763/freddie-mac-self-employed-tax-returns-2027",
+      "cover_text": "Freddie Mac cambia reglas para autonomos",
+      "caption": "Freddie Mac cambio la forma en que los prestamistas verifican los ingresos de los autonomos. En vez de mirar solo cuanto lleva abierto el negocio, el asesor vera tu puntaje de credito, la relacion entre prestamo y valor (LTV) y el uso de la propiedad para decidir si pides uno o dos anos de impuestos. Esto es genial para negocios jovenes y rentables. Por anos, buenos trabajadores independientes tenian que esperar dos anos completos. Ahora, un credito solido acelera la aprobacion con menos documentos.\n\nFuente : https://tinyurl.com/2485d7ou\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagebroker",
+        "#loanofficer",
+        "#homebuying"
+      ],
+      "hook_tag": "Cambio en aprobacion",
+      "hook": "La edad del negocio ya no define los requisitos de impuestos para autonomos.",
+      "what_happened_heading": "Nuevas reglas para duenos de negocios",
+      "what_happened": "Freddie Mac actualizo las guias para saber si los autonomos necesitan uno o dos anos de impuestos. El requisito ahora depende del puntaje de credito, el LTV y el uso de la casa.",
+      "breakdown": [
+        {
+          "heading": "Adios a la regla de dos anos",
+          "body": "Antes se exigian dos anos de impuestos completos a los negocios nuevos. La antiguedad ya no es el unico requisito para aprobar tus ingresos."
+        },
+        {
+          "heading": "Revision basada en riesgo",
+          "body": "Esto es lo que cambia al revisar el prestamo: el asesor analiza tu credito y el LTV (cuanto pides prestado frente al valor de la casa) en lugar de la edad de tu empresa."
+        },
+        {
+          "heading": "Mejores ingresos gravables",
+          "body": "Los autonomos deducen muchos gastos al inicio. Usar un ano de impuestos ayuda a negocios en crecimiento a calificar con sus ganancias netas mas altas."
+        },
+        {
+          "heading": "Aprobaciones mas rapidas",
+          "body": "Menos documentos de impuestos significan respuestas rapidas del sistema. Un buen credito y un pago inicial fuerte logran aprobaciones agiles."
+        }
+      ],
+      "my_take_heading": "El credito pesa mas que la antiguedad",
+      "my_take": "Evaluar ingresos de autonomos por su credito y apalancamiento moderniza el proceso. Los buenos clientes no deben ser castigados solo porque su empresa es joven.",
+      "action_lo": "Revisa los archivos de autonomos con buen credito para ver si califican con un solo ano de impuestos.",
+      "action_realtor": "Busca compradores autonomos que antes fueron rechazados por tener negocios con pocos anos.",
+      "cta_question": "Te ayudara esta regla a cerrar mas ventas con clientes autonomos en tu mercado?"
+    },
+    {
+      "slug": "condo-loans-15-percent-hoa-reserves",
+      "title": "Nueva regla de reservas de HOA al 15 por ciento: prestamos de condos en riesgo",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140757/condo-loans-15-percent-hoa-reserves-jan-4-2027",
+      "cover_text": "Exigen 15 por ciento de reservas en condominios",
+      "caption": "Desde las solicitudes del 4 de enero, Fannie Mae y Freddie Mac piden que los condominios destinen el 15 por ciento de su presupuesto a reservas de la asociacion (HOA), antes era el 10 por ciento. Este cambio tomara por sorpresa a muchos. Muchos edificios ajustaban sus cuentas al limite anterior del 10 por ciento. Cuando un expediente llega a revision, no alcanzar ese 15 por ciento significa rechazo inmediato para prestamos convencionales. Revisa los presupuestos de la HOA pronto para evitar que el cierre se caiga.\n\nFuente : https://tinyurl.com/252jqmzv\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #mortgagerates #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#mortgagerates",
+        "#housingmarket"
+      ],
+      "hook_tag": "Alerta de condominios",
+      "hook": "Las reservas normales del 10 por ciento en la HOA causaran rechazos de prestamos.",
+      "what_happened_heading": "Nuevas metas de reservas presupuestarias",
+      "what_happened": "Fannie Mae y Freddie Mac suben las reservas de HOA del 10 al 15 por ciento del presupuesto total. Esta regla aplica para solicitudes desde el 4 de enero.",
+      "breakdown": [
+        {
+          "heading": "La crisis del presupuesto",
+          "body": "Casi todas las asociaciones guardan un 10 por ciento como reserva. Subir la regla al 15 por ciento deja a miles de condominios sin poder calificar en varios mercados."
+        },
+        {
+          "heading": "Aprobacion de proyectos",
+          "body": "Esto es lo que cambia al revisar el archivo: los asesores deben rechazar prestamos para condos si el dinero ahorrado por la HOA para reservas esta por debajo del 15 por ciento."
+        },
+        {
+          "heading": "Riesgo de cuotas especiales",
+          "body": "Las asociaciones que no puedan subir sus reservas deberan cobrar cuotas especiales a losduenos. Esto sube los gastos mensuales y afecta la deuda del comprador."
+        },
+        {
+          "heading": "Retrasos en la compra",
+          "body": "Tardar en responder cuestionarios de la HOA hara que los cierres se atrase. Los prestamos convencionales para condos pediran revisar mejor el proyecto antes de firmar."
+        }
+      ],
+      "my_take_heading": "La aprobacion importa mas que la tasa",
+      "my_take": "Un comprador puede tener un credito perfecto, pero si el condominio falla en sus reservas, el negocio se cae. Que un proyecto califique es hoy un riesgo mayor que la tasa de interes.",
+      "action_lo": "Revisa de inmediato los proyectos de condos activos para cumplir con el 15 por ciento de reservas de la HOA.",
+      "action_realtor": "Pide los presupuestos de la HOA antes de poner a la venta o hacer ofertas en condominios.",
+      "cta_question": "Estan listos los presupuestos de las asociaciones locales para esta regla del 15 por ciento?"
+    },
+    {
+      "slug": "fha-fico-10t-vantagescore-4-rules",
+      "title": "Mejora de puntaje FHA: reglas de FICO 10T y VantageScore 4.0",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140754/fha-fico-10t-vantagescore-4-jan-1-2027",
+      "cover_text": "FHA adopta modelos de credito con historial",
+      "caption": "FHA autorizo los modelos de puntaje FICO 10T y VantageScore 4.0 para numeros de caso desde el 1 de enero. Esto cambia como se evalua el riesgo de credito. FICO 10T usa datos historicos de 24 meses y revisa tendencias de saldo en vez de una sola foto. Si el prestamista usa varios modelos, FHA indica que el puntaje mas bajo define el pago inicial minimo. Debes avisar a los compradores que pagar deudas a lo largo del tiempo vale mas que arreglar el credito a ultima hora.\n\nFuente : https://tinyurl.com/25gagtwf\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #mortgagebroker #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#firsttimehomebuyer",
+        "#mortgagebroker",
+        "#homebuying"
+      ],
+      "hook_tag": "Cambio en politica de credito",
+      "hook": "La evaluacion de credito de FHA ahora incluye datos del comportamiento de pago.",
+      "what_happened_heading": "Nuevos modelos de credito aprobados",
+      "what_happened": "Los prestamistas de FHA pueden usar FICO 10T y VantageScore 4.0 para casos desde el 1 de enero. Si hay varios puntajes, el mas bajo fija el pago inicial requerido.",
+      "breakdown": [
+        {
+          "heading": "Uso de datos historicos",
+          "body": "Los creditos de antes solo venian de una foto del momento. FICO 10T revisa pagos por 24 meses y premia a quienes bajan sus saldos de tarjetas de forma constante."
+        },
+        {
+          "heading": "Reglas para el pago inicial",
+          "body": "Esto es lo que cambia al revisar el archivo: los asesores miran el puntaje mas bajo entre los modelos para fijar el pago inicial minimo y los ajustes de precio."
+        },
+        {
+          "heading": "Impacto en deudas rotativas",
+          "body": "Quienes carguen con saldos altos mes a mes tendran puntajes mas bajos. Por otro lado, los compradores que pagan sus deudas ven subir su credito mucho mas rapido."
+        },
+        {
+          "heading": "Complejidad en modelos",
+          "body": "Usar varios modelos pide revisar bien las diferencias entre sistemas. Esto podria cambiar el requisito de pago inicial de 3.5 por ciento a 10 por ciento."
+        }
+      ],
+      "my_take_heading": "Los habitos de pago son lo que cuenta",
+      "my_take": "El historial elimina el truco de pagar tarjetas justo antes de pedir un prestamo. Bajar saldos durante dos anos importa mucho mas que arreglos de ultima hora.",
+      "action_lo": "Educa a tus compradores sobre tendencias de pago de 24 meses en lugar de trucos rapidos de credito.",
+      "action_realtor": "Haz equipo con originadores que sepan como el credito con historial afecta las reglas de pago inicial.",
+      "cta_question": "Como adaptara tu equipo la estrategia de preaprobacion para estos nuevos modelos de credito?"
+    }
   ]
 }
