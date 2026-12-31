@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "freddie-mac-retirement-income-boost",
-      "title": "Freddie Mac Boosts Qualifying Income from Retirement Savings",
+      "slug": "arive-data-loss-compliance-warning",
+      "title": "The ARIVE Data Deletion: Why Your Cloud LOS Isn't Your Backup Plan",
+      "source": "National Mortgage Professional",
+      "source_url": "https://nationalmortgageprofessional.com/news/arive-document-deletion-puts-data-protection-back-originators",
+      "cover_text": "Your Tech Vendor Just Wiped Your Files",
+      "caption": "A software maintenance glitch at tech vendor ARIVE permanently erased loan files uploaded prior to late November. Now brokers and independent lenders are scrambling to rebuild records to meet strict state compliance mandates. Here is the harsh truth: regulators do not care whose server failed. If a file hits post-closing audit and you lack required documentation, your company carries the rep-and-warrant (lender repurchase obligation) burden. Software vendors sell workflow software, but mortgage originators retain 100% of the compliance liability. Check your backup protocols immediately before an auditor forces the issue.\n\nSource : https://tinyurl.com/24sof2c6\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#loanofficer",
+        "#mortgagebroker",
+        "#housingmarket"
+      ],
+      "hook_tag": "Compliance Warning",
+      "hook": "Cloud storage software is not an official compliance record repository.",
+      "what_happened_heading": "System Error Clears File Vaults",
+      "what_happened": "A cleanup error at tech provider ARIVE permanently deleted loan documents uploaded before November 23, 2026. Independent mortgage bankers and brokers must now rebuild loan records to satisfy state regulatory audits.",
+      "breakdown": [
+        {
+          "heading": "The Single Point Failure",
+          "body": "Brokers relying entirely on cloud systems for record retention now face massive compliance risks. State regulators demand full paper trails regardless of software vendor mistakes."
+        },
+        {
+          "heading": "The Underwriting Audit Impact",
+          "body": "Here's what this actually changes when a file hits underwriting: Post-close audits require original income docs and disclosures. Missing records create severe rep-and-warrant liability for the lender."
+        },
+        {
+          "heading": "Rebuilding Pipeline Audit Trails",
+          "body": "Originators are now scrambling to manually request past paystubs, W-2s, and bank statements from past clients. Non-delegated correspondent lenders face immediate regulatory examination risks."
+        },
+        {
+          "heading": "Third Party Risk Ownership",
+          "body": "Your software license agreement does not transfer compliance liability to the vendor. When state regulators audit your brokerage, blaming technical maintenance errors will not save your license."
+        }
+      ],
+      "my_take_heading": "Software Is a Tool Not a Custodian",
+      "my_take": "Outsourcing your technology infrastructure never outsources your legal responsibility for document retention. If you do not own an independent cold storage backup of your closed files, you do not own your mortgage business.",
+      "action_lo": "Export weekly local encrypted backups of all closed loan documents and disclosures.",
+      "action_realtor": "Verify your lender partners maintain redundant record storage so closing docs are never lost.",
+      "cta_question": "Does your originations shop maintain independent offline file backups for state audit protection?"
+    },
+    {
+      "slug": "freddie-mac-self-employed-tax-rule",
+      "title": "Freddie Mac Shift: One Year Tax Return Rules Change",
       "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140586/freddie-mac-retirement-savings-as-income-2027",
-      "cover_text": "Freddie Mac just gave retirees a massive raise",
-      "caption": "Freddie Mac just changed the math on how retirement assets count toward mortgage qualification. Lenders can now convert eligible retirement savings into significantly higher monthly income. For example, $720,000 in assets now yields $4,000 in monthly qualifying income, up from $3,000. This is a game changer for high-net-worth buyers who are asset-rich but income-light on paper. Instead of forcing borrowers to liquidate retirement accounts or trigger tax penalties to fix high DTI (how much of your income goes to debt), underwriters can use this updated formula to clear files faster. It preserves wealth while opening up financing for downsizers and retirees who previously struggled with traditional documentation rules. If you have buyers sitting on the sidelines because of paper income limits, now is the time to re-run their numbers.\n\nSource : https://tinyurl.com/27uryul7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #loanofficer",
+      "source_url": "https://themortgagereports.com/140763/freddie-mac-self-employed-tax-returns-2027",
+      "cover_text": "Freddie Mac Rewrites Self Employed Income Rules",
+      "caption": "Freddie Mac just altered how lenders verify income for self-employed borrowers. Instead of relying automatically on how long a business has operated, underwriters will now look at credit score, loan-to-value ratio (LTV, how much you borrow versus property value), and occupancy type to decide if one or two years of tax returns are needed. This is a massive win for young, highly profitable businesses. For years, solid self-employed borrowers were forced to wait out a strict two-year calendar window. Now, strong credit profiles can fast-track approvals with streamlined tax documentation.\n\nSource : https://tinyurl.com/2485d7ou\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#mortgagebroker",
-        "#homebuying",
-        "#loanofficer"
+        "#loanofficer",
+        "#homebuying"
       ],
-      "hook_tag": "Underwriting Update",
-      "hook": "Asset-rich buyers can now qualify for bigger mortgages without selling stock.",
-      "what_happened_heading": "Freddie Mac raises asset depletion qualifying rates",
-      "what_happened": "Freddie Mac updated how lenders convert retirement savings into monthly qualifying income. Under the new rule, $720,000 in eligible assets yields $4,000 monthly income instead of $3,000.",
+      "hook_tag": "Underwriting Shift",
+      "hook": "Business age no longer determines self-employed tax return documentation requirements.",
+      "what_happened_heading": "New Guidelines for Business Owners",
+      "what_happened": "Freddie Mac updated guidelines for determining whether self-employed borrowers need one or two years of tax returns. The requirement now hinges on credit score, loan-to-value ratio, and property usage.",
       "breakdown": [
         {
-          "heading": "A 33% increase in qualifying income",
-          "body": "Freddie Mac is increasing the conversion rate on eligible retirement accounts. Lenders can now turn retirement nest eggs into significantly more monthly qualifying income for borrowers."
+          "heading": "Ending the Two Year Rule",
+          "body": "Underwriters traditionally required two full years of tax returns for self-employed borrowers operating under two years. Business longevity is no longer the sole gatekeeper for income approval."
         },
         {
-          "heading": "How this hits underwriting files",
-          "body": "Here is what this actually changes when a file hits underwriting. An asset depletion calculation that previously yielded $3,000 now gives $4,000 without requiring asset liquidation."
+          "heading": "Risk Based Income Screening",
+          "body": "Here's what this actually changes when a file hits underwriting: Underwriters evaluate credit score and LTV (loan-to-value, how much you borrow versus home value) instead of business age."
         },
         {
-          "heading": "Lower DTI without touching principal",
-          "body": "Borrowers no longer need to liquidate stocks or pay premature withdrawal penalties to lower their DTI (how much of your income goes to debt). The math works in their favor."
+          "heading": "Qualifying Higher Taxable Income",
+          "body": "Self-employed clients often write off heavy expenses in year one. Being able to use one year of tax returns lets growing businesses qualify on recent higher net income."
         },
         {
-          "heading": "Target market for wealth preservation",
-          "body": "High-net-worth retirees and asset-wealthy buyers often struggle with W-2 income verification. This policy shift directly unlocks purchasing power for non-traditional income profiles."
+          "heading": "Faster Underwriting Clearances",
+          "body": "Fewer tax documents mean faster automated underwriting system findings and shorter turn times. Solid credit and strong down payments unlock streamlined documentation faster than ever."
         }
       ],
-      "my_take_heading": "Asset math finally reflects real-world retiree wealth",
-      "my_take": "Stop telling retired buyers they need W-2 income to buy a home. Liquidation was always a terrible qualification strategy when paper assets already provide safety.",
-      "action_lo": "Audit your pipeline for high-asset borrowers who failed DTI ratios under the old asset depletion math.",
-      "action_realtor": "Target high-net-worth downsizers who balked at liquidating investments just to satisfy strict lender income rules.",
-      "cta_question": "Will this rule change push more wealthy retirees to choose conventional loans over cash buys?"
+      "my_take_heading": "Credit Profile Trumps Business Longevity",
+      "my_take": "Evaluating self-employed income based on borrower credit and leverage rather than arbitrary business age modernizes underwriting. Strong borrowers should not be penalized simply because their company is young.",
+      "action_lo": "Review self-employed pipeline files with strong credit for single-year tax return eligibility.",
+      "action_realtor": "Target self-employed buyers who were previously turned down due to short business histories.",
+      "cta_question": "Will this rule update help you convert more self-employed buyers in your market?"
     },
     {
-      "slug": "homeone-non-occupant-coborrower-expansion",
-      "title": "Freddie Mac Expands HomeOne Non-Occupant Co-Borrowers",
+      "slug": "condo-loans-15-percent-hoa-reserves",
+      "title": "New 15% HOA Reserve Rule: Condo Approvals at Risk",
       "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140583/freddie-mac-homeone-non-occupant-co-borrower",
-      "cover_text": "Non-occupant co-borrowers are back on HomeOne",
-      "caption": "Parents can officially co-sign low down payment HomeOne loans, but there is a major structural catch. Freddie Mac now permits non-occupant co-borrowers on HomeOne files, giving first-time buyers access to family income to satisfy DTI (how much of your income goes to debt) requirements. However, underwriting guidelines specify that this only works alongside an eligible, qualifying second loan. As an underwriter, I see this as a dual-edged sword. It opens doors for buyers with solid family backing, but structuring layered debt requires precision. Loan officers must verify both liens upfront to prevent file rejections right before closing. For realtors, this creates fresh opportunities to target younger buyers who were previously priced out on single incomes.\n\nSource : https://tinyurl.com/28ud7jc2\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #loanofficer #mortgagebroker",
+      "source_url": "https://themortgagereports.com/140757/condo-loans-15-percent-hoa-reserves-jan-4-2027",
+      "cover_text": "New 15 Percent HOA Reserve Mandate Hits Condos",
+      "caption": "Starting with loan applications dated January 4, Fannie Mae and Freddie Mac require condo developments to allocate 15% of their budget to HOA (homeowners association) reserves, up from 10%. This policy change will catch many originators and realtors off guard. Many condo developments set their annual budgets precisely at the old 10% threshold. When a file hits project review underwriting, missing that 15% mark means immediate denial for conventional financing. Check HOA budgets early in the process to prevent dead deals at closing.\n\nSource : https://tinyurl.com/252jqmzv\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #mortgagerates #housingmarket",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#mortgagerates",
+        "#housingmarket"
+      ],
+      "hook_tag": "Condo Market Alert",
+      "hook": "Standard 10% HOA budget reserves will trigger immediate condo loan denials.",
+      "what_happened_heading": "Higher Budget Reserve Thresholds Mandated",
+      "what_happened": "Fannie Mae and Freddie Mac are increasing HOA reserve requirements from 10% to 15% of the total budget. This rule applies to new loan applications dated January 4 or later.",
+      "breakdown": [
+        {
+          "heading": "The Budget Gap Crisis",
+          "body": "Most condo associations balance budgets targeting a standard 10% replacement reserve line item. Shifting the requirement to 15% instantly renders thousands of condominium developments non-warrantable across major markets."
+        },
+        {
+          "heading": "Underwriting Project Approvals",
+          "body": "Here's what this actually changes when a file hits underwriting: Project review underwriters must decline full review condo loans if HOA budget allocations for reserves drop below 15%."
+        },
+        {
+          "heading": "Special Assessment Risks",
+          "body": "HOAs unable to instantly boost reserve contributions must pass special assessments on current owners. This raises monthly housing expenses and directly impacts borrower debt ratios."
+        },
+        {
+          "heading": "Purchase Deal Delays",
+          "body": "Delayed HOA questionnaire responses and budget revisions will cause unexpected closing stalls. Conventional financing for condos will require deeper project review before buyers sign contracts."
+        }
+      ],
+      "my_take_heading": "Warrantability Is the New Interest Rate",
+      "my_take": "A buyer can have perfect credit and income, but if the condo project fails reserve checks, the deal dies. Project warrantability is officially a bigger threat to condo sales than interest rate volatility.",
+      "action_lo": "Audit active condo project approvals immediately for 15% HOA reserve compliance.",
+      "action_realtor": "Request HOA operating budgets before listing or writing offers on condominium units.",
+      "cta_question": "Are your local condo association budgets prepared for this 15% reserve standard?"
+    },
+    {
+      "slug": "fha-fico-10t-vantagescore-4-rules",
+      "title": "FHA Score Upgrade: FICO 10T and VantageScore 4.0",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140754/fha-fico-10t-vantagescore-4-jan-1-2027",
+      "cover_text": "FHA Adopts Trended Credit Score Models Now",
+      "caption": "FHA has officially authorized FICO 10T and VantageScore 4.0 scoring models for case numbers assigned on or after January 1. This is not just a technology upgrade; it changes how credit risk is underwritten. FICO 10T uses trended data (24 months of payment history), examining balance trends rather than a single snapshot. If a lender submits multiple scoring models, FHA rules dictate that the lowest score determines the minimum down payment. Originators need to counsel buyers early that paying down balances over time outweighs last-minute credit fixes.\n\nSource : https://tinyurl.com/25gagtwf\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #mortgagebroker #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#firsttimehomebuyer",
-        "#loanofficer",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Loan Program Guidelines",
-      "hook": "Parents can now help kids buy homes with low down payments.",
-      "what_happened_heading": "Freddie Mac updates HomeOne co-borrower guidelines",
-      "what_happened": "Freddie Mac now allows non-occupant co-borrowers on certain low down payment HomeOne loans. However, this option only applies when combined with an eligible qualifying second loan.",
-      "breakdown": [
-        {
-          "heading": "Opening doors for first-time buyers",
-          "body": "HomeOne designed low down payments for first-time buyers, but strict income limits often blocked single applicants. Allowing family cosigners expands eligibility significantly."
-        },
-        {
-          "heading": "The underwriting catch you must watch",
-          "body": "Here is what this actually changes when a file hits underwriting. You cannot simply add a parent; the guidelines specifically require pairing it with a qualifying second loan."
-        },
-        {
-          "heading": "Structuring the layered financing correctly",
-          "body": "Underwriters will evaluate both the primary mortgage and the second lien together. Total debt ratios must accommodate repayment terms for both instruments cleanly."
-        },
-        {
-          "heading": "Protecting lender exposure while expanding access",
-          "body": "By requiring a qualifying second loan, Freddie Mac mitigates risk while helping buyers who lack sufficient solo income reach homeownership."
-        }
-      ],
-      "my_take_heading": "Parent cosigners work best when secondary financing is structured right",
-      "my_take": "Non-occupant co-borrowers solve income gaps, but adding a second loan adds underwriting layers. Don't promise easy approvals without checking second lien terms.",
-      "action_lo": "Partner with state or local housing programs offering approved second loans to pair with HomeOne.",
-      "action_realtor": "Re-engage first-time buyers who lacked qualifying income but have willing parents to co-sign.",
-      "cta_question": "Is the secondary loan requirement too restrictive for average first-time homebuyer scenarios?"
-    },
-    {
-      "slug": "fannie-mae-adu-refinance-update",
-      "title": "Fannie Mae Allows Refinance to Pay Off ADU Loans",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140580/fannie-mae-refinance-pay-off-adu-construction-loan",
-      "cover_text": "Fannie Mae fixes the ADU financing trap",
-      "caption": "Fannie Mae just removed a massive barrier for homeowners building accessory dwelling units. Under new guidelines, property owners can use a limited cash-out refinance to pay off closed-end second loans used for completed ADUs (accessory dwelling units). Previously, rolling secondary construction debt into a primary mortgage triggered cash-out pricing, adding steep LLPA (loan-level price adjustments). When this hits an underwriter's desk, it now routes as a standard rate-and-term refi, saving borrowers thousands in fees. The key condition? The ADU must be completely finished and verified by appraisal. This rule change gives loan officers a powerful reason to call past clients who financed secondary suites with high-interest second mortgages.\n\nSource : https://tinyurl.com/23h22myc\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateinvesting",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Refinance Strategy",
-      "hook": "Homeowners can now consolidate high-rate ADU loans into rate-and-term refinances.",
-      "what_happened_heading": "Fannie Mae allows ADU loan payoff via refinance",
-      "what_happened": "Fannie Mae now permits limited cash-out refinances to pay off closed-end second loans used for finished ADUs. Homeowners can exit short-term construction debt without paying cash-out pricing hits.",
-      "breakdown": [
-        {
-          "heading": "Ending the high-rate second lien trap",
-          "body": "Property owners previously took short-term or high-interest second liens to build ADUs (accessory dwelling units). Rolling them into main mortgages was historically treated as cash-out."
-        },
-        {
-          "heading": "The underwriter perspective on ADU payoffs",
-          "body": "Here is what this actually changes when a file hits underwriting. Paying off an ADU second lien qualifies as a limited cash-out refinance, avoiding expensive cash-out LLPA (loan-level price adjustments)."
-        },
-        {
-          "heading": "Completed unit requirement is strict",
-          "body": "Underwriters must verify that the ADU is fully finished before approving the file. Construction completion certificates and appraisal inspections are mandatory."
-        },
-        {
-          "heading": "Unlocking property value and cash flow",
-          "body": "Consolidating expensive short-term construction debt into long-term primary financing significantly reduces monthly payments for property owners."
-        }
-      ],
-      "my_take_heading": "Treating ADU debt as rate-and-term refi is smart housing policy",
-      "my_take": "Penalizing homeowners with cash-out pricing for building housing density was counterproductive. This rule fix brings commonsense debt restructuring to multi-generational properties.",
-      "action_lo": "Pull past database clients who completed ADU builds in 2025-2026 using second liens or construction debt.",
-      "action_realtor": "Educate homeowners on building ADUs, knowing long-term takeaways can now be refinanced easily.",
-      "cta_question": "Will this refinance option accelerate ADU construction in high-cost housing markets nationwide?"
-    },
-    {
-      "slug": "fannie-mae-ai-compliance-deadline",
-      "title": "Fannie Mae Mandates AI Governance and Officer Accountability",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
-      "cover_text": "Fannie Mae is making executives liable for AI",
-      "caption": "Fannie Mae’s upcoming Jan. 18 AI deadline isn’t about software capabilities—it’s about corporate accountability. Lenders can no longer treat artificial intelligence as a hands-off tech upgrade. Fannie Mae is introducing strict governance requirements, including mandatory 36-hour incident reporting, insurance mandates, and annual officer attestations. From an underwriter's view, this changes everything about automated loan processing. When an automated system flags or approves a file, corporate officers must legally certify that the process complies with fair lending and guidelines. If a software glitch occurs, executive leadership is on the hook within 36 hours. Mortgage leaders need to audit their tech stacks immediately and establish clear human oversight before the deadline hits.\n\nSource : https://tinyurl.com/27t3fhb9\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
         "#mortgagebroker",
-        "#realestateagent"
+        "#homebuying"
       ],
-      "hook_tag": "AI & Compliance",
-      "hook": "Fannie Mae's upcoming AI rules target corporate authority, not just software algorithms.",
-      "what_happened_heading": "Fannie Mae sets strict corporate rules for AI usage",
-      "what_happened": "Fannie Mae announced a Jan. 18 deadline establishing strict oversight requirements for AI-enabled lender actions. Rules mandate a 36-hour incident notice, specialized insurance, and annual officer attestations.",
+      "hook_tag": "Credit Policy Change",
+      "hook": "FHA credit evaluation now incorporates trended payment behavior data.",
+      "what_happened_heading": "New Credit Models Approved",
+      "what_happened": "FHA lenders can utilize FICO 10T and VantageScore 4.0 models for case numbers assigned starting January 1. If multiple scores are submitted, the lowest score determines the minimum required down payment.",
       "breakdown": [
         {
-          "heading": "Beyond vendor tech and automated algorithms",
-          "body": "Lenders think AI adoption is purely a software upgrade. Fannie Mae is shifting focus from model math to institutional governance and decision-making authority."
+          "heading": "Trended Data Integration",
+          "body": "Legacy credit scores snapshot total debt balances at one moment in time. FICO 10T tracks payment trends over 24 months, rewarding buyers who steadily reduce credit card balances."
         },
         {
-          "heading": "Personal accountability for mortgage officers",
-          "body": "Executives must sign annual attestations certifying that automated systems operate within compliance. Personal liability is now directly attached to corporate AI deployments."
+          "heading": "Underwriting Down Payment Rules",
+          "body": "Here's what this actually changes when a file hits underwriting: Underwriters evaluate the lowest score submitted across models to establish minimum down payment eligibility and pricing adjustments."
         },
         {
-          "heading": "How this hits underwriting oversight",
-          "body": "Here is what this actually changes when a file hits underwriting. Automated loan decisions can no longer hide behind black-box software without documented human authority and policy tracking."
+          "heading": "Impact on Revolving Balances",
+          "body": "Borrowers who carry high credit balances month to month will see lower trended scores. Conversely, buyers actively paying down balances get credit score boosts faster."
         },
         {
-          "heading": "Tight 36-hour breach reporting window",
-          "body": "If an AI tool produces an unexpected underwriting error or compliance breach, lenders face a mandatory 36-hour incident notification deadline."
+          "heading": "Dual Scoring Complexity",
+          "body": "Lenders using multiple credit scoring models must carefully check variances between legacy and trended systems. Score discrepancies could shift a loan from 3.5% down to 10% down requirements."
         }
       ],
-      "my_take_heading": "Blaming tech vendors for underwriting errors is officially over",
-      "my_take": "Tech vendors sell automation, but Fannie Mae holds corporate officers personally liable for AI mistakes. If you can't explain your AI decisioning in court, don't deploy it.",
-      "action_lo": "Review internal automated tools to verify which decisions are vendor-driven versus human-approved.",
-      "action_realtor": "Audit brokerage AI tools for fair housing and compliance risks before automated marketing goes live.",
-      "cta_question": "Are mortgage executives prepared for personal legal liability over automated underwriting decisions?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "freddie-mac-retirement-income-boost",
-      "title": "Freddie Mac aumenta el ingreso calificable derivado del ahorro para el retiro",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140586/freddie-mac-retirement-savings-as-income-2027",
-      "cover_text": "Freddie Mac aumentó los ingresos para jubilados",
-      "caption": "Freddie Mac acaba de cambiar la fórmula para calificar hipotecas usando tus ahorros para el retiro. Ahora los prestamistas pueden convertir tus fondos de jubilación elegibles en un ingreso mensual mucho más alto. Por ejemplo, $720,000 en activos ahora generan $4,000 mensuales de ingreso calificable, en lugar de los $3,000 anteriores. Este cambio beneficia enormemente a los compradores que tienen un gran patrimonio pero pocos ingresos en papel. En lugar de obligarte a liquidar cuentas o pagar penalizaciones de impuestos para reducir tu relación deuda-ingreso (DTI), el asesor puede usar esta nueva fórmula para aprobar expedientes más rápido. Esto protege tus ahorros mientras abre financiamiento para quienes se mudan a casas más pequeñas o están retirados. Si tienes clientes frenados por sus ingresos documentados, es momento de rehacer sus números hoy mismo.\n\nFuente : https://tinyurl.com/27uryul7\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #homebuying #loanofficer",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#homebuying",
-        "#loanofficer"
-      ],
-      "hook_tag": "Actualización de evaluación",
-      "hook": "Compradores con activos ya califican a mejores hipotecas sin vender acciones.",
-      "what_happened_heading": "Freddie Mac eleva el cálculo de ingresos por activos",
-      "what_happened": "Freddie Mac actualizó la forma en que los prestamistas convierten los ahorros para el retiro en ingresos mensuales. Con la nueva regla, $720,000 en activos elegibles generan $4,000 en ingresos mensuales en vez de $3,000.",
-      "breakdown": [
-        {
-          "heading": "Un aumento del 33% en el ingreso calificable",
-          "body": "Freddie Mac aumentó la tasa de conversión para cuentas de retiro elegibles. Ahora los prestamistas transforman tus ahorros en un ingreso mensual significativamente mayor para calificar."
-        },
-        {
-          "heading": "Así impacta la revisión del préstamo",
-          "body": "Esto es lo que cambia cuando el asesor revisa tu expediente. Un cálculo de uso de activos que antes daba $3,000 ahora genera $4,000 sin pedirte venderlos."
-        },
-        {
-          "heading": "Baja tu DTI sin tocar tu capital",
-          "body": "Ya no necesitas vender acciones ni pagar penalizaciones para bajar tu relación deuda-ingreso (DTI). Las nuevas matemáticas juegan completamente a tu favor."
-        },
-        {
-          "heading": "Ideal para proteger tu patrimonio",
-          "body": "A los jubilados con activos altos suele costarles demostrar ingresos W-2 tradicionales. Este cambio les abre poder de compra sin alterar la estructura de sus inversiones."
-        }
-      ],
-      "my_take_heading": "El cálculo de activos por fin refleja la riqueza real",
-      "my_take": "Deja de decirles a los compradores retirados que necesitan ingresos W-2 para comprar casa. Obligarlos a vender activos para calificar nunca tuvo sentido cuando su patrimonio ya demuestra respaldo financiero sólido.",
-      "action_lo": "Revisa tu lista de clientes con altos activos que no calificaron por DTI con la regla anterior.",
-      "action_realtor": "Busca a compradores retirados que no querían liquidar inversiones solo para cumplir reglas de ingresos.",
-      "cta_question": "¿Crees que este cambio lleve a más jubilados a usar préstamos convencionales en vez de pagar en efectivo?"
-    },
-    {
-      "slug": "homeone-non-occupant-coborrower-expansion",
-      "title": "Freddie Mac expande los codeudores no ocupantes en HomeOne",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140583/freddie-mac-homeone-non-occupant-co-borrower",
-      "cover_text": "Regresan los codeudores familiares al programa HomeOne",
-      "caption": "Los padres ya pueden ser codeudores oficialmente en préstamos HomeOne de bajo enganche, pero hay una condición clave. Freddie Mac ahora permite incluir familiares que no vivirán en la propiedad para ayudar a primeros compradores a cumplir con la relación deuda-ingreso (DTI). Sin embargo, las guías establecen que esto solo funciona si se combina con un segundo préstamo calificado. Visto desde la perspectiva del asesor, es una excelente oportunidad pero requiere precisión. El oficial de préstamos debe estructurar ambas deudas desde el inicio para evitar rechazos antes del cierre. Para los agentes inmobiliarios, esto abre las puertas a compradores jóvenes que no calificaban solo con sus ingresos.\n\nFuente : https://tinyurl.com/28ud7jc2\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #loanofficer #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#firsttimehomebuyer",
-        "#loanofficer",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Guías del programa de préstamos",
-      "hook": "Los padres ya pueden ayudar a sus hijos con enganches bajos.",
-      "what_happened_heading": "Freddie Mac actualiza las guías de codeudores en HomeOne",
-      "what_happened": "Freddie Mac ahora permite codeudores no ocupantes en ciertos préstamos HomeOne de bajo enganche. Sin embargo, esta opción solo aplica cuando se combina con un segundo préstamo calificado y elegible.",
-      "breakdown": [
-        {
-          "heading": "Más oportunidades para primeros compradores",
-          "body": "HomeOne ofrece enganches bajos para compradores por primera vez, pero los límites de ingresos frenaban a muchos. Permitir cofirmantes familiares amplía muchísimo la elegibilidad."
-        },
-        {
-          "heading": "El detalle clave al revisar el préstamo",
-          "body": "Esto es lo que cambia cuando el asesor evalúa tu caso. No basta con agregar a un familiar; las reglas exigen combinarlo con un segundo préstamo elegible."
-        },
-        {
-          "heading": "Estructurar bien el financiamiento combinado",
-          "body": "El asesor evaluará la hipoteca principal y la segunda deuda al mismo tiempo. La relación deuda-ingreso debe cubrir holgadamente los pagos de ambos préstamos."
-        },
-        {
-          "heading": "Protección al prestamista y mayor acceso",
-          "body": "Al exigir un segundo préstamo calificado, Freddie Mac reduce el riesgo mientras ayuda a compradores con ingresos individuales insuficientes a lograr tener casa propia."
-        }
-      ],
-      "my_take_heading": "Los codeudores funcionan si el segundo préstamo está bien estructurado",
-      "my_take": "Los codeudores familiares resuelven la falta de ingresos, pero agregar una segunda deuda suma complejidad a la evaluación. No prometas aprobaciones fáciles sin verificar primero las condiciones del segundo préstamo.",
-      "action_lo": "Conecta con programas locales de vivienda que ofrezcan segundos préstamos compatibles con HomeOne.",
-      "action_realtor": "Retoma contacto con compradores por primera vez cuyos padres estén dispuestos a ser codeudores.",
-      "cta_question": "¿Crees que el requisito del segundo préstamo sea muy estricto para compradores por primera vez?"
-    },
-    {
-      "slug": "fannie-mae-adu-refinance-update",
-      "title": "Fannie Mae permite refinanciar para pagar préstamos de ADU",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140580/fannie-mae-refinance-pay-off-adu-construction-loan",
-      "cover_text": "Fannie Mae elimina la traba para refinanciar ADUs",
-      "caption": "Fannie Mae acaba de eliminar un gran obstáculo para los propietarios que construyen unidades de vivienda accesorias (ADU). Con las nuevas reglas, puedes usar un refinanciamiento de retiro limitado de efectivo para pagar préstamos secundarios usados en la construcción de una ADU terminada. Antes, consolidar esa deuda en tu hipoteca principal se trataba como extracción de efectivo, lo que aplicaba costosos ajustes de precio por nivel de préstamo (LLPA). Ahora, cuando el asesor recibe la solicitud, la procesa como un refinanciamiento estándar de tasa y plazo, ahorrándote miles de dólares. La condición principal es que la ADU debe estar completamente terminada y verificada mediante avalúo. Si financiaste una casita secundaria con una segunda hipoteca de alta tasa, esta es una gran oportunidad para reducir tus pagos.\n\nFuente : https://tinyurl.com/23h22myc\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #mortgagebroker",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#housingmarket",
-        "#realestateinvesting",
-        "#mortgagebroker"
-      ],
-      "hook_tag": "Estrategia de refinanciamiento",
-      "hook": "Ahora puedes consolidar préstamos de ADU en una refinanciación estándar.",
-      "what_happened_heading": "Fannie Mae permite liquidar deudas de ADU refinanciando",
-      "what_happened": "Fannie Mae ahora permite refinanciamientos de retiro limitado de efectivo para pagar préstamos secundarios usados en unidades de vivienda accesorias (ADU) terminadas. Los propietarios pueden salir de deudas de construcción sin sufrir castigos en la tasa de interés.",
-      "breakdown": [
-        {
-          "heading": "Fin a la trampa de las segundas deudas caras",
-          "body": "Antes, construir una unidad de vivienda accesoria (ADU) implicaba tomar préstamos secundarios costosos. Incluirlos en la hipoteca principal antes se consideraba retiro de efectivo."
-        },
-        {
-          "heading": "La visión del asesor sobre el pago de ADUs",
-          "body": "Esto es lo que cambia al evaluar la solicitud. Pagar un segundo préstamo de ADU ahora califica como refinanciamiento estándar, evitando los costosos ajustes de precio (LLPA)."
-        },
-        {
-          "heading": "Requisito estricto: la unidad debe estar terminada",
-          "body": "El asesor debe verificar que la ADU esté totalmente terminada antes de aprobar. Es obligatorio presentar certificados de finalización e inspección del avalúo."
-        },
-        {
-          "heading": "Libera el valor y el flujo de caja de tu casa",
-          "body": "Consolidar deudas de construcción costosas a corto plazo dentro del financiamiento principal a largo plazo reduce enormemente los pagos mensuales del propietario."
-        }
-      ],
-      "my_take_heading": "Tratar la deuda de ADUs como refinanciamiento estándar es de gran sentido común",
-      "my_take": "Castigar a quienes construyen vivienda secundaria cobrándoles tarifas de retiro de efectivo era ilógico. Esta corrección trae sentido común para reestructurar deudas en propiedades multifamiliares o familiares.",
-      "action_lo": "Busca en tu base de datos a clientes que construyeron una ADU con préstamos secundarios.",
-      "action_realtor": "Informa a los propietarios sobre construir ADUs, sabiendo que refinanciar la deuda ahora es fácil.",
-      "cta_question": "¿Crees que esta opción acelere la construcción de casitas secundarias en zonas de alto costo?"
-    },
-    {
-      "slug": "fannie-mae-ai-compliance-deadline",
-      "title": "Fannie Mae exige gobernanza de IA y responsabilidad a ejecutivos",
-      "source": "HousingWire",
-      "source_url": "https://www.housingwire.com/articles/fannie-ai-authority-deadline/",
-      "cover_text": "Fannie Mae responsabiliza a ejecutivos por la IA",
-      "caption": "La fecha límite del 18 de enero fijada por Fannie Mae para el uso de IA no es sobre tecnología, sino sobre responsabilidad corporativa. Los prestamistas ya no pueden ver la inteligencia artificial como una simple actualización de software. Fannie Mae está exigiendo una gobernanza estricta que incluye notificar incidentes en un plazo máximo de 36 horas, contratar seguros especializados y presentar certificaciones anuales firmadas por ejecutivos. Desde la perspectiva de la revisión del préstamo, esto cambia todo. Cuando un sistema automatizado aprueba o marca un expediente, los directivos deben certificar legalmente que el proceso cumple con las guías de crédito justo. Si el software comete un error, la directiva es responsable. Los líderes hipotecarios deben auditar su tecnología e implementar supervisión humana de inmediato.\n\nFuente : https://tinyurl.com/27t3fhb9\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #realestateagent",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#realestateagent"
-      ],
-      "hook_tag": "IA y Cumplimiento",
-      "hook": "Las reglas de IA de Fannie Mae exigen responsabilidad ejecutiva directa.",
-      "what_happened_heading": "Fannie Mae fija reglas estrictas para el uso de IA",
-      "what_happened": "Fannie Mae anunció como fecha límite el 18 de enero para implementar una supervisión estricta en operaciones con inteligencia artificial. Las reglas exigen notificar incidentes en 36 horas, seguro especializado y certificaciones anuales de los ejecutivos.",
-      "breakdown": [
-        {
-          "heading": "Más allá del software y los algoritmos automáticos",
-          "body": "Muchos ven la inteligencia artificial solo como una mejora de software. Fannie Mae enfoca ahora la atención en la responsabilidad institucional y la toma de decisiones."
-        },
-        {
-          "heading": "Responsabilidad personal para los directivos",
-          "body": "Los ejecutivos deberán firmar certificaciones anuales de que los sistemas automatizados cumplen la ley. La responsabilidad legal recae directamente sobre los directivos."
-        },
-        {
-          "heading": "Impacto directo en la evaluación del préstamo",
-          "body": "Esto cambia la forma en que el asesor revisa cada préstamo. Las decisiones automatizadas ya no pueden ocultarse tras un software sin supervisión humana documentada."
-        },
-        {
-          "heading": "Plazo estricto de 36 horas para notificar fallas",
-          "body": "Si una herramienta de IA comete un error en la evaluación o incumple reglas, los prestamistas tienen solo 36 horas para notificar el incidente."
-        }
-      ],
-      "my_take_heading": "Culpar al proveedor de tecnología por errores ya no es excusa",
-      "my_take": "Los proveedores venden automatización, pero Fannie Mae responsabiliza legalmente a los ejecutivos por las fallas de la IA. Si no puedes explicar una decisión automatizada ante un juez, no deberías aplicarla en tus préstamos.",
-      "action_lo": "Revisa las herramientas automatizadas de tu equipo para verificar qué decisiones tienen aprobación humana.",
-      "action_realtor": "Audita las herramientas de IA de tu agencia para evitar riesgos de discriminación en tu mercadotecnia.",
-      "cta_question": "¿Están listos los ejecutivos hipotecarios para asumir responsabilidad legal por las decisiones de la IA?"
+      "my_take_heading": "Historical Payment Habits Matter Most",
+      "my_take": "Trended scoring eliminates the trick of paying off credit cards right before applying for a mortgage. Consistent balance reduction over two years matters far more than last-minute balance maneuvers.",
+      "action_lo": "Educate buyers on 24-month payment trends rather than short-term credit repair hacks.",
+      "action_realtor": "Partner with originators who understand how trended credit scores affect down payment rules.",
+      "cta_question": "How will your team adapt pre-approval strategy for trended credit scoring models?"
     }
   ]
 }
