@@ -1,342 +1,172 @@
 {
   "carousels": [
     {
-      "slug": "arive-data-loss-compliance-warning",
-      "title": "The ARIVE Data Deletion: Why Your Cloud LOS Isn't Your Backup Plan",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/arive-document-deletion-puts-data-protection-back-originators",
-      "cover_text": "Your Tech Vendor Just Wiped Your Files",
-      "caption": "A software maintenance glitch at tech vendor ARIVE permanently erased loan files uploaded prior to late November. Now brokers and independent lenders are scrambling to rebuild records to meet strict state compliance mandates. Here is the harsh truth: regulators do not care whose server failed. If a file hits post-closing audit and you lack required documentation, your company carries the rep-and-warrant (lender repurchase obligation) burden. Software vendors sell workflow software, but mortgage originators retain 100% of the compliance liability. Check your backup protocols immediately before an auditor forces the issue.\n\nSource : https://tinyurl.com/24sof2c6\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #housingmarket",
+      "slug": "rates-close-1999",
+      "title": "Mortgage Rates Close Out the Year at Highest Levels Since 1999",
+      "source": "The Truth About Mortgage",
+      "source_url": "https://www.thetruthaboutmortgage.com/mortgage-rates-close-out-the-year-at-highest-levels-since-1999/",
+      "cover_text": "Rates just hit levels not seen since 1999.",
+      "caption": "When macroeconomic shocks hit right at year-end, the damage to your pipeline is immediate. New copper tariffs and escalating geopolitical warnings pushed 10-year bond yields above 5.20 percent, dragging mortgage rates to their highest mark since 1999. In my underwriting days, a rate spike like this meant scrambling to re-run DTI (how much of your income goes to debt) limits on every floating file before lock expirations caused havoc. If you are sitting back waiting for rates to magically correct themselves in January, you are ignoring the bond market reality. Stop chasing daily rate sheets and start structuring creative financing solutions for your buyers today. Read the full breakdown of what drove this historic year-end surge and how to protect your closings.\n\nSource : https://tinyurl.com/29aunqur\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#housingmarket"
+        "#mortgagerates",
+        "#housingmarket",
+        "#loanofficer"
       ],
-      "hook_tag": "Compliance Warning",
-      "hook": "Cloud storage software is not an official compliance record repository.",
-      "what_happened_heading": "System Error Clears File Vaults",
-      "what_happened": "A cleanup error at tech provider ARIVE permanently deleted loan documents uploaded before November 23, 2026. Independent mortgage bankers and brokers must now rebuild loan records to satisfy state regulatory audits.",
+      "hook_tag": "Rate Reality Check",
+      "hook": "Rates just hit highs not seen since 1999. Here is why.",
+      "what_happened_heading": "Tariffs and geopolitical tensions spike bond yields",
+      "what_happened": "New copper tariffs and warnings of strikes on Iran sent 10-year bond yields surging above 5.20 percent in a single day. This massive one-two punch drove mortgage rates to their highest levels since 1999.",
       "breakdown": [
         {
-          "heading": "The Single Point Failure",
-          "body": "Brokers relying entirely on cloud systems for record retention now face massive compliance risks. State regulators demand full paper trails regardless of software vendor mistakes."
+          "heading": "The year-end liquidity trap",
+          "body": "Thin holiday trading desks amplified market reactions. When global bond markets lack liquidity, single headlines cause outsized yield swings."
         },
         {
-          "heading": "The Underwriting Audit Impact",
-          "body": "Here's what this actually changes when a file hits underwriting: Post-close audits require original income docs and disclosures. Missing records create severe rep-and-warrant liability for the lender."
+          "heading": "The 10-year yield breakout",
+          "body": "Crossing the 5.20 percent threshold on the 10-year Treasury note broke months of tight consolidation ranges. Mortgage-backed securities got heavily punished as a direct result."
         },
         {
-          "heading": "Rebuilding Pipeline Audit Trails",
-          "body": "Originators are now scrambling to manually request past paystubs, W-2s, and bank statements from past clients. Non-delegated correspondent lenders face immediate regulatory examination risks."
+          "heading": "Underwriting pipeline panic",
+          "body": "When a file hits underwriting with a floating rate in this environment, DTI ratios break instantly. Every basis point higher forces immediate borrower re-qualification."
         },
         {
-          "heading": "Third Party Risk Ownership",
-          "body": "Your software license agreement does not transfer compliance liability to the vendor. When state regulators audit your brokerage, blaming technical maintenance errors will not save your license."
+          "heading": "Tariff fears meet geopolitical risk",
+          "body": "Markets hate uncertainty more than bad news. Trade restrictions combined with Middle East conflict fears created a worst-case scenario for bond investors."
         }
       ],
-      "my_take_heading": "Software Is a Tool Not a Custodian",
-      "my_take": "Outsourcing your technology infrastructure never outsources your legal responsibility for document retention. If you do not own an independent cold storage backup of your closed files, you do not own your mortgage business.",
-      "action_lo": "Export weekly local encrypted backups of all closed loan documents and disclosures.",
-      "action_realtor": "Verify your lender partners maintain redundant record storage so closing docs are never lost.",
-      "cta_question": "Does your originations shop maintain independent offline file backups for state audit protection?"
+      "my_take_heading": "Stop waiting for a holiday rate miracle",
+      "my_take": "Hoping for a quick rate drop after a 1999-level spike is not a business strategy. Adapt your underwriting conversations to the current cost of money.",
+      "action_lo": "Review every floating loan in your pipeline today and model worst-case payment shock scenarios for your borrowers.",
+      "action_realtor": "Educate buyers on permanent rate relief strategies like seller buydowns instead of holding out for market crashes.",
+      "cta_question": "How are you adjusting your pre-approval limits with 10-year yields sitting above 5.20 percent?"
     },
     {
-      "slug": "freddie-mac-self-employed-tax-rule",
-      "title": "Freddie Mac Shift: One Year Tax Return Rules Change",
+      "slug": "appraisal-report-2027",
+      "title": "New Home Appraisal Report: What Buyers Will See in 2027",
       "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140763/freddie-mac-self-employed-tax-returns-2027",
-      "cover_text": "Freddie Mac Rewrites Self Employed Income Rules",
-      "caption": "Freddie Mac just altered how lenders verify income for self-employed borrowers. Instead of relying automatically on how long a business has operated, underwriters will now look at credit score, loan-to-value ratio (LTV, how much you borrow versus property value), and occupancy type to decide if one or two years of tax returns are needed. This is a massive win for young, highly profitable businesses. For years, solid self-employed borrowers were forced to wait out a strict two-year calendar window. Now, strong credit profiles can fast-track approvals with streamlined tax documentation.\n\nSource : https://tinyurl.com/2485d7ou\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#homebuying"
-      ],
-      "hook_tag": "Underwriting Shift",
-      "hook": "Business age no longer determines self-employed tax return documentation requirements.",
-      "what_happened_heading": "New Guidelines for Business Owners",
-      "what_happened": "Freddie Mac updated guidelines for determining whether self-employed borrowers need one or two years of tax returns. The requirement now hinges on credit score, loan-to-value ratio, and property usage.",
-      "breakdown": [
-        {
-          "heading": "Ending the Two Year Rule",
-          "body": "Underwriters traditionally required two full years of tax returns for self-employed borrowers operating under two years. Business longevity is no longer the sole gatekeeper for income approval."
-        },
-        {
-          "heading": "Risk Based Income Screening",
-          "body": "Here's what this actually changes when a file hits underwriting: Underwriters evaluate credit score and LTV (loan-to-value, how much you borrow versus home value) instead of business age."
-        },
-        {
-          "heading": "Qualifying Higher Taxable Income",
-          "body": "Self-employed clients often write off heavy expenses in year one. Being able to use one year of tax returns lets growing businesses qualify on recent higher net income."
-        },
-        {
-          "heading": "Faster Underwriting Clearances",
-          "body": "Fewer tax documents mean faster automated underwriting system findings and shorter turn times. Solid credit and strong down payments unlock streamlined documentation faster than ever."
-        }
-      ],
-      "my_take_heading": "Credit Profile Trumps Business Longevity",
-      "my_take": "Evaluating self-employed income based on borrower credit and leverage rather than arbitrary business age modernizes underwriting. Strong borrowers should not be penalized simply because their company is young.",
-      "action_lo": "Review self-employed pipeline files with strong credit for single-year tax return eligibility.",
-      "action_realtor": "Target self-employed buyers who were previously turned down due to short business histories.",
-      "cta_question": "Will this rule update help you convert more self-employed buyers in your market?"
-    },
-    {
-      "slug": "condo-loans-15-percent-hoa-reserves",
-      "title": "New 15% HOA Reserve Rule: Condo Approvals at Risk",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140757/condo-loans-15-percent-hoa-reserves-jan-4-2027",
-      "cover_text": "New 15 Percent HOA Reserve Mandate Hits Condos",
-      "caption": "Starting with loan applications dated January 4, Fannie Mae and Freddie Mac require condo developments to allocate 15% of their budget to HOA (homeowners association) reserves, up from 10%. This policy change will catch many originators and realtors off guard. Many condo developments set their annual budgets precisely at the old 10% threshold. When a file hits project review underwriting, missing that 15% mark means immediate denial for conventional financing. Check HOA budgets early in the process to prevent dead deals at closing.\n\nSource : https://tinyurl.com/252jqmzv\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #mortgagerates #housingmarket",
+      "source_url": "https://themortgagereports.com/140927/new-home-appraisal-report-2027",
+      "cover_text": "The new appraisal report changes everything.",
+      "caption": "Fannie Mae and Freddie Mac just rolled out a brand-new appraisal format, and it is going to catch a lot of agents off guard. By rating the inside and outside of a home completely separately, minor deferred maintenance can no longer hide behind a strong overall property score. In my underwriting days, a vague condition rating meant back-and-forth emails with appraisers that delayed closing by a week. Now, the metrics are brutally transparent. Lenders have until May 2027 to transition fully, but smart teams are adopting the new standard right now. Do not let your next transaction die because you missed how condition adjustments are being calculated under the hood.\n\nSource : https://tinyurl.com/2942c6o2\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #homebuying #mortgagebroker",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
         "#realestateagent",
+        "#homebuying",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Appraisal Changes",
+      "hook": "Fannie and Freddie just changed home appraisals. Here is what to expect.",
+      "what_happened_heading": "New appraisal forms split interior and exterior ratings",
+      "what_happened": "Fannie Mae and Freddie Mac introduced a new home appraisal report that rates the interior and exterior of a property separately. While some lenders can use the old format until May 2027, the shift is already underway.",
+      "breakdown": [
+        {
+          "heading": "Separating inside and outside",
+          "body": "The new report forces appraisers to isolate exterior wear from interior updates. A pristine kitchen no longer masks a failing roof or peeling siding."
+        },
+        {
+          "heading": "Underwriting condition flags",
+          "body": "When a file hits underwriting, split ratings give us clear data points to require repairs. Vague overall condition scores are officially a thing of the past."
+        },
+        {
+          "heading": "The May 2027 deadline",
+          "body": "Lenders have breathing room until May 2027 to phase out legacy appraisal forms. However, early adopters will spot valuation discrepancies much faster."
+        },
+        {
+          "heading": "Impact on fixer-uppers",
+          "body": "Properties needing exterior work will face tougher scrutiny upfront. Buyers looking at older homes need realistic repair budgets before writing offers."
+        }
+      ],
+      "my_take_heading": "Transparency is coming for your repair negotiations",
+      "my_take": "Separating interior and exterior grades means structural flaws can no longer hide behind cosmetic upgrades. Underwriters will catch them every single time.",
+      "action_lo": "Familiarize your processor team with the new structural rating layouts before the mandatory May 2027 cutoff.",
+      "action_realtor": "Walk listings with an eye on exterior flaws because the new appraisal form will penalize curb appeal issues directly.",
+      "cta_question": "Are your listing agents prepared for appraisers to grade exterior defects independently from interior upgrades?"
+    },
+    {
+      "slug": "mortgage-fee-caps-2027",
+      "title": "2027 Mortgage Fee Caps: What the 3% Rule Covers",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140924/2027-mortgage-points-and-fees-cap",
+      "cover_text": "The new 3 percent mortgage fee cap is here.",
+      "caption": "Federal limits on mortgage points and origination fees are officially in play. For loans of 143,215 dollars or more, the total points and fees charged to the borrower cannot exceed 3 percent. Smaller loans have their own specific sliding-scale limits to keep credit accessible. In my lending and underwriting career, I watched junk fees quietly inflate closing costs on lower balance loans until compliance stepped in. This rule forces total transparency on what lenders can package into a loan. If your origination stack is bloated with administrative padding, your compliance department is about to have a very difficult conversation with you.\n\nSource : https://tinyurl.com/2b6ltapl\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #homebuying #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
         "#mortgagerates",
-        "#housingmarket"
+        "#homebuying",
+        "#mortgagebroker"
       ],
-      "hook_tag": "Condo Market Alert",
-      "hook": "Standard 10% HOA budget reserves will trigger immediate condo loan denials.",
-      "what_happened_heading": "Higher Budget Reserve Thresholds Mandated",
-      "what_happened": "Fannie Mae and Freddie Mac are increasing HOA reserve requirements from 10% to 15% of the total budget. This rule applies to new loan applications dated January 4 or later.",
+      "hook_tag": "Fee Regulations",
+      "hook": "New federal fee caps on mortgages start now. Read this.",
+      "what_happened_heading": "Federal limits restrict points and origination fees",
+      "what_happened": "New federal limits on mortgage points and fees took effect. The strict 3 percent cap applies to loan amounts of 143,215 dollars or more, with separate tiered limits protecting smaller loan balances.",
       "breakdown": [
         {
-          "heading": "The Budget Gap Crisis",
-          "body": "Most condo associations balance budgets targeting a standard 10% replacement reserve line item. Shifting the requirement to 15% instantly renders thousands of condominium developments non-warrantable across major markets."
+          "heading": "The 3 percent ceiling",
+          "body": "For any mortgage over 143,215 dollars, total points and lender fees are legally capped at 3 percent. High-fee loan structures are officially dead."
         },
         {
-          "heading": "Underwriting Project Approvals",
-          "body": "Here's what this actually changes when a file hits underwriting: Project review underwriters must decline full review condo loans if HOA budget allocations for reserves drop below 15%."
+          "heading": "Protecting smaller loan amounts",
+          "body": "Lower balance loans receive adjusted percentage caps to ensure lenders can still originate them profitably without violating consumer protection thresholds."
         },
         {
-          "heading": "Special Assessment Risks",
-          "body": "HOAs unable to instantly boost reserve contributions must pass special assessments on current owners. This raises monthly housing expenses and directly impacts borrower debt ratios."
+          "heading": "Underwriting compliance checks",
+          "body": "When a file hits underwriting compliance review, fee totals are scrutinized instantly. Exceeding the cap means delayed closings and forced lender credits."
         },
         {
-          "heading": "Purchase Deal Delays",
-          "body": "Delayed HOA questionnaire responses and budget revisions will cause unexpected closing stalls. Conventional financing for condos will require deeper project review before buyers sign contracts."
+          "heading": "Origination fee restructuring",
+          "body": "Lenders must audit their fee sheets immediately. Administrative bloat and unnecessary processing charges no longer fit inside the federal limit."
         }
       ],
-      "my_take_heading": "Warrantability Is the New Interest Rate",
-      "my_take": "A buyer can have perfect credit and income, but if the condo project fails reserve checks, the deal dies. Project warrantability is officially a bigger threat to condo sales than interest rate volatility.",
-      "action_lo": "Audit active condo project approvals immediately for 15% HOA reserve compliance.",
-      "action_realtor": "Request HOA operating budgets before listing or writing offers on condominium units.",
-      "cta_question": "Are your local condo association budgets prepared for this 15% reserve standard?"
+      "my_take_heading": "Junk fees are finally getting squeezed out",
+      "my_take": "If your business model relied on sliding extra fees past borrowers on smaller loans, the new federal caps just broke your math.",
+      "action_lo": "Audit your fee worksheet generator today to ensure all origination charges comfortably sit below the 3 percent threshold.",
+      "action_realtor": "Verify that your preferred lender partners are transparent about fee caps so your buyers never face closing table surprises.",
+      "cta_question": "How has your origination team restructured fee sheets to comply with the new federal limits?"
     },
     {
-      "slug": "fha-fico-10t-vantagescore-4-rules",
-      "title": "FHA Score Upgrade: FICO 10T and VantageScore 4.0",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140754/fha-fico-10t-vantagescore-4-jan-1-2027",
-      "cover_text": "FHA Adopts Trended Credit Score Models Now",
-      "caption": "FHA has officially authorized FICO 10T and VantageScore 4.0 scoring models for case numbers assigned on or after January 1. This is not just a technology upgrade; it changes how credit risk is underwritten. FICO 10T uses trended data (24 months of payment history), examining balance trends rather than a single snapshot. If a lender submits multiple scoring models, FHA rules dictate that the lowest score determines the minimum down payment. Originators need to counsel buyers early that paying down balances over time outweighs last-minute credit fixes.\n\nSource : https://tinyurl.com/25gagtwf\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #mortgagebroker #homebuying",
+      "slug": "home-prices-slowing-2026",
+      "title": "Home Prices Still Growing Year-Over-Year, But At Slowest Pace Since 2012",
+      "source": "Mortgage News Daily",
+      "source_url": "https://www.mortgagenewsdaily.com/news/12312026-case-shiller-fhfa-home-price-appreciation",
+      "cover_text": "Home price growth slows to its lowest pace since 2012.",
+      "caption": "The housing market is cooling down faster than many casual observers realize. The FHFA House Price Index dropped 0.6 percent in a single month, pushing annual appreciation down to a meager 1.5 percent. When you look at numbers like this, the narrative of unstoppable home price growth officially shatters. In my underwriting days, cooling appreciation meant tightening LTV (loan-to-value) risk models because equity buffers were shrinking in real time. Sellers pricing their homes like it is 2021 are going to sit on the market indefinitely. Read the breakdown to understand how shifting home values impact your valuation strategy.\n\nSource : https://tinyurl.com/2cy39pjm\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
       "hashtags": [
         "#SafetrustMortgage",
         "#MortgageIntelligenceDaily",
-        "#firsttimehomebuyer",
-        "#mortgagebroker",
+        "#housingmarket",
+        "#realestateinvesting",
         "#homebuying"
       ],
-      "hook_tag": "Credit Policy Change",
-      "hook": "FHA credit evaluation now incorporates trended payment behavior data.",
-      "what_happened_heading": "New Credit Models Approved",
-      "what_happened": "FHA lenders can utilize FICO 10T and VantageScore 4.0 models for case numbers assigned starting January 1. If multiple scores are submitted, the lowest score determines the minimum required down payment.",
+      "hook_tag": "Price Trends",
+      "hook": "Home price growth just hit its slowest pace since 2012.",
+      "what_happened_heading": "FHFA index shows a rare monthly home price decline",
+      "what_happened": "Home price appreciation slowed dramatically, with the FHFA House Price Index falling 0.6 percent from the previous month. Annual appreciation crawled to just 1.5 percent, marking the slowest pace since 2012.",
       "breakdown": [
         {
-          "heading": "Trended Data Integration",
-          "body": "Legacy credit scores snapshot total debt balances at one moment in time. FICO 10T tracks payment trends over 24 months, rewarding buyers who steadily reduce credit card balances."
+          "heading": "The monthly drop",
+          "body": "The FHFA index reversing a previous gain with a 0.6 percent monthly drop signals immediate cooling across broad regional housing markets."
         },
         {
-          "heading": "Underwriting Down Payment Rules",
-          "body": "Here's what this actually changes when a file hits underwriting: Underwriters evaluate the lowest score submitted across models to establish minimum down payment eligibility and pricing adjustments."
+          "heading": "Annual appreciation lows",
+          "body": "Year-over-year gains slowing to 1.5 percent represent the weakest national appreciation rate recorded since 2012. The hyper-growth era is over."
         },
         {
-          "heading": "Impact on Revolving Balances",
-          "body": "Borrowers who carry high credit balances month to month will see lower trended scores. Conversely, buyers actively paying down balances get credit score boosts faster."
+          "heading": "Case-Shiller steady reads",
+          "body": "The Case-Shiller index showed a modest 0.1 percent monthly gain and 1.9 percent annual growth, proving high-tier markets are holding up slightly better."
         },
         {
-          "heading": "Dual Scoring Complexity",
-          "body": "Lenders using multiple credit scoring models must carefully check variances between legacy and trended systems. Score discrepancies could shift a loan from 3.5% down to 10% down requirements."
+          "heading": "Underwriting equity risk",
+          "body": "When appreciation flatlines, underwriters cannot rely on rapid market growth to bail out aggressive LTV ratios. Conservative valuations rule the day."
         }
       ],
-      "my_take_heading": "Historical Payment Habits Matter Most",
-      "my_take": "Trended scoring eliminates the trick of paying off credit cards right before applying for a mortgage. Consistent balance reduction over two years matters far more than last-minute balance maneuvers.",
-      "action_lo": "Educate buyers on 24-month payment trends rather than short-term credit repair hacks.",
-      "action_realtor": "Partner with originators who understand how trended credit scores affect down payment rules.",
-      "cta_question": "How will your team adapt pre-approval strategy for trended credit scoring models?"
-    }
-  ],
-  "carousels_es": [
-    {
-      "slug": "arive-data-loss-compliance-warning",
-      "title": "La eliminacion de datos en ARIVE: por que tu sistema en la nube no es tu copia de seguridad",
-      "source": "National Mortgage Professional",
-      "source_url": "https://nationalmortgageprofessional.com/news/arive-document-deletion-puts-data-protection-back-originators",
-      "cover_text": "Tu proveedor tech acaba de borrar tus archivos",
-      "caption": "Un fallo de mantenimiento en el software de ARIVE borro por completo los expedientes de prestamos subidos antes de finales de noviembre. Ahora los brokers y prestamistas independientes luchan por reconstruir sus archivos para cumplir con las normas estatales. La dura verdad es que a los reguladores no les importa de quien fue el fallo del servidor. Si una auditoria encuentra que te falta documentacion, tu empresa asume toda la responsabilidad. Los proveedores venden software, pero los originadores cargan con la culpa legal. Revisa tus respaldos de inmediato antes de que un auditor te sancione.\n\nFuente : https://tinyurl.com/24sof2c6\n#SafetrustMortgage #MortgageIntelligenceDaily #loanofficer #mortgagebroker #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#loanofficer",
-        "#mortgagebroker",
-        "#housingmarket"
-      ],
-      "hook_tag": "Alerta de cumplimiento",
-      "hook": "El almacenamiento en la nube no es un registro oficial para cumplir con las normas.",
-      "what_happened_heading": "Un error de sistema borra archivos",
-      "what_happened": "Un fallo en el proveedor ARIVE borro documentos de prestamos subidos antes del 23 de noviembre de 2026. Los bancos independientes y brokers deben reconstruir los registros para superar las auditorias estatales.",
-      "breakdown": [
-        {
-          "heading": "El fallo de un solo punto",
-          "body": "Los brokers que dependen solo de sistemas en la nube enfrentan grandes riesgos. Los reguladores exigen expedientes completos sin importar los errores del proveedor de software."
-        },
-        {
-          "heading": "El impacto en la auditoria",
-          "body": "Esto es lo que cambia cuando un archivo llega a aprobacion: las auditorias piden documentos originales de ingresos y divulgaciones. Faltar a esto trae graves problemas legales."
-        },
-        {
-          "heading": "Reconstruir el historial",
-          "body": "Los originadores ahora piden talonarios de pago, W-2 y estados de cuenta a clientes pasados. Los prestamistas no delegados enfrentan riesgos de revision inmediata."
-        },
-        {
-          "heading": "Dueno de tu propio riesgo",
-          "body": "Tu contrato de software no pasa la responsabilidad legal al proveedor. Culpas tecnicas ante el regulador no van a salvar tu licencia."
-        }
-      ],
-      "my_take_heading": "El software es solo una herramienta",
-      "my_take": "Usar tecnologia externa nunca quita tu culpa legal por guardar documentos. Si no tienes una copia de seguridad propia y fuera de linea de tus prestamos cerrados, no eres dueno de tu negocio.",
-      "action_lo": "Exporta respaldos locales encriptados cada semana de todos tus documentos y prestamos cerrados.",
-      "action_realtor": "Verifica que tus socios prestamistas tengan almacenamiento seguro para que jamas se pierdan los documentos.",
-      "cta_question": "Mantiene tu empresa copias de seguridad fuera de linea para protegerse de auditorias estatales?"
-    },
-    {
-      "slug": "freddie-mac-self-employed-tax-rule",
-      "title": "Cambio de Freddie Mac: reglas de un ano de declaracion de impuestos",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140763/freddie-mac-self-employed-tax-returns-2027",
-      "cover_text": "Freddie Mac cambia reglas para autonomos",
-      "caption": "Freddie Mac cambio la forma en que los prestamistas verifican los ingresos de los autonomos. En vez de mirar solo cuanto lleva abierto el negocio, el asesor vera tu puntaje de credito, la relacion entre prestamo y valor (LTV) y el uso de la propiedad para decidir si pides uno o dos anos de impuestos. Esto es genial para negocios jovenes y rentables. Por anos, buenos trabajadores independientes tenian que esperar dos anos completos. Ahora, un credito solido acelera la aprobacion con menos documentos.\n\nFuente : https://tinyurl.com/2485d7ou\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagebroker #loanofficer #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#mortgagebroker",
-        "#loanofficer",
-        "#homebuying"
-      ],
-      "hook_tag": "Cambio en aprobacion",
-      "hook": "La edad del negocio ya no define los requisitos de impuestos para autonomos.",
-      "what_happened_heading": "Nuevas reglas para duenos de negocios",
-      "what_happened": "Freddie Mac actualizo las guias para saber si los autonomos necesitan uno o dos anos de impuestos. El requisito ahora depende del puntaje de credito, el LTV y el uso de la casa.",
-      "breakdown": [
-        {
-          "heading": "Adios a la regla de dos anos",
-          "body": "Antes se exigian dos anos de impuestos completos a los negocios nuevos. La antiguedad ya no es el unico requisito para aprobar tus ingresos."
-        },
-        {
-          "heading": "Revision basada en riesgo",
-          "body": "Esto es lo que cambia al revisar el prestamo: el asesor analiza tu credito y el LTV (cuanto pides prestado frente al valor de la casa) en lugar de la edad de tu empresa."
-        },
-        {
-          "heading": "Mejores ingresos gravables",
-          "body": "Los autonomos deducen muchos gastos al inicio. Usar un ano de impuestos ayuda a negocios en crecimiento a calificar con sus ganancias netas mas altas."
-        },
-        {
-          "heading": "Aprobaciones mas rapidas",
-          "body": "Menos documentos de impuestos significan respuestas rapidas del sistema. Un buen credito y un pago inicial fuerte logran aprobaciones agiles."
-        }
-      ],
-      "my_take_heading": "El credito pesa mas que la antiguedad",
-      "my_take": "Evaluar ingresos de autonomos por su credito y apalancamiento moderniza el proceso. Los buenos clientes no deben ser castigados solo porque su empresa es joven.",
-      "action_lo": "Revisa los archivos de autonomos con buen credito para ver si califican con un solo ano de impuestos.",
-      "action_realtor": "Busca compradores autonomos que antes fueron rechazados por tener negocios con pocos anos.",
-      "cta_question": "Te ayudara esta regla a cerrar mas ventas con clientes autonomos en tu mercado?"
-    },
-    {
-      "slug": "condo-loans-15-percent-hoa-reserves",
-      "title": "Nueva regla de reservas de HOA al 15 por ciento: prestamos de condos en riesgo",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140757/condo-loans-15-percent-hoa-reserves-jan-4-2027",
-      "cover_text": "Exigen 15 por ciento de reservas en condominios",
-      "caption": "Desde las solicitudes del 4 de enero, Fannie Mae y Freddie Mac piden que los condominios destinen el 15 por ciento de su presupuesto a reservas de la asociacion (HOA), antes era el 10 por ciento. Este cambio tomara por sorpresa a muchos. Muchos edificios ajustaban sus cuentas al limite anterior del 10 por ciento. Cuando un expediente llega a revision, no alcanzar ese 15 por ciento significa rechazo inmediato para prestamos convencionales. Revisa los presupuestos de la HOA pronto para evitar que el cierre se caiga.\n\nFuente : https://tinyurl.com/252jqmzv\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #mortgagerates #housingmarket",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#realestateagent",
-        "#mortgagerates",
-        "#housingmarket"
-      ],
-      "hook_tag": "Alerta de condominios",
-      "hook": "Las reservas normales del 10 por ciento en la HOA causaran rechazos de prestamos.",
-      "what_happened_heading": "Nuevas metas de reservas presupuestarias",
-      "what_happened": "Fannie Mae y Freddie Mac suben las reservas de HOA del 10 al 15 por ciento del presupuesto total. Esta regla aplica para solicitudes desde el 4 de enero.",
-      "breakdown": [
-        {
-          "heading": "La crisis del presupuesto",
-          "body": "Casi todas las asociaciones guardan un 10 por ciento como reserva. Subir la regla al 15 por ciento deja a miles de condominios sin poder calificar en varios mercados."
-        },
-        {
-          "heading": "Aprobacion de proyectos",
-          "body": "Esto es lo que cambia al revisar el archivo: los asesores deben rechazar prestamos para condos si el dinero ahorrado por la HOA para reservas esta por debajo del 15 por ciento."
-        },
-        {
-          "heading": "Riesgo de cuotas especiales",
-          "body": "Las asociaciones que no puedan subir sus reservas deberan cobrar cuotas especiales a losduenos. Esto sube los gastos mensuales y afecta la deuda del comprador."
-        },
-        {
-          "heading": "Retrasos en la compra",
-          "body": "Tardar en responder cuestionarios de la HOA hara que los cierres se atrase. Los prestamos convencionales para condos pediran revisar mejor el proyecto antes de firmar."
-        }
-      ],
-      "my_take_heading": "La aprobacion importa mas que la tasa",
-      "my_take": "Un comprador puede tener un credito perfecto, pero si el condominio falla en sus reservas, el negocio se cae. Que un proyecto califique es hoy un riesgo mayor que la tasa de interes.",
-      "action_lo": "Revisa de inmediato los proyectos de condos activos para cumplir con el 15 por ciento de reservas de la HOA.",
-      "action_realtor": "Pide los presupuestos de la HOA antes de poner a la venta o hacer ofertas en condominios.",
-      "cta_question": "Estan listos los presupuestos de las asociaciones locales para esta regla del 15 por ciento?"
-    },
-    {
-      "slug": "fha-fico-10t-vantagescore-4-rules",
-      "title": "Mejora de puntaje FHA: reglas de FICO 10T y VantageScore 4.0",
-      "source": "The Mortgage Reports",
-      "source_url": "https://themortgagereports.com/140754/fha-fico-10t-vantagescore-4-jan-1-2027",
-      "cover_text": "FHA adopta modelos de credito con historial",
-      "caption": "FHA autorizo los modelos de puntaje FICO 10T y VantageScore 4.0 para numeros de caso desde el 1 de enero. Esto cambia como se evalua el riesgo de credito. FICO 10T usa datos historicos de 24 meses y revisa tendencias de saldo en vez de una sola foto. Si el prestamista usa varios modelos, FHA indica que el puntaje mas bajo define el pago inicial minimo. Debes avisar a los compradores que pagar deudas a lo largo del tiempo vale mas que arreglar el credito a ultima hora.\n\nFuente : https://tinyurl.com/25gagtwf\n#SafetrustMortgage #MortgageIntelligenceDaily #firsttimehomebuyer #mortgagebroker #homebuying",
-      "hashtags": [
-        "#SafetrustMortgage",
-        "#MortgageIntelligenceDaily",
-        "#firsttimehomebuyer",
-        "#mortgagebroker",
-        "#homebuying"
-      ],
-      "hook_tag": "Cambio en politica de credito",
-      "hook": "La evaluacion de credito de FHA ahora incluye datos del comportamiento de pago.",
-      "what_happened_heading": "Nuevos modelos de credito aprobados",
-      "what_happened": "Los prestamistas de FHA pueden usar FICO 10T y VantageScore 4.0 para casos desde el 1 de enero. Si hay varios puntajes, el mas bajo fija el pago inicial requerido.",
-      "breakdown": [
-        {
-          "heading": "Uso de datos historicos",
-          "body": "Los creditos de antes solo venian de una foto del momento. FICO 10T revisa pagos por 24 meses y premia a quienes bajan sus saldos de tarjetas de forma constante."
-        },
-        {
-          "heading": "Reglas para el pago inicial",
-          "body": "Esto es lo que cambia al revisar el archivo: los asesores miran el puntaje mas bajo entre los modelos para fijar el pago inicial minimo y los ajustes de precio."
-        },
-        {
-          "heading": "Impacto en deudas rotativas",
-          "body": "Quienes carguen con saldos altos mes a mes tendran puntajes mas bajos. Por otro lado, los compradores que pagan sus deudas ven subir su credito mucho mas rapido."
-        },
-        {
-          "heading": "Complejidad en modelos",
-          "body": "Usar varios modelos pide revisar bien las diferencias entre sistemas. Esto podria cambiar el requisito de pago inicial de 3.5 por ciento a 10 por ciento."
-        }
-      ],
-      "my_take_heading": "Los habitos de pago son lo que cuenta",
-      "my_take": "El historial elimina el truco de pagar tarjetas justo antes de pedir un prestamo. Bajar saldos durante dos anos importa mucho mas que arreglos de ultima hora.",
-      "action_lo": "Educa a tus compradores sobre tendencias de pago de 24 meses en lugar de trucos rapidos de credito.",
-      "action_realtor": "Haz equipo con originadores que sepan como el credito con historial afecta las reglas de pago inicial.",
-      "cta_question": "Como adaptara tu equipo la estrategia de preaprobacion para estos nuevos modelos de credito?"
+      "my_take_heading": "The era of automatic equity is officially over",
+      "my_take": "When annual price appreciation crawls down to 1.5 percent, buyers cannot count on market momentum to rescue bad purchase decisions.",
+      "action_lo": "Advise your appraisal desk to look at recent local comps rather than historical trends given the sudden monthly price drop.",
+      "action_realtor": "Counsel your sellers to drop their price expectations immediately before stale listings sit on the market for months.",
+      "cta_question": "Are your local sellers finally accepting that double-digit home price appreciation is a thing of the past?"
     }
   ]
 }
