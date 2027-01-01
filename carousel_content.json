@@ -168,5 +168,175 @@
       "action_realtor": "Counsel your sellers to drop their price expectations immediately before stale listings sit on the market for months.",
       "cta_question": "Are your local sellers finally accepting that double-digit home price appreciation is a thing of the past?"
     }
+  ],
+  "carousels_es": [
+    {
+      "slug": "rates-close-1999",
+      "title": "Las tasas hipotecarias cierran el año en niveles máximos desde 1999",
+      "source": "The Truth About Mortgage",
+      "source_url": "https://www.thetruthaboutmortgage.com/mortgage-rates-close-out-the-year-at-highest-levels-since-1999/",
+      "cover_text": "Las tasas alcanzaron niveles que no se ven desde 1999.",
+      "caption": "Cuando los shocks macroeconómicos golpean justo al final del año, el daño a tu pipeline es inmediato. Los nuevos aranceles al cobre y las advertencias geopolíticas elevan los rendimientos de los bonos a 5,20 %, llevando las tasas hipotecarias al máximo desde 1999. En mis días de underwriting, un pico como este significaba re-evaluar el DTI (cuánto de tu ingreso va a la deuda) en cada archivo flotante antes de que las expiraciones de lock causaran caos. Si te quedas esperando que las tasas se corrijan mágicamente en enero, ignoras la realidad del mercado de bonos. Deja de perseguir hojas de tasas diarias y empieza a estructurar soluciones de financiamiento creativo para tus compradores hoy. Lee el análisis completo de lo que impulsó este aumento histórico de fin de año y cómo proteger tus cierres.\n\nFuente : https://tinyurl.com/29aunqur\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #housingmarket #loanofficer",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#housingmarket",
+        "#loanofficer"
+      ],
+      "hook_tag": "Chequeo de realidad de tasas",
+      "hook": "Las tasas alcanzaron máximos que no se ven desde 1999. Así es por qué.",
+      "what_happened_heading": "Aranceles y tensiones geopolíticas disparan rendimientos de bonos",
+      "what_happened": "Los nuevos aranceles al cobre y las alertas de huelgas en Irán hicieron subir los rendimientos de los bonos a 5,20 % en un solo día. Este golpe doble impulsó las tasas hipotecarias al máximo desde 1999.",
+      "breakdown": [
+        {
+          "heading": "La trampa de liquidez de fin de año",
+          "body": "Las mesas de trading de vacaciones son frágiles y amplifican las reacciones del mercado. Cuando los bonos globales carecen de liquidez, un titular único provoca cambios desproporcionados en los rendimientos."
+        },
+        {
+          "heading": "La ruptura de los rendimientos a 10 años",
+          "body": "Cruzar el umbral del 5,20 % en la nota del Tesoro a 10 años rompió rangos de consolidación de meses. Los valores respaldados por hipotecas sufrieron severamente como consecuencia directa."
+        },
+        {
+          "heading": "Pánico en el pipeline de underwriting",
+          "body": "Cuando un archivo entra a underwriting con tasa flotante en este entorno, los ratios DTI se rompen al instante. Cada punto base más alto obliga a una re-calificación inmediata del prestatario."
+        },
+        {
+          "heading": "Temores de aranceles y riesgo geopolítico",
+          "body": "Los mercados odian la incertidumbre más que las malas noticias. Las restricciones comerciales combinadas con temores de conflicto en Oriente Medio crearon el peor escenario para los inversores de bonos."
+        }
+      ],
+      "my_take_heading": "Deja de esperar un milagro de tasas de vacaciones",
+      "my_take": "Esperar una caída rápida de tasas después de un pico de 1999 no es estrategia de negocio. Adapta tus conversaciones de underwriting al costo actual del dinero.",
+      "action_lo": "Revisa cada préstamo flotante en tu pipeline hoy y modela escenarios de choque de pagos extremos para tus prestatarios.",
+      "action_realtor": "Educa a los compradores sobre estrategias de alivio permanente de tasas como buydowns del vendedor en lugar de esperar caídas del mercado.",
+      "cta_question": "¿Cómo ajustas tus límites de preaprobación con los rendimientos a 10 años por encima del 5,20 %?"
+    },
+    {
+      "slug": "appraisal-report-2027",
+      "title": "Nuevo informe de tasación de vivienda: lo que verán los compradores en 2027",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140927/new-home-appraisal-report-2027",
+      "cover_text": "El nuevo informe de tasación cambia todo.",
+      "caption": "Fannie Mae y Freddie Mac acaban de lanzar un formato de tasación totalmente nuevo, y muchos agentes se lo van a quedar sin ver. Al calificar el interior y el exterior de una casa por separado, el mantenimiento menor ya no se oculta detrás de una puntuación global fuerte. En mis días de underwriting, una calificación de condición vaga significaba correos de ida y vuelta con tasadores que retrasaban el cierre una semana. Ahora, las métricas son brutalmente transparentes. Los prestamistas tienen hasta mayo de 2027 para pasar completamente, pero los equipos inteligentes ya están adoptando el nuevo estándar. No dejes que tu próxima transacción muera porque perdiste cómo se calculan los ajustes de condición bajo el capó.\n\nFuente : https://tinyurl.com/2942c6o2\n#SafetrustMortgage #MortgageIntelligenceDaily #realestateagent #homebuying #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#realestateagent",
+        "#homebuying",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Cambios en tasaciones",
+      "hook": "Fannie y Freddie cambiaron la tasación de viviendas. Así es lo que debes esperar.",
+      "what_happened_heading": "Nuevos formularios de tasación separan interior y exterior",
+      "what_happened": "Fannie Mae y Freddie Mac introdujeron un informe de tasación que evalúa interior y exterior de una propiedad por separado. Algunos prestamistas pueden usar el formato antiguo hasta mayo de 2027, pero el cambio ya está en marcha.",
+      "breakdown": [
+        {
+          "heading": "Separar interior y exterior",
+          "body": "El nuevo informe obliga a los tasadores a aislar el desgaste exterior del interior. Una cocina impecable ya no oculta un techo que falla o un revestimiento que se desprende."
+        },
+        {
+          "heading": "Indicadores de condición en underwriting",
+          "body": "Cuando un archivo entra a underwriting, las calificaciones divididas nos dan datos claros para exigir reparaciones. Las puntuaciones de condición global vagas ya son cosa del pasado."
+        },
+        {
+          "heading": "El plazo de mayo de 2027",
+          "body": "Los prestamistas tienen margen hasta mayo de 2027 para abandonar los formularios de tasación antiguos. Los primeros adoptantes verán discrepancias de valoración mucho más rápido."
+        },
+        {
+          "heading": "Impacto en los proyectos de remodelación",
+          "body": "Las propiedades que necesitan trabajo exterior enfrentarán una escrutinio más riguroso al principio. Los compradores de casas antiguas necesitan presupuestos de reparación realistas antes de hacer ofertas."
+        }
+      ],
+      "my_take_heading": "La transparencia llega a tus negociaciones de reparaciones",
+      "my_take": "Separar las calificaciones interior y exterior significa que los defectos estructurales ya no se esconden tras mejoras cosméticas. Los underwriters los detectarán cada vez.",
+      "action_lo": "Familiariza a tu equipo de procesamiento con los nuevos diseños de calificación estructural antes del corte obligatorio de mayo de 2027.",
+      "action_realtor": "Revisa las listadas con atención a los defectos exteriores porque el nuevo formulario de tasación penalizará directamente la apariencia exterior.",
+      "cta_question": "¿Están tus agentes listados preparados para que los tasadores califiquen defectos exteriores independientemente de las mejoras interiores?"
+    },
+    {
+      "slug": "mortgage-fee-caps-2027",
+      "title": "Límites de tarifas hipotecarias 2027: lo que cubre la regla del 3%",
+      "source": "The Mortgage Reports",
+      "source_url": "https://themortgagereports.com/140924/2027-mortgage-points-and-fees-cap",
+      "cover_text": "El nuevo límite del 3 % en tarifas hipotecarias está aquí.",
+      "caption": "Los límites federales sobre puntos y tarifas de originación están oficialmente en vigor. Para préstamos de 143 215 $ o más, los puntos y tarifas totales que se cobran al prestatario no pueden superar el 3 %. Los préstamos más pequeños tienen límites escalonados específicos para mantener el crédito accesible. En mi carrera de préstamo y underwriting, vi cómo las tarifas basura inflaban silenciosamente los costos de cierre en préstamos de saldo bajo hasta que la conformidad intervino. Esta regla obliga a total transparencia sobre lo que los prestamistas pueden empaquetar en un préstamo. Si tu pila de originación está inflada con relleno administrativo, tu departamento de cumplimiento tendrá una conversación muy difícil contigo.\n\nFuente : https://tinyurl.com/2b6ltapl\n#SafetrustMortgage #MortgageIntelligenceDaily #mortgagerates #homebuying #mortgagebroker",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#mortgagerates",
+        "#homebuying",
+        "#mortgagebroker"
+      ],
+      "hook_tag": "Regulaciones de tarifas",
+      "hook": "Los nuevos límites federales en tarifas hipotecarias entran en vigor ahora. Lee esto.",
+      "what_happened_heading": "Límites federales restringen puntos y tarifas de originación",
+      "what_happened": "Los nuevos límites federales sobre puntos y tarifas de origenación entraron en vigor. La estricta regla del 3 % se aplica a préstamos de 143 215 $ o más, con límites escalonados separados que protegen saldos de préstamo más pequeños.",
+      "breakdown": [
+        {
+          "heading": "El techo del 3 %",
+          "body": "Para cualquier hipoteca superior a 143 215 $, los puntos totales y las tarifas del prestamista están legalmente limitados al 3 %. Las estructuras de préstamo con altas tarifas están oficialmente prohibidas."
+        },
+        {
+          "heading": "Protegiendo saldos de préstamo menores",
+          "body": "Los préstamos de saldo bajo reciben límites porcentuales ajustados para asegurar que los prestamistas puedan originarlos con rentabilidad sin violar los umbrales de protección al consumidor."
+        },
+        {
+          "heading": "Cheques de cumplimiento en underwriting",
+          "body": "Cuando un archivo entra a revisión de cumplimiento en underwriting, los totales de tarifas se inspeccionan al instante. Exceder el límite significa cierres retrasados y créditos obligatorios del prestamista."
+        },
+        {
+          "heading": "Reestructuración de tarifas de originación",
+          "body": "Los prestamistas deben auditar sus hojas de tarifas inmediatamente. El relleno administrativo y los cargos de procesamiento innecesarios ya no caben dentro del límite federal."
+        }
+      ],
+      "my_take_heading": "Las tarifas basura finalmente se están reduciendo",
+      "my_take": "Si tu modelo de negocio dependía de tarifas extras sobre prestatarios en préstamos pequeños, los nuevos límites federales acabaron con tu matemática.",
+      "action_lo": "Audita tu generador de hojas de tarifas hoy para asegurar que todos los cargos de originación queden cómodamente por debajo del 3 %.",
+      "action_realtor": "Verifica que tus socios prestamistas preferidos sean transparentes sobre los límites de tarifas para que tus compradores nunca enfrenten sorpresas en la mesa de cierre.",
+      "cta_question": "¿Cómo ha reestructurado tu equipo de originación las hojas de tarifas para cumplir con los nuevos límites federales?"
+    },
+    {
+      "slug": "home-prices-slowing-2026",
+      "title": "Los precios de la vivienda siguen creciendo interanual, pero al ritmo más lento desde 2012",
+      "source": "Mortgage News Daily",
+      "source_url": "https://www.mortgagenewsdaily.com/news/12312026-case-shiller-fhfa-home-price-appreciation",
+      "cover_text": "El crecimiento de precios de vivienda se desacelera al ritmo más bajo desde 2012.",
+      "caption": "El mercado inmobiliario se está enfriando más rápido de lo que muchos observadores casuales se dan cuenta. El Índice de Precios de Vivienda de la FHFA cayó 0,6 % en un solo mes, reduciendo la apreciación anual a tan solo 1,5 %. Cuando ves cifras como esta, la narrativa de un crecimiento de precios incesante se rompe oficialmente. En mis días de underwriting, la desaceleración de la apreciación significaba endurecer los modelos de riesgo LTV porque los márgenes de equidad se reducen en tiempo real. Los vendedores que fijan precios como si fuera 2021 se quedarán en el mercado indefinidamente. Lee el análisis para entender cómo los cambios en los valores de vivienda afectan tu estrategia de valoración.\n\nFuente : https://tinyurl.com/2cy39pjm\n#SafetrustMortgage #MortgageIntelligenceDaily #housingmarket #realestateinvesting #homebuying",
+      "hashtags": [
+        "#SafetrustMortgage",
+        "#MortgageIntelligenceDaily",
+        "#housingmarket",
+        "#realestateinvesting",
+        "#homebuying"
+      ],
+      "hook_tag": "Tendencias de precios",
+      "hook": "El crecimiento de precios de vivienda acaba de alcanzar su ritmo más lento desde 2012.",
+      "what_happened_heading": "El índice FHFA muestra una caída mensual rara de precios de vivienda",
+      "what_happened": "La apreciación de precios de vivienda se desaceleró drásticamente, con el Índice de Precios de Vivienda de la FHFA cayendo 0,6 % del mes anterior. La apreciación anual se redujo a solo 1,5 %, marcando el ritmo más lento desde 2012.",
+      "breakdown": [
+        {
+          "heading": "La caída mensual",
+          "body": "El índice FHFA que invierte una ganancia previa con una caída de 0,6 % mensual indica enfriamiento inmediato en mercados de vivienda regionales amplios."
+        },
+        {
+          "heading": "Lows de apreciación anual",
+          "body": "Las ganancias interanuales que se reducen a 1,5 % representan la tasa de apreciación nacional más baja registrada desde 2012. La era de hiper‑crecimiento terminó."
+        },
+        {
+          "heading": "Lecturas estables de Case‑Shiller",
+          "body": "El índice Case‑Shiller mostró una ganancia mensual modesta de 0,1 % y un crecimiento anual de 1,9 %, demostrando que los mercados de alto nivel se mantienen ligeramente mejor."
+        },
+        {
+          "heading": "Riesgo de equidad en underwriting",
+          "body": "Cuando la apreciación se nivela, los underwriters no pueden confiar en el crecimiento rápido del mercado para rescatar ratios LTV agresivos. Las valoraciones conservadoras dominan."
+        }
+      ],
+      "my_take_heading": "La era de la equidad automática terminó oficialmente",
+      "my_take": "Cuando la apreciación anual de precios cae a 1,5 %, los compradores no pueden contar con el impulso del mercado para rescatar malas decisiones de compra.",
+      "action_lo": "Conseja a tu equipo de tasación a mirar comparables locales recientes en lugar de tendencias históricas dado la caída mensual repentina.",
+      "action_realtor": "Asesora a tus vendedores a bajar sus expectativas de precio inmediatamente antes de que las listadas se queden en el mercado por meses.",
+      "cta_question": "¿Aceptan tus vendedores locales que la apreciación de precios de vivienda en dígitos dobles es cosa del pasado?"
+    }
   ]
 }
